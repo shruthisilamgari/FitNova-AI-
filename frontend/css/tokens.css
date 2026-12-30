@@ -1,0 +1,41 @@
+/* Bloom Pop (light) and Midnight Bloom (dark). Every colour in the app comes from here. */
+:root{
+  color-scheme:light;
+  --coral:#FF8F87;--mango:#FFD66B;--mint:#83DFC0;--sky:#83C9F4;--lilac:#B9A2F5;--pink:#FFA9C5;
+  --bg:#FFF9F2;--side:#FFFFFF;--card:#FFFFFF;--raised:#FFFFFF;--field:#FFFFFF;--line:#F0EAF0;--line-2:#DDD3E0;
+  --text:#37354A;--text-2:#777387;--text-3:#676379;--on-color:#37354A;--grid:#EFE9F0;
+  --primary:var(--coral);--primary-edge:#E8716A;
+  /* readable text and icon steps, and the darker steps charts draw with */
+  --coral-ink:#A93A33;--mango-ink:#7A5600;--mint-ink:#17694C;--sky-ink:#1E5F8C;--lilac-ink:#6245B8;--pink-ink:#A32F5E;
+  --coral-mark:#E0665E;--mango-mark:#B98A12;--mint-mark:#2A9E74;--sky-mark:#2E86C1;--lilac-mark:#8468DB;--pink-mark:#D9608A;
+  --tint:20%;
+  --good:#17694C;--warn:#7A5600;--bad:#A8322B;
+  --shadow-1:0 1px 2px rgba(74,58,92,.05),0 6px 20px rgba(74,58,92,.05);
+  --shadow-2:0 12px 40px rgba(74,58,92,.16);
+  --scrim:rgba(55,53,74,.42);
+  --r-s:12px;--r-m:18px;--r-l:26px;--petal:50% 50% 50% 16%;
+  --display:"Baloo","Baloo 2",system-ui,sans-serif;--body:"Hind",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.9,.3,1);
+}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --coral:#FF9C96;--mango:#F7D77E;--mint:#91E5C7;--sky:#91D1F5;--lilac:#C4B0FF;--pink:#FFB4CF;
+  --bg:#242237;--side:#2C2840;--card:#353049;--raised:#403952;--field:#2C2840;--line:#514963;--line-2:#6A6080;
+  --text:#FFF9F2;--text-2:#C7C0D7;--text-3:#C7C0D7;--muted:#A69EB9;--on-color:#242237;--grid:#48415A;
+  --primary-edge:#D9766F;
+  --coral-ink:#FFB3AE;--mango-ink:#F7D77E;--mint-ink:#91E5C7;--sky-ink:#A9DBF8;--lilac-ink:#D3C5FF;--pink-ink:#FFC3D9;
+  --coral-mark:#FF9C96;--mango-mark:#F7D77E;--mint-mark:#91E5C7;--sky-mark:#91D1F5;--lilac-mark:#C4B0FF;--pink-mark:#FFB4CF;
+  --tint:17%;
+  --good:#91E5C7;--warn:#F7D77E;--bad:#FFB3AE;
+  --shadow-1:0 1px 2px rgba(0,0,0,.18),0 6px 20px rgba(0,0,0,.14);
+  --shadow-2:0 16px 48px rgba(0,0,0,.45);
+  --scrim:rgba(18,16,30,.62);
+}
+/* data-a picks the colour family of a section */
+:root,[data-a=main]{--a:var(--coral);--a-ink:var(--coral-ink);--a-mark:var(--coral-mark)}
+[data-a=move]{--a:var(--mint);--a-ink:var(--mint-ink);--a-mark:var(--mint-mark)}
+[data-a=nutrition]{--a:var(--sky);--a-ink:var(--sky-ink);--a-mark:var(--sky-mark)}
+[data-a=ai]{--a:var(--lilac);--a-ink:var(--lilac-ink);--a-mark:var(--lilac-mark)}
+[data-a=challenge]{--a:var(--mango);--a-ink:var(--mango-ink);--a-mark:var(--mango-mark)}
+[data-a=wellness]{--a:var(--pink);--a-ink:var(--pink-ink);--a-mark:var(--pink-mark)}
+:root,[data-a]{--a-soft:color-mix(in srgb,var(--a) var(--tint),var(--card));--a-line:color-mix(in srgb,var(--a) 55%,var(--card))}

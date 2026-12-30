@@ -1,0 +1,36 @@
+# docker compose up --build   (copy .env.example to .env and set SECRET_KEY and POSTGRES_PASSWORD first)
+services:
+  db:
+    image: postgres:18-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: fitnova
+      POSTGRES_DB: fitnova
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes: ["database:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fitnova"]
+      interval: 5s
+      retries: 12
+  web:
+    build: .
+    restart: unless-stopped
+    depends_on: { db: { condition: service_healthy } }
+    env_file: .env
+    environment: &settings
+      APP_ENV: production
+      SECRET_KEY: ${SECRET_KEY:?Set SECRET_KEY in .env}
+      DATABASE_URL: postgresql+psycopg://fitnova:${POSTGRES_PASSWORD}@db:5432/fitnova
+    ports: ["127.0.0.1:8010:8010"]
+    volumes: ["uploads:/data/uploads"]
+  reminders:  # sends meal reminders while members have the app closed; needs the VAPID keys
+    build: .
+    restart: unless-stopped
+    profiles: ["push"]
+    depends_on: { web: { condition: service_healthy } }
+    env_file: .env
+    environment: *settings
+    command: ["python", "-m", "app.worker"]
+volumes:
+  database:
+  uploads:

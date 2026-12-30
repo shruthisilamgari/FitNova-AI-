@@ -1,0 +1,2905 @@
+{
+"source": "USDA FoodData Central, SR Legacy (April 2018 release)",
+"url": "https://fdc.nal.usda.gov/",
+"foods": [
+{
+"key": "rice",
+"name": "Rice",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": null,
+"fdc_id": 169756,
+"usda_name": "Rice, white, long-grain, regular, raw, unenriched",
+"per_100g": {
+"sugars": 0.12,
+"protein": 7.13,
+"fibre": 1.3,
+"iron": 0.8,
+"sodium": 5.0,
+"fat": 0.66,
+"carbs": 79.95,
+"kcal": 365.0,
+"calcium": 28.0
+}
+},
+{
+"key": "brown_rice",
+"name": "Brown rice",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": null,
+"fdc_id": 169703,
+"usda_name": "Rice, brown, long-grain, raw",
+"per_100g": {
+"sugars": 0.66,
+"calcium": 9.0,
+"fat": 3.2,
+"carbs": 76.25,
+"kcal": 367.0,
+"fibre": 3.6,
+"iron": 1.29,
+"sodium": 5.0,
+"protein": 7.54
+}
+},
+{
+"key": "poha",
+"name": "Flattened rice (poha)",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": "raw white rice",
+"fdc_id": 169756,
+"usda_name": "Rice, white, long-grain, regular, raw, unenriched",
+"per_100g": {
+"sugars": 0.12,
+"protein": 7.13,
+"fibre": 1.3,
+"iron": 0.8,
+"sodium": 5.0,
+"fat": 0.66,
+"carbs": 79.95,
+"kcal": 365.0,
+"calcium": 28.0
+}
+},
+{
+"key": "rice_flour",
+"name": "Rice flour",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": null,
+"fdc_id": 169714,
+"usda_name": "Rice flour, white, unenriched",
+"per_100g": {
+"sugars": 0.12,
+"calcium": 10.0,
+"fat": 1.42,
+"carbs": 80.13,
+"kcal": 366.0,
+"protein": 5.95,
+"fibre": 2.4,
+"iron": 0.35,
+"sodium": 0.0
+}
+},
+{
+"key": "urad",
+"name": "Urad dal",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 174259,
+"usda_name": "Mungo beans, mature seeds, raw",
+"per_100g": {
+"protein": 25.21,
+"fibre": 18.3,
+"iron": 7.57,
+"sodium": 38.0,
+"fat": 1.64,
+"carbs": 58.99,
+"kcal": 341.0,
+"calcium": 138.0
+}
+},
+{
+"key": "toor",
+"name": "Toor dal",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 172436,
+"usda_name": "Pigeon peas (red gram), mature seeds, raw",
+"per_100g": {
+"fibre": 15.0,
+"iron": 5.23,
+"sodium": 17.0,
+"protein": 21.7,
+"fat": 1.49,
+"carbs": 62.78,
+"kcal": 343.0,
+"calcium": 130.0
+}
+},
+{
+"key": "moong",
+"name": "Moong dal",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 174256,
+"usda_name": "Mung beans, mature seeds, raw",
+"per_100g": {
+"sugars": 6.6,
+"carbs": 62.62,
+"kcal": 347.0,
+"protein": 23.86,
+"fibre": 16.3,
+"iron": 6.74,
+"sodium": 15.0,
+"fat": 1.15,
+"calcium": 132.0
+}
+},
+{
+"key": "moong_sprouts",
+"name": "Moong sprouts",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169957,
+"usda_name": "Mung beans, mature seeds, sprouted, raw",
+"per_100g": {
+"sugars": 4.13,
+"carbs": 5.94,
+"kcal": 30.0,
+"protein": 3.04,
+"fibre": 1.8,
+"iron": 0.91,
+"sodium": 6.0,
+"fat": 0.18,
+"calcium": 13.0
+}
+},
+{
+"key": "masoor",
+"name": "Masoor dal",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 174284,
+"usda_name": "Lentils, pink or red, raw",
+"per_100g": {
+"carbs": 63.1,
+"kcal": 358.0,
+"calcium": 48.0,
+"iron": 7.39,
+"protein": 23.91,
+"fat": 2.17,
+"fibre": 10.8,
+"sodium": 7.0
+}
+},
+{
+"key": "lentils",
+"name": "Brown lentils",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 172420,
+"usda_name": "Lentils, raw",
+"per_100g": {
+"sugars": 2.03,
+"fat": 1.06,
+"sodium": 6.0,
+"fibre": 10.7,
+"iron": 6.51,
+"protein": 24.63,
+"carbs": 63.35,
+"kcal": 352.0,
+"calcium": 35.0
+}
+},
+{
+"key": "chana_dal",
+"name": "Chana dal",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 173756,
+"usda_name": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+"per_100g": {
+"sugars": 10.7,
+"calcium": 57.0,
+"carbs": 62.95,
+"kcal": 378.0,
+"fibre": 12.2,
+"iron": 4.31,
+"protein": 20.47,
+"sodium": 24.0,
+"fat": 6.04
+}
+},
+{
+"key": "chickpeas",
+"name": "Cooked chickpeas",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 173757,
+"usda_name": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+"per_100g": {
+"fibre": 7.6,
+"sugars": 4.8,
+"carbs": 27.42,
+"kcal": 164.0,
+"fat": 2.59,
+"calcium": 49.0,
+"iron": 2.89,
+"sodium": 7.0,
+"protein": 8.86
+}
+},
+{
+"key": "besan",
+"name": "Besan (gram flour)",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 174288,
+"usda_name": "Chickpea flour (besan)",
+"per_100g": {
+"sugars": 10.85,
+"carbs": 57.82,
+"kcal": 387.0,
+"protein": 22.39,
+"fibre": 10.8,
+"iron": 4.86,
+"sodium": 64.0,
+"fat": 6.69,
+"calcium": 45.0
+}
+},
+{
+"key": "rajma",
+"name": "Rajma (kidney beans)",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 173744,
+"usda_name": "Beans, kidney, red, mature seeds, raw",
+"per_100g": {
+"sugars": 2.1,
+"carbs": 61.29,
+"kcal": 337.0,
+"protein": 22.53,
+"fibre": 15.2,
+"iron": 6.69,
+"sodium": 12.0,
+"fat": 1.06,
+"calcium": 83.0
+}
+},
+{
+"key": "black_beans",
+"name": "Cooked black beans",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 173735,
+"usda_name": "Beans, black, mature seeds, cooked, boiled, without salt",
+"per_100g": {
+"sugars": 0.32,
+"calcium": 27.0,
+"fat": 0.54,
+"carbs": 23.71,
+"kcal": 132.0,
+"protein": 8.86,
+"fibre": 8.7,
+"iron": 2.1,
+"sodium": 1.0
+}
+},
+{
+"key": "millet",
+"name": "Foxtail or little millet",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": "generic millet",
+"fdc_id": 169702,
+"usda_name": "Millet, raw",
+"per_100g": {
+"fat": 4.22,
+"carbs": 72.85,
+"kcal": 378.0,
+"calcium": 8.0,
+"fibre": 8.5,
+"iron": 3.01,
+"sodium": 5.0,
+"protein": 11.02
+}
+},
+{
+"key": "ragi",
+"name": "Ragi flour",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": "generic millet flour",
+"fdc_id": 172023,
+"usda_name": "Millet flour",
+"per_100g": {
+"protein": 10.75,
+"fibre": 3.5,
+"iron": 3.94,
+"sodium": 4.0,
+"fat": 4.25,
+"sugars": 1.66,
+"calcium": 14.0,
+"carbs": 75.12,
+"kcal": 382.0
+}
+},
+{
+"key": "bajra",
+"name": "Bajra or jowar flour",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": "generic millet flour",
+"fdc_id": 172023,
+"usda_name": "Millet flour",
+"per_100g": {
+"protein": 10.75,
+"fibre": 3.5,
+"iron": 3.94,
+"sodium": 4.0,
+"fat": 4.25,
+"sugars": 1.66,
+"calcium": 14.0,
+"carbs": 75.12,
+"kcal": 382.0
+}
+},
+{
+"key": "rava",
+"name": "Semolina (rava)",
+"allergens": [
+"gluten"
+],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": null,
+"fdc_id": 168933,
+"usda_name": "Semolina, unenriched",
+"per_100g": {
+"protein": 12.68,
+"fibre": 3.9,
+"iron": 1.23,
+"sodium": 1.0,
+"fat": 1.05,
+"carbs": 72.83,
+"kcal": 360.0,
+"calcium": 17.0
+}
+},
+{
+"key": "atta",
+"name": "Whole-wheat flour (atta)",
+"allergens": [
+"gluten"
+],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": null,
+"fdc_id": 168893,
+"usda_name": "Wheat flour, whole-grain",
+"per_100g": {
+"fat": 2.5,
+"carbs": 71.97,
+"kcal": 340.0,
+"sugars": 0.41,
+"calcium": 34.0,
+"protein": 13.21,
+"fibre": 10.7,
+"iron": 3.6,
+"sodium": 2.0
+}
+},
+{
+"key": "bread",
+"name": "Whole-wheat bread",
+"allergens": [
+"gluten"
+],
+"diet_class": "vegan",
+"aisle": "Bakery",
+"proxy": null,
+"fdc_id": 172688,
+"usda_name": "Bread, whole-wheat, commercially prepared",
+"per_100g": {
+"fat": 3.5,
+"carbs": 42.71,
+"kcal": 252.0,
+"sugars": 4.34,
+"calcium": 161.0,
+"protein": 12.45,
+"fibre": 6.0,
+"iron": 2.47,
+"sodium": 455.0
+}
+},
+{
+"key": "wrap",
+"name": "Whole-wheat wrap",
+"allergens": [
+"gluten"
+],
+"diet_class": "vegan",
+"aisle": "Bakery",
+"proxy": null,
+"fdc_id": 174081,
+"usda_name": "Tortillas, ready-to-bake or -fry, whole wheat",
+"per_100g": {
+"fat": 9.76,
+"carbs": 45.89,
+"kcal": 310.0,
+"sugars": 2.44,
+"calcium": 244.0,
+"protein": 9.76,
+"fibre": 9.8,
+"iron": 2.63,
+"sodium": 617.0
+}
+},
+{
+"key": "oats",
+"name": "Rolled oats",
+"allergens": [
+"gluten"
+],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": null,
+"fdc_id": 173904,
+"usda_name": "Cereals, oats, regular and quick, not fortified, dry",
+"per_100g": {
+"fibre": 10.1,
+"iron": 4.25,
+"sugars": 0.99,
+"fat": 6.52,
+"carbs": 67.7,
+"kcal": 379.0,
+"calcium": 52.0,
+"sodium": 6.0,
+"protein": 13.15
+}
+},
+{
+"key": "quinoa",
+"name": "Quinoa",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": null,
+"fdc_id": 168874,
+"usda_name": "Quinoa, uncooked",
+"per_100g": {
+"fibre": 7.0,
+"iron": 4.57,
+"sodium": 5.0,
+"protein": 14.12,
+"fat": 6.07,
+"calcium": 47.0,
+"carbs": 64.16,
+"kcal": 368.0
+}
+},
+{
+"key": "noodles",
+"name": "Whole-wheat pasta",
+"allergens": [
+"gluten"
+],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": null,
+"fdc_id": 169738,
+"usda_name": "Pasta, whole-wheat, dry",
+"per_100g": {
+"protein": 13.87,
+"fibre": 9.2,
+"iron": 3.62,
+"sodium": 6.0,
+"fat": 2.93,
+"carbs": 73.37,
+"kcal": 352.0,
+"sugars": 2.74,
+"calcium": 29.0
+}
+},
+{
+"key": "paneer",
+"name": "Paneer",
+"allergens": [
+"milk"
+],
+"diet_class": "veg",
+"aisle": "Dairy",
+"proxy": "queso fresco, a similar fresh cheese",
+"fdc_id": 172223,
+"usda_name": "Cheese, fresh, queso fresco",
+"per_100g": {
+"fibre": 0.0,
+"fat": 23.82,
+"carbs": 2.98,
+"kcal": 299.0,
+"sugars": 2.32,
+"calcium": 566.0,
+"protein": 18.09,
+"iron": 0.2,
+"sodium": 751.0
+}
+},
+{
+"key": "milk",
+"name": "Milk",
+"allergens": [
+"milk"
+],
+"diet_class": "veg",
+"aisle": "Dairy",
+"proxy": null,
+"fdc_id": 171265,
+"usda_name": "Milk, whole, 3.25% milkfat, with added vitamin D",
+"per_100g": {
+"fat": 3.25,
+"sugars": 5.05,
+"carbs": 4.8,
+"kcal": 61.0,
+"fibre": 0.0,
+"iron": 0.03,
+"sodium": 43.0,
+"protein": 3.15,
+"calcium": 113.0
+}
+},
+{
+"key": "yogurt",
+"name": "Plain yogurt (curd)",
+"allergens": [
+"milk"
+],
+"diet_class": "veg",
+"aisle": "Dairy",
+"proxy": null,
+"fdc_id": 171284,
+"usda_name": "Yogurt, plain, whole milk",
+"per_100g": {
+"sugars": 4.66,
+"kcal": 61.0,
+"protein": 3.47,
+"fibre": 0.0,
+"iron": 0.05,
+"sodium": 46.0,
+"fat": 3.25,
+"carbs": 4.66,
+"calcium": 121.0
+}
+},
+{
+"key": "greek_yogurt",
+"name": "Hung curd or Greek yogurt",
+"allergens": [
+"milk"
+],
+"diet_class": "veg",
+"aisle": "Dairy",
+"proxy": null,
+"fdc_id": 171304,
+"usda_name": "Yogurt, Greek, plain, whole milk",
+"per_100g": {
+"protein": 9.0,
+"fibre": 0.0,
+"iron": 0.0,
+"sodium": 35.0,
+"sugars": 4.0,
+"calcium": 100.0,
+"fat": 5.0,
+"carbs": 3.98,
+"kcal": 97.0
+}
+},
+{
+"key": "ghee",
+"name": "Ghee",
+"allergens": [
+"milk"
+],
+"diet_class": "veg",
+"aisle": "Dairy",
+"proxy": null,
+"fdc_id": 173412,
+"usda_name": "Butter oil, anhydrous",
+"per_100g": {
+"fibre": 0.0,
+"kcal": 876.0,
+"carbs": 0.0,
+"calcium": 4.0,
+"fat": 99.48,
+"protein": 0.28,
+"iron": 0.0,
+"sodium": 2.0,
+"sugars": 0.0
+}
+},
+{
+"key": "cheese",
+"name": "Cheese",
+"allergens": [
+"milk"
+],
+"diet_class": "veg",
+"aisle": "Dairy",
+"proxy": null,
+"fdc_id": 170847,
+"usda_name": "Cheese, mozzarella, part skim milk",
+"per_100g": {
+"kcal": 254.0,
+"calcium": 782.0,
+"fat": 15.92,
+"sugars": 1.13,
+"protein": 24.26,
+"sodium": 619.0,
+"carbs": 2.77,
+"fibre": 0.0,
+"iron": 0.22
+}
+},
+{
+"key": "tofu",
+"name": "Firm tofu",
+"allergens": [
+"soy"
+],
+"diet_class": "vegan",
+"aisle": "Chilled",
+"proxy": null,
+"fdc_id": 172475,
+"usda_name": "Tofu, raw, firm, prepared with calcium sulfate",
+"per_100g": {
+"iron": 2.66,
+"fibre": 2.3,
+"carbs": 2.78,
+"kcal": 144.0,
+"protein": 17.27,
+"sodium": 14.0,
+"calcium": 683.0,
+"fat": 8.72
+}
+},
+{
+"key": "soy_milk",
+"name": "Unsweetened soy milk",
+"allergens": [
+"soy"
+],
+"diet_class": "vegan",
+"aisle": "Chilled",
+"proxy": null,
+"fdc_id": 172446,
+"usda_name": "Soymilk, original and vanilla, unfortified",
+"per_100g": {
+"fat": 1.75,
+"carbs": 6.28,
+"kcal": 54.0,
+"sugars": 3.99,
+"calcium": 25.0,
+"fibre": 0.6,
+"iron": 0.64,
+"sodium": 51.0,
+"protein": 3.27
+}
+},
+{
+"key": "almond_milk",
+"name": "Unsweetened almond milk",
+"allergens": [
+"nuts"
+],
+"diet_class": "vegan",
+"aisle": "Chilled",
+"proxy": null,
+"fdc_id": 174832,
+"usda_name": "Beverages, almond milk, unsweetened, shelf stable",
+"per_100g": {
+"sugars": 0.81,
+"fibre": 0.2,
+"iron": 0.28,
+"sodium": 72.0,
+"protein": 0.4,
+"fat": 0.96,
+"carbs": 1.31,
+"calcium": 184.0,
+"kcal": 15.0
+}
+},
+{
+"key": "oil",
+"name": "Cooking oil",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Oils",
+"proxy": null,
+"fdc_id": 171025,
+"usda_name": "Oil, sunflower, linoleic, (approx. 65%)",
+"per_100g": {
+"fibre": 0.0,
+"iron": 0.0,
+"sodium": 0.0,
+"protein": 0.0,
+"fat": 100.0,
+"carbs": 0.0,
+"kcal": 884.0,
+"calcium": 0.0,
+"sugars": 0.0
+}
+},
+{
+"key": "coconut_oil",
+"name": "Coconut oil",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Oils",
+"proxy": null,
+"fdc_id": 171412,
+"usda_name": "Oil, coconut",
+"per_100g": {
+"protein": 0.0,
+"iron": 0.05,
+"fat": 99.06,
+"kcal": 892.0,
+"calcium": 1.0,
+"carbs": 0.0,
+"fibre": 0.0,
+"sodium": 0.0,
+"sugars": 0.0
+}
+},
+{
+"key": "olive_oil",
+"name": "Olive oil",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Oils",
+"proxy": null,
+"fdc_id": 171413,
+"usda_name": "Oil, olive, salad or cooking",
+"per_100g": {
+"fat": 100.0,
+"carbs": 0.0,
+"kcal": 884.0,
+"calcium": 1.0,
+"iron": 0.56,
+"sodium": 2.0,
+"protein": 0.0,
+"fibre": 0.0,
+"sugars": 0.0
+}
+},
+{
+"key": "sesame_oil",
+"name": "Sesame oil",
+"allergens": [
+"sesame"
+],
+"diet_class": "vegan",
+"aisle": "Oils",
+"proxy": null,
+"fdc_id": 171016,
+"usda_name": "Oil, sesame, salad or cooking",
+"per_100g": {
+"protein": 0.0,
+"fibre": 0.0,
+"iron": 0.0,
+"sodium": 0.0,
+"fat": 100.0,
+"carbs": 0.0,
+"kcal": 884.0,
+"calcium": 0.0,
+"sugars": 0.0
+}
+},
+{
+"key": "egg",
+"name": "Egg",
+"allergens": [
+"egg"
+],
+"diet_class": "egg",
+"aisle": "Eggs",
+"proxy": null,
+"fdc_id": 171287,
+"usda_name": "Egg, whole, raw, fresh",
+"per_100g": {
+"kcal": 143.0,
+"protein": 12.56,
+"iron": 1.75,
+"sodium": 142.0,
+"sugars": 0.37,
+"calcium": 56.0,
+"fat": 9.51,
+"carbs": 0.72,
+"fibre": 0.0
+}
+},
+{
+"key": "chicken_breast",
+"name": "Chicken breast",
+"allergens": [],
+"diet_class": "meat",
+"aisle": "Meat and fish",
+"proxy": null,
+"fdc_id": 171077,
+"usda_name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+"per_100g": {
+"calcium": 5.0,
+"iron": 0.37,
+"fat": 2.62,
+"kcal": 120.0,
+"sodium": 45.0,
+"protein": 22.5,
+"sugars": 0.0,
+"carbs": 0.0,
+"fibre": 0.0
+}
+},
+{
+"key": "chicken_thigh",
+"name": "Chicken thigh",
+"allergens": [],
+"diet_class": "meat",
+"aisle": "Meat and fish",
+"proxy": null,
+"fdc_id": 173627,
+"usda_name": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+"per_100g": {
+"calcium": 7.0,
+"kcal": 121.0,
+"fat": 4.12,
+"sodium": 95.0,
+"protein": 19.66,
+"iron": 0.81,
+"sugars": 0.0,
+"carbs": 0.0,
+"fibre": 0.0
+}
+},
+{
+"key": "rohu",
+"name": "Rohu or other river fish",
+"allergens": [
+"fish"
+],
+"diet_class": "fish",
+"aisle": "Meat and fish",
+"proxy": "carp, the family rohu belongs to",
+"fdc_id": 171952,
+"usda_name": "Fish, carp, raw",
+"per_100g": {
+"sugars": 0.0,
+"fat": 5.6,
+"carbs": 0.0,
+"kcal": 127.0,
+"calcium": 41.0,
+"protein": 17.83,
+"fibre": 0.0,
+"iron": 1.24,
+"sodium": 49.0
+}
+},
+{
+"key": "white_fish",
+"name": "White fish fillet",
+"allergens": [
+"fish"
+],
+"diet_class": "fish",
+"aisle": "Meat and fish",
+"proxy": null,
+"fdc_id": 175176,
+"usda_name": "Fish, tilapia, raw",
+"per_100g": {
+"calcium": 10.0,
+"fat": 1.7,
+"protein": 20.08,
+"iron": 0.56,
+"sodium": 52.0,
+"sugars": 0.0,
+"fibre": 0.0,
+"carbs": 0.0,
+"kcal": 96.0
+}
+},
+{
+"key": "salmon",
+"name": "Salmon fillet",
+"allergens": [
+"fish"
+],
+"diet_class": "fish",
+"aisle": "Meat and fish",
+"proxy": null,
+"fdc_id": 175167,
+"usda_name": "Fish, salmon, Atlantic, farmed, raw",
+"per_100g": {
+"kcal": 208.0,
+"calcium": 9.0,
+"fat": 13.42,
+"protein": 20.42,
+"iron": 0.34,
+"sodium": 59.0,
+"sugars": 0.0,
+"fibre": 0.0,
+"carbs": 0.0
+}
+},
+{
+"key": "onion",
+"name": "Onion",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170000,
+"usda_name": "Onions, raw",
+"per_100g": {
+"sugars": 4.24,
+"calcium": 23.0,
+"fat": 0.1,
+"carbs": 9.34,
+"kcal": 40.0,
+"protein": 1.1,
+"fibre": 1.7,
+"iron": 0.21,
+"sodium": 4.0
+}
+},
+{
+"key": "spring_onion",
+"name": "Spring onion",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170005,
+"usda_name": "Onions, spring or scallions (includes tops and bulb), raw",
+"per_100g": {
+"sugars": 2.33,
+"kcal": 32.0,
+"fat": 0.19,
+"calcium": 72.0,
+"protein": 1.83,
+"fibre": 2.6,
+"iron": 1.48,
+"sodium": 16.0,
+"carbs": 7.34
+}
+},
+{
+"key": "tomato",
+"name": "Tomato",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170457,
+"usda_name": "Tomatoes, red, ripe, raw, year round average",
+"per_100g": {
+"sugars": 2.63,
+"carbs": 3.89,
+"kcal": 18.0,
+"calcium": 10.0,
+"fat": 0.2,
+"fibre": 1.2,
+"iron": 0.27,
+"sodium": 5.0,
+"protein": 0.88
+}
+},
+{
+"key": "potato",
+"name": "Potato",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170026,
+"usda_name": "Potatoes, flesh and skin, raw",
+"per_100g": {
+"fat": 0.09,
+"calcium": 12.0,
+"kcal": 77.0,
+"sodium": 6.0,
+"protein": 2.05,
+"fibre": 2.1,
+"iron": 0.81,
+"carbs": 17.49,
+"sugars": 0.82
+}
+},
+{
+"key": "sweet_potato",
+"name": "Sweet potato",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 168482,
+"usda_name": "Sweet potato, raw, unprepared",
+"per_100g": {
+"fibre": 3.0,
+"sugars": 4.18,
+"carbs": 20.12,
+"kcal": 86.0,
+"sodium": 55.0,
+"fat": 0.05,
+"calcium": 30.0,
+"iron": 0.61,
+"protein": 1.57
+}
+},
+{
+"key": "carrot",
+"name": "Carrot",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170393,
+"usda_name": "Carrots, raw",
+"per_100g": {
+"iron": 0.3,
+"sodium": 69.0,
+"protein": 0.93,
+"fat": 0.24,
+"calcium": 33.0,
+"sugars": 4.74,
+"carbs": 9.58,
+"kcal": 41.0,
+"fibre": 2.8
+}
+},
+{
+"key": "peas",
+"name": "Green peas",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170419,
+"usda_name": "Peas, green, raw",
+"per_100g": {
+"carbs": 14.45,
+"kcal": 81.0,
+"sugars": 5.67,
+"protein": 5.42,
+"iron": 1.47,
+"sodium": 5.0,
+"fat": 0.4,
+"calcium": 25.0,
+"fibre": 5.7
+}
+},
+{
+"key": "beans",
+"name": "French beans",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169961,
+"usda_name": "Beans, snap, green, raw",
+"per_100g": {
+"fat": 0.22,
+"sugars": 3.26,
+"calcium": 37.0,
+"protein": 1.83,
+"fibre": 2.7,
+"iron": 1.03,
+"sodium": 6.0,
+"carbs": 6.97,
+"kcal": 31.0
+}
+},
+{
+"key": "cauliflower",
+"name": "Cauliflower",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169986,
+"usda_name": "Cauliflower, raw",
+"per_100g": {
+"carbs": 4.97,
+"kcal": 25.0,
+"protein": 1.92,
+"fibre": 2.0,
+"sugars": 1.91,
+"iron": 0.42,
+"sodium": 30.0,
+"fat": 0.28,
+"calcium": 22.0
+}
+},
+{
+"key": "cabbage",
+"name": "Cabbage",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169975,
+"usda_name": "Cabbage, raw",
+"per_100g": {
+"fat": 0.1,
+"carbs": 5.8,
+"kcal": 25.0,
+"sugars": 3.2,
+"calcium": 40.0,
+"protein": 1.28,
+"fibre": 2.5,
+"iron": 0.47,
+"sodium": 18.0
+}
+},
+{
+"key": "spinach",
+"name": "Spinach",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 168462,
+"usda_name": "Spinach, raw",
+"per_100g": {
+"calcium": 99.0,
+"protein": 2.86,
+"iron": 2.71,
+"sodium": 79.0,
+"fibre": 2.2,
+"sugars": 0.42,
+"fat": 0.39,
+"carbs": 3.63,
+"kcal": 23.0
+}
+},
+{
+"key": "capsicum",
+"name": "Capsicum",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170427,
+"usda_name": "Peppers, sweet, green, raw",
+"per_100g": {
+"calcium": 10.0,
+"fat": 0.17,
+"protein": 0.86,
+"fibre": 1.7,
+"iron": 0.34,
+"sodium": 3.0,
+"carbs": 4.64,
+"kcal": 20.0,
+"sugars": 2.4
+}
+},
+{
+"key": "red_capsicum",
+"name": "Red capsicum",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170108,
+"usda_name": "Peppers, sweet, red, raw",
+"per_100g": {
+"fibre": 2.1,
+"kcal": 26.0,
+"sodium": 4.0,
+"sugars": 4.2,
+"carbs": 6.03,
+"iron": 0.43,
+"protein": 0.99,
+"calcium": 7.0,
+"fat": 0.3
+}
+},
+{
+"key": "cucumber",
+"name": "Cucumber",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 168409,
+"usda_name": "Cucumber, with peel, raw",
+"per_100g": {
+"carbs": 3.63,
+"kcal": 15.0,
+"sugars": 1.67,
+"sodium": 2.0,
+"calcium": 16.0,
+"fat": 0.11,
+"fibre": 0.5,
+"iron": 0.28,
+"protein": 0.65
+}
+},
+{
+"key": "lettuce",
+"name": "Lettuce",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169247,
+"usda_name": "Lettuce, cos or romaine, raw",
+"per_100g": {
+"carbs": 3.29,
+"kcal": 17.0,
+"sodium": 8.0,
+"fat": 0.3,
+"sugars": 1.19,
+"calcium": 33.0,
+"fibre": 2.1,
+"iron": 0.97,
+"protein": 1.23
+}
+},
+{
+"key": "beetroot",
+"name": "Beetroot",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169145,
+"usda_name": "Beets, raw",
+"per_100g": {
+"fibre": 2.8,
+"carbs": 9.56,
+"kcal": 43.0,
+"calcium": 16.0,
+"fat": 0.17,
+"protein": 1.61,
+"iron": 0.8,
+"sodium": 78.0,
+"sugars": 6.76
+}
+},
+{
+"key": "drumstick",
+"name": "Drumstick pods",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170483,
+"usda_name": "Drumstick pods, raw",
+"per_100g": {
+"fat": 0.2,
+"carbs": 8.53,
+"kcal": 37.0,
+"calcium": 30.0,
+"protein": 2.1,
+"fibre": 3.2,
+"iron": 0.36,
+"sodium": 42.0
+}
+},
+{
+"key": "broccoli",
+"name": "Broccoli",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170379,
+"usda_name": "Broccoli, raw",
+"per_100g": {
+"sugars": 1.7,
+"carbs": 6.64,
+"kcal": 34.0,
+"fat": 0.37,
+"calcium": 47.0,
+"protein": 2.82,
+"fibre": 2.6,
+"iron": 0.73,
+"sodium": 33.0
+}
+},
+{
+"key": "mushroom",
+"name": "Mushrooms",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169251,
+"usda_name": "Mushrooms, white, raw",
+"per_100g": {
+"sugars": 1.98,
+"fibre": 1.0,
+"fat": 0.34,
+"calcium": 3.0,
+"iron": 0.5,
+"sodium": 5.0,
+"protein": 3.09,
+"carbs": 3.26,
+"kcal": 22.0
+}
+},
+{
+"key": "corn",
+"name": "Sweetcorn",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169998,
+"usda_name": "Corn, sweet, yellow, raw",
+"per_100g": {
+"fibre": 2.0,
+"iron": 0.52,
+"sodium": 15.0,
+"protein": 3.27,
+"fat": 1.35,
+"sugars": 6.26,
+"calcium": 2.0,
+"carbs": 18.7,
+"kcal": 86.0
+}
+},
+{
+"key": "pumpkin",
+"name": "Pumpkin",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 168448,
+"usda_name": "Pumpkin, raw",
+"per_100g": {
+"carbs": 6.5,
+"fibre": 0.5,
+"kcal": 26.0,
+"sugars": 2.76,
+"fat": 0.1,
+"calcium": 21.0,
+"protein": 1.0,
+"iron": 0.8,
+"sodium": 1.0
+}
+},
+{
+"key": "brinjal",
+"name": "Brinjal",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169228,
+"usda_name": "Eggplant, raw",
+"per_100g": {
+"sugars": 3.53,
+"calcium": 9.0,
+"fat": 0.18,
+"carbs": 5.88,
+"kcal": 25.0,
+"fibre": 3.0,
+"iron": 0.23,
+"sodium": 2.0,
+"protein": 0.98
+}
+},
+{
+"key": "bottle_gourd",
+"name": "Bottle gourd",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169232,
+"usda_name": "Gourd, white-flowered (calabash), raw",
+"per_100g": {
+"protein": 0.62,
+"iron": 0.2,
+"sodium": 2.0,
+"fat": 0.02,
+"carbs": 3.39,
+"kcal": 14.0,
+"calcium": 26.0,
+"fibre": 0.5
+}
+},
+{
+"key": "celery",
+"name": "Celery",
+"allergens": [
+"celery"
+],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169988,
+"usda_name": "Celery, raw",
+"per_100g": {
+"kcal": 14.0,
+"carbs": 2.97,
+"fat": 0.17,
+"sugars": 1.34,
+"calcium": 40.0,
+"sodium": 80.0,
+"fibre": 1.6,
+"iron": 0.2,
+"protein": 0.69
+}
+},
+{
+"key": "fenugreek_leaves",
+"name": "Fenugreek leaves (methi)",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": null,
+"usda_name": null,
+"per_100g": null
+},
+{
+"key": "avocado",
+"name": "Avocado",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 171705,
+"usda_name": "Avocados, raw, all commercial varieties",
+"per_100g": {
+"protein": 2.0,
+"fibre": 6.7,
+"iron": 0.55,
+"sodium": 7.0,
+"fat": 14.66,
+"sugars": 0.66,
+"calcium": 12.0,
+"carbs": 8.53,
+"kcal": 160.0
+}
+},
+{
+"key": "ginger",
+"name": "Ginger",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169231,
+"usda_name": "Ginger root, raw",
+"per_100g": {
+"sugars": 1.7,
+"calcium": 16.0,
+"fat": 0.75,
+"iron": 0.6,
+"sodium": 13.0,
+"protein": 1.82,
+"carbs": 17.77,
+"kcal": 80.0,
+"fibre": 2.0
+}
+},
+{
+"key": "garlic",
+"name": "Garlic",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169230,
+"usda_name": "Garlic, raw",
+"per_100g": {
+"carbs": 33.06,
+"kcal": 149.0,
+"sugars": 1.0,
+"fibre": 2.1,
+"iron": 1.7,
+"sodium": 17.0,
+"protein": 6.36,
+"calcium": 181.0,
+"fat": 0.5
+}
+},
+{
+"key": "chilli",
+"name": "Green chilli",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 170497,
+"usda_name": "Peppers, hot chili, green, raw",
+"per_100g": {
+"fat": 0.2,
+"carbs": 9.46,
+"kcal": 40.0,
+"calcium": 18.0,
+"fibre": 1.5,
+"iron": 1.2,
+"sodium": 7.0,
+"protein": 2.0,
+"sugars": 5.1
+}
+},
+{
+"key": "coriander",
+"name": "Coriander leaves",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 169997,
+"usda_name": "Coriander (cilantro) leaves, raw",
+"per_100g": {
+"protein": 2.13,
+"carbs": 3.67,
+"kcal": 23.0,
+"calcium": 67.0,
+"fibre": 2.8,
+"iron": 1.77,
+"sodium": 46.0,
+"fat": 0.52,
+"sugars": 0.87
+}
+},
+{
+"key": "mint",
+"name": "Mint leaves",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": 173475,
+"usda_name": "Spearmint, fresh",
+"per_100g": {
+"fat": 0.73,
+"carbs": 8.41,
+"kcal": 44.0,
+"calcium": 199.0,
+"protein": 3.29,
+"fibre": 6.8,
+"iron": 11.87,
+"sodium": 30.0
+}
+},
+{
+"key": "lemon_juice",
+"name": "Lemon juice",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 167747,
+"usda_name": "Lemon juice, raw",
+"per_100g": {
+"protein": 0.35,
+"fibre": 0.3,
+"iron": 0.08,
+"sodium": 1.0,
+"sugars": 2.52,
+"calcium": 6.0,
+"fat": 0.24,
+"carbs": 6.9,
+"kcal": 22.0
+}
+},
+{
+"key": "curry_leaves",
+"name": "Curry leaves",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Vegetables",
+"proxy": null,
+"fdc_id": null,
+"usda_name": null,
+"per_100g": null
+},
+{
+"key": "tamarind",
+"name": "Tamarind pulp",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 167763,
+"usda_name": "Tamarinds, raw",
+"per_100g": {
+"sugars": 38.8,
+"fibre": 5.1,
+"iron": 2.8,
+"protein": 2.8,
+"sodium": 28.0,
+"calcium": 74.0,
+"fat": 0.6,
+"carbs": 62.5,
+"kcal": 239.0
+}
+},
+{
+"key": "coconut",
+"name": "Fresh coconut",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 170169,
+"usda_name": "Nuts, coconut meat, raw",
+"per_100g": {
+"fibre": 9.0,
+"iron": 2.43,
+"sodium": 20.0,
+"protein": 3.33,
+"fat": 33.49,
+"carbs": 15.23,
+"kcal": 354.0,
+"calcium": 14.0,
+"sugars": 6.23
+}
+},
+{
+"key": "dry_coconut",
+"name": "Desiccated coconut",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 170170,
+"usda_name": "Nuts, coconut meat, dried (desiccated), not sweetened",
+"per_100g": {
+"fibre": 16.3,
+"fat": 64.53,
+"kcal": 660.0,
+"calcium": 26.0,
+"protein": 6.88,
+"iron": 3.32,
+"sodium": 37.0,
+"sugars": 7.35,
+"carbs": 23.65
+}
+},
+{
+"key": "coconut_milk",
+"name": "Coconut milk",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 170172,
+"usda_name": "Nuts, coconut milk, raw (liquid expressed from grated meat and water)",
+"per_100g": {
+"protein": 2.29,
+"fibre": 2.2,
+"iron": 1.64,
+"sodium": 15.0,
+"fat": 23.84,
+"carbs": 5.54,
+"kcal": 230.0,
+"calcium": 16.0,
+"sugars": 3.34
+}
+},
+{
+"key": "coconut_water",
+"name": "Coconut water",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 170174,
+"usda_name": "Nuts, coconut water (liquid from coconuts)",
+"per_100g": {
+"protein": 0.72,
+"fibre": 1.1,
+"iron": 0.29,
+"sodium": 105.0,
+"fat": 0.2,
+"carbs": 3.71,
+"kcal": 19.0,
+"calcium": 24.0,
+"sugars": 2.61
+}
+},
+{
+"key": "banana",
+"name": "Banana",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 173944,
+"usda_name": "Bananas, raw",
+"per_100g": {
+"carbs": 22.84,
+"kcal": 89.0,
+"fibre": 2.6,
+"iron": 0.26,
+"sodium": 1.0,
+"protein": 1.09,
+"sugars": 12.23,
+"calcium": 5.0,
+"fat": 0.33
+}
+},
+{
+"key": "mango",
+"name": "Mango",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 169910,
+"usda_name": "Mangos, raw",
+"per_100g": {
+"fat": 0.38,
+"calcium": 11.0,
+"protein": 0.82,
+"fibre": 1.6,
+"iron": 0.16,
+"sodium": 1.0,
+"carbs": 14.98,
+"kcal": 60.0,
+"sugars": 13.66
+}
+},
+{
+"key": "papaya",
+"name": "Papaya",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 169926,
+"usda_name": "Papayas, raw",
+"per_100g": {
+"protein": 0.47,
+"fibre": 1.7,
+"iron": 0.25,
+"sodium": 8.0,
+"fat": 0.26,
+"sugars": 7.82,
+"calcium": 20.0,
+"carbs": 10.82,
+"kcal": 43.0
+}
+},
+{
+"key": "watermelon",
+"name": "Watermelon",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 167765,
+"usda_name": "Watermelon, raw",
+"per_100g": {
+"protein": 0.61,
+"fibre": 0.4,
+"iron": 0.24,
+"sugars": 6.2,
+"calcium": 7.0,
+"fat": 0.15,
+"carbs": 7.55,
+"kcal": 30.0,
+"sodium": 1.0
+}
+},
+{
+"key": "orange",
+"name": "Orange",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 169097,
+"usda_name": "Oranges, raw, all commercial varieties",
+"per_100g": {
+"sugars": 9.35,
+"calcium": 40.0,
+"fat": 0.12,
+"carbs": 11.75,
+"kcal": 47.0,
+"fibre": 2.4,
+"iron": 0.1,
+"sodium": 0.0,
+"protein": 0.94
+}
+},
+{
+"key": "orange_juice",
+"name": "Fresh orange juice",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 169098,
+"usda_name": "Orange juice, raw",
+"per_100g": {
+"sugars": 8.4,
+"protein": 0.7,
+"fibre": 0.2,
+"iron": 0.2,
+"sodium": 1.0,
+"fat": 0.2,
+"carbs": 10.4,
+"kcal": 45.0,
+"calcium": 11.0
+}
+},
+{
+"key": "apple",
+"name": "Apple",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 171688,
+"usda_name": "Apples, raw, with skin",
+"per_100g": {
+"carbs": 13.81,
+"kcal": 52.0,
+"fat": 0.17,
+"sugars": 10.39,
+"calcium": 6.0,
+"fibre": 2.4,
+"iron": 0.12,
+"sodium": 1.0,
+"protein": 0.26
+}
+},
+{
+"key": "pomegranate",
+"name": "Pomegranate seeds",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 169134,
+"usda_name": "Pomegranates, raw",
+"per_100g": {
+"protein": 1.67,
+"fibre": 4.0,
+"iron": 0.3,
+"sodium": 3.0,
+"sugars": 13.67,
+"calcium": 10.0,
+"fat": 1.17,
+"carbs": 18.7,
+"kcal": 83.0
+}
+},
+{
+"key": "grapes",
+"name": "Grapes",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 174683,
+"usda_name": "Grapes, red or green (European type, such as Thompson seedless), raw",
+"per_100g": {
+"sugars": 15.48,
+"calcium": 10.0,
+"fat": 0.16,
+"protein": 0.72,
+"fibre": 0.9,
+"iron": 0.36,
+"sodium": 2.0,
+"carbs": 18.1,
+"kcal": 69.0
+}
+},
+{
+"key": "pineapple",
+"name": "Pineapple",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 169124,
+"usda_name": "Pineapple, raw, all varieties",
+"per_100g": {
+"protein": 0.54,
+"iron": 0.29,
+"sodium": 1.0,
+"sugars": 9.85,
+"calcium": 13.0,
+"fat": 0.12,
+"fibre": 1.4,
+"carbs": 13.12,
+"kcal": 50.0
+}
+},
+{
+"key": "strawberry",
+"name": "Strawberries",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 167762,
+"usda_name": "Strawberries, raw",
+"per_100g": {
+"fat": 0.3,
+"fibre": 2.0,
+"protein": 0.67,
+"sodium": 1.0,
+"sugars": 4.89,
+"calcium": 16.0,
+"carbs": 7.68,
+"kcal": 32.0,
+"iron": 0.41
+}
+},
+{
+"key": "guava",
+"name": "Guava",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": null,
+"fdc_id": 173044,
+"usda_name": "Guavas, common, raw",
+"per_100g": {
+"carbs": 14.32,
+"kcal": 68.0,
+"sugars": 8.92,
+"fibre": 5.4,
+"iron": 0.26,
+"sodium": 2.0,
+"protein": 2.55,
+"fat": 0.95,
+"calcium": 18.0
+}
+},
+{
+"key": "amla",
+"name": "Amla",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Fruit",
+"proxy": "European gooseberry",
+"fdc_id": 173030,
+"usda_name": "Gooseberries, raw",
+"per_100g": {
+"fat": 0.58,
+"carbs": 10.18,
+"kcal": 44.0,
+"calcium": 25.0,
+"protein": 0.88,
+"fibre": 4.3,
+"iron": 0.31,
+"sodium": 1.0
+}
+},
+{
+"key": "dates",
+"name": "Dates",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Dry fruit",
+"proxy": null,
+"fdc_id": 168191,
+"usda_name": "Dates, medjool",
+"per_100g": {
+"fat": 0.15,
+"sugars": 66.47,
+"calcium": 64.0,
+"protein": 1.81,
+"fibre": 6.7,
+"iron": 0.9,
+"sodium": 1.0,
+"carbs": 74.97,
+"kcal": 277.0
+}
+},
+{
+"key": "raisins",
+"name": "Raisins",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Dry fruit",
+"proxy": null,
+"fdc_id": 168165,
+"usda_name": "Raisins, dark, seedless",
+"per_100g": {
+"fibre": 4.5,
+"iron": 1.79,
+"sodium": 26.0,
+"protein": 3.3,
+"fat": 0.25,
+"carbs": 79.32,
+"sugars": 65.18,
+"calcium": 62.0,
+"kcal": 299.0
+}
+},
+{
+"key": "figs",
+"name": "Dried figs",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Dry fruit",
+"proxy": null,
+"fdc_id": 174665,
+"usda_name": "Figs, dried, uncooked",
+"per_100g": {
+"carbs": 63.87,
+"kcal": 249.0,
+"protein": 3.3,
+"fibre": 9.8,
+"iron": 2.03,
+"sodium": 10.0,
+"fat": 0.93,
+"sugars": 47.92,
+"calcium": 162.0
+}
+},
+{
+"key": "almonds",
+"name": "Almonds",
+"allergens": [
+"nuts"
+],
+"diet_class": "vegan",
+"aisle": "Dry fruit",
+"proxy": null,
+"fdc_id": 170567,
+"usda_name": "Nuts, almonds",
+"per_100g": {
+"protein": 21.15,
+"fibre": 12.5,
+"iron": 3.71,
+"fat": 49.93,
+"carbs": 21.55,
+"kcal": 579.0,
+"calcium": 269.0,
+"sodium": 1.0,
+"sugars": 4.35
+}
+},
+{
+"key": "cashews",
+"name": "Cashews",
+"allergens": [
+"nuts"
+],
+"diet_class": "vegan",
+"aisle": "Dry fruit",
+"proxy": null,
+"fdc_id": 170162,
+"usda_name": "Nuts, cashew nuts, raw",
+"per_100g": {
+"protein": 18.22,
+"iron": 6.68,
+"sodium": 12.0,
+"calcium": 37.0,
+"fat": 43.85,
+"carbs": 30.19,
+"kcal": 553.0,
+"fibre": 3.3,
+"sugars": 5.91
+}
+},
+{
+"key": "walnuts",
+"name": "Walnuts",
+"allergens": [
+"nuts"
+],
+"diet_class": "vegan",
+"aisle": "Dry fruit",
+"proxy": null,
+"fdc_id": 170187,
+"usda_name": "Nuts, walnuts, english",
+"per_100g": {
+"calcium": 98.0,
+"carbs": 13.71,
+"kcal": 654.0,
+"sugars": 2.61,
+"protein": 15.23,
+"fibre": 6.7,
+"iron": 2.91,
+"sodium": 2.0,
+"fat": 65.21
+}
+},
+{
+"key": "pistachios",
+"name": "Pistachios",
+"allergens": [
+"nuts"
+],
+"diet_class": "vegan",
+"aisle": "Dry fruit",
+"proxy": null,
+"fdc_id": 170184,
+"usda_name": "Nuts, pistachio nuts, raw",
+"per_100g": {
+"iron": 3.92,
+"sodium": 1.0,
+"sugars": 7.66,
+"calcium": 105.0,
+"fat": 45.32,
+"carbs": 27.17,
+"kcal": 560.0,
+"fibre": 10.6,
+"protein": 20.16
+}
+},
+{
+"key": "peanuts",
+"name": "Peanuts",
+"allergens": [
+"peanut"
+],
+"diet_class": "vegan",
+"aisle": "Dry fruit",
+"proxy": null,
+"fdc_id": 172430,
+"usda_name": "Peanuts, all types, raw",
+"per_100g": {
+"fibre": 8.5,
+"sugars": 4.72,
+"sodium": 18.0,
+"iron": 4.58,
+"protein": 25.8,
+"calcium": 92.0,
+"fat": 49.24,
+"carbs": 16.13,
+"kcal": 567.0
+}
+},
+{
+"key": "peanut_butter",
+"name": "Unsweetened peanut butter",
+"allergens": [
+"peanut"
+],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 172470,
+"usda_name": "Peanut butter, smooth style, without salt",
+"per_100g": {
+"sodium": 17.0,
+"protein": 22.21,
+"fibre": 5.0,
+"iron": 1.74,
+"sugars": 10.49,
+"calcium": 49.0,
+"fat": 51.36,
+"carbs": 22.31,
+"kcal": 598.0
+}
+},
+{
+"key": "sesame",
+"name": "Sesame seeds",
+"allergens": [
+"sesame"
+],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 170150,
+"usda_name": "Seeds, sesame seeds, whole, dried",
+"per_100g": {
+"sugars": 0.3,
+"protein": 17.73,
+"fibre": 11.8,
+"iron": 14.55,
+"sodium": 11.0,
+"fat": 49.67,
+"carbs": 23.45,
+"kcal": 573.0,
+"calcium": 975.0
+}
+},
+{
+"key": "tahini",
+"name": "Tahini",
+"allergens": [
+"sesame"
+],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 170189,
+"usda_name": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
+"per_100g": {
+"sugars": 0.49,
+"fat": 53.76,
+"carbs": 21.19,
+"kcal": 595.0,
+"calcium": 426.0,
+"protein": 17.0,
+"fibre": 9.3,
+"iron": 8.95,
+"sodium": 115.0
+}
+},
+{
+"key": "chia",
+"name": "Chia seeds",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 170554,
+"usda_name": "Seeds, chia seeds, dried",
+"per_100g": {
+"protein": 16.54,
+"fibre": 34.4,
+"iron": 7.72,
+"sodium": 16.0,
+"fat": 30.74,
+"carbs": 42.12,
+"kcal": 486.0,
+"calcium": 631.0
+}
+},
+{
+"key": "flax",
+"name": "Ground flaxseed",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 169414,
+"usda_name": "Seeds, flaxseed",
+"per_100g": {
+"calcium": 255.0,
+"fat": 42.16,
+"fibre": 27.3,
+"iron": 5.73,
+"sodium": 30.0,
+"protein": 18.29,
+"sugars": 1.55,
+"carbs": 28.88,
+"kcal": 534.0
+}
+},
+{
+"key": "pumpkin_seeds",
+"name": "Pumpkin seeds",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 170556,
+"usda_name": "Seeds, pumpkin and squash seed kernels, dried",
+"per_100g": {
+"carbs": 10.71,
+"kcal": 559.0,
+"protein": 30.23,
+"fibre": 6.0,
+"iron": 8.82,
+"sodium": 7.0,
+"sugars": 1.4,
+"calcium": 46.0,
+"fat": 49.05
+}
+},
+{
+"key": "sunflower_seeds",
+"name": "Sunflower seeds",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 170562,
+"usda_name": "Seeds, sunflower seed kernels, dried",
+"per_100g": {
+"protein": 20.78,
+"fibre": 8.6,
+"iron": 5.25,
+"sodium": 9.0,
+"fat": 51.46,
+"sugars": 2.62,
+"calcium": 78.0,
+"carbs": 20.0,
+"kcal": 584.0
+}
+},
+{
+"key": "makhana",
+"name": "Makhana (fox nuts)",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": "dried lotus seeds",
+"fdc_id": 170149,
+"usda_name": "Seeds, lotus seeds, dried",
+"per_100g": {
+"fat": 1.97,
+"carbs": 64.47,
+"kcal": 332.0,
+"calcium": 163.0,
+"protein": 15.41,
+"iron": 3.53,
+"sodium": 5.0
+}
+},
+{
+"key": "jaggery",
+"name": "Jaggery",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": "brown sugar",
+"fdc_id": 168833,
+"usda_name": "Sugars, brown",
+"per_100g": {
+"fat": 0.0,
+"carbs": 98.09,
+"kcal": 380.0,
+"sugars": 97.02,
+"calcium": 83.0,
+"protein": 0.12,
+"fibre": 0.0,
+"iron": 0.71,
+"sodium": 28.0
+}
+},
+{
+"key": "sugar",
+"name": "Sugar",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 169655,
+"usda_name": "Sugars, granulated",
+"per_100g": {
+"protein": 0.0,
+"iron": 0.05,
+"sodium": 1.0,
+"fat": 0.0,
+"kcal": 387.0,
+"calcium": 1.0,
+"sugars": 99.8,
+"carbs": 99.98,
+"fibre": 0.0
+}
+},
+{
+"key": "honey",
+"name": "Honey",
+"allergens": [],
+"diet_class": "veg",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 169640,
+"usda_name": "Honey",
+"per_100g": {
+"protein": 0.3,
+"fibre": 0.2,
+"iron": 0.42,
+"sodium": 4.0,
+"fat": 0.0,
+"carbs": 82.4,
+"kcal": 304.0,
+"calcium": 6.0,
+"sugars": 82.12
+}
+},
+{
+"key": "cocoa",
+"name": "Cocoa powder",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 169593,
+"usda_name": "Cocoa, dry powder, unsweetened",
+"per_100g": {
+"sugars": 1.75,
+"carbs": 57.9,
+"kcal": 228.0,
+"fibre": 37.0,
+"iron": 13.86,
+"sodium": 21.0,
+"protein": 19.6,
+"fat": 13.7,
+"calcium": 128.0
+}
+},
+{
+"key": "baking_powder",
+"name": "Baking powder",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 172803,
+"usda_name": "Leavening agents, baking powder, double-acting, sodium aluminum sulfate",
+"per_100g": {
+"fibre": 0.2,
+"protein": 0.0,
+"iron": 11.02,
+"sodium": 10600.0,
+"fat": 0.0,
+"carbs": 27.7,
+"kcal": 53.0,
+"calcium": 5876.0,
+"sugars": 0.0
+}
+},
+{
+"key": "baking_soda",
+"name": "Baking soda",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 175040,
+"usda_name": "Leavening agents, baking soda",
+"per_100g": {
+"fibre": 0.0,
+"fat": 0.0,
+"carbs": 0.0,
+"kcal": 0.0,
+"calcium": 0.0,
+"protein": 0.0,
+"iron": 0.0,
+"sodium": 27360.0,
+"sugars": 0.0
+}
+},
+{
+"key": "salt",
+"name": "Salt",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": 173468,
+"usda_name": "Salt, table",
+"per_100g": {
+"fibre": 0.0,
+"iron": 0.33,
+"sodium": 38758.0,
+"protein": 0.0,
+"fat": 0.0,
+"carbs": 0.0,
+"kcal": 0.0,
+"calcium": 24.0,
+"sugars": 0.0
+}
+},
+{
+"key": "cumin",
+"name": "Cumin seeds",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": 170923,
+"usda_name": "Spices, cumin seed",
+"per_100g": {
+"protein": 17.81,
+"fibre": 10.5,
+"iron": 66.36,
+"sodium": 168.0,
+"fat": 22.27,
+"carbs": 44.24,
+"kcal": 375.0,
+"calcium": 931.0,
+"sugars": 2.25
+}
+},
+{
+"key": "mustard",
+"name": "Mustard seeds",
+"allergens": [
+"mustard"
+],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": 170929,
+"usda_name": "Spices, mustard seed, ground",
+"per_100g": {
+"sugars": 6.79,
+"protein": 26.08,
+"fibre": 12.2,
+"iron": 9.21,
+"sodium": 13.0,
+"calcium": 266.0,
+"fat": 36.24,
+"carbs": 28.09,
+"kcal": 508.0
+}
+},
+{
+"key": "turmeric",
+"name": "Turmeric",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": 172231,
+"usda_name": "Spices, turmeric, ground",
+"per_100g": {
+"sugars": 3.21,
+"fat": 3.25,
+"carbs": 67.14,
+"kcal": 312.0,
+"calcium": 168.0,
+"protein": 9.68,
+"fibre": 22.7,
+"iron": 55.0,
+"sodium": 27.0
+}
+},
+{
+"key": "chilli_powder",
+"name": "Red chilli powder",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": 171319,
+"usda_name": "Spices, chili powder",
+"per_100g": {
+"sugars": 7.19,
+"sodium": 2867.0,
+"fat": 14.28,
+"carbs": 49.7,
+"kcal": 282.0,
+"calcium": 330.0,
+"protein": 13.46,
+"fibre": 34.8,
+"iron": 17.3
+}
+},
+{
+"key": "coriander_powder",
+"name": "Coriander powder",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": 170922,
+"usda_name": "Spices, coriander seed",
+"per_100g": {
+"fat": 17.77,
+"carbs": 54.99,
+"kcal": 298.0,
+"calcium": 709.0,
+"iron": 16.32,
+"sodium": 35.0,
+"protein": 12.37,
+"fibre": 41.9
+}
+},
+{
+"key": "pepper",
+"name": "Black pepper",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": 170931,
+"usda_name": "Spices, pepper, black",
+"per_100g": {
+"fat": 3.26,
+"sugars": 0.64,
+"carbs": 63.95,
+"kcal": 251.0,
+"calcium": 443.0,
+"protein": 10.39,
+"fibre": 25.3,
+"iron": 9.71,
+"sodium": 20.0
+}
+},
+{
+"key": "cinnamon",
+"name": "Cinnamon",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": 171320,
+"usda_name": "Spices, cinnamon, ground",
+"per_100g": {
+"sugars": 2.17,
+"iron": 8.32,
+"fibre": 53.1,
+"protein": 3.99,
+"sodium": 10.0,
+"calcium": 1002.0,
+"fat": 1.24,
+"carbs": 80.59,
+"kcal": 247.0
+}
+},
+{
+"key": "cardamom",
+"name": "Cardamom",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": 170919,
+"usda_name": "Spices, cardamom",
+"per_100g": {
+"iron": 13.97,
+"sodium": 18.0,
+"protein": 10.76,
+"fat": 6.7,
+"carbs": 68.47,
+"kcal": 311.0,
+"calcium": 383.0,
+"fibre": 28.0
+}
+},
+{
+"key": "fenugreek",
+"name": "Fenugreek seeds",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": 171324,
+"usda_name": "Spices, fenugreek seed",
+"per_100g": {
+"fat": 6.41,
+"carbs": 58.35,
+"kcal": 323.0,
+"calcium": 176.0,
+"protein": 23.0,
+"iron": 33.53,
+"sodium": 67.0,
+"fibre": 24.6
+}
+},
+{
+"key": "garam_masala",
+"name": "Garam masala",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": null,
+"usda_name": null,
+"per_100g": null
+},
+{
+"key": "sambar_powder",
+"name": "Sambar powder",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": null,
+"usda_name": null,
+"per_100g": null
+},
+{
+"key": "hing",
+"name": "Asafoetida (hing)",
+"allergens": [
+"gluten"
+],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": null,
+"fdc_id": null,
+"usda_name": null,
+"per_100g": null
+},
+{
+"key": "herbs",
+"name": "Dried mixed herbs",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Spices",
+"proxy": "oregano",
+"fdc_id": 171328,
+"usda_name": "Spices, oregano, dried",
+"per_100g": {
+"sugars": 4.09,
+"fat": 4.28,
+"carbs": 68.92,
+"kcal": 265.0,
+"calcium": 1597.0,
+"fibre": 42.5,
+"iron": 36.8,
+"sodium": 25.0,
+"protein": 9.0
+}
+},
+{
+"key": "vanilla",
+"name": "Vanilla extract",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 173471,
+"usda_name": "Vanilla extract",
+"per_100g": {
+"calcium": 11.0,
+"fat": 0.06,
+"carbs": 12.65,
+"kcal": 288.0,
+"protein": 0.06,
+"fibre": 0.0,
+"iron": 0.12,
+"sodium": 9.0,
+"sugars": 12.65
+}
+},
+{
+"key": "soy_sauce",
+"name": "Soy sauce",
+"allergens": [
+"soy",
+"gluten"
+],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 174277,
+"usda_name": "Soy sauce made from soy and wheat (shoyu)",
+"per_100g": {
+"fat": 0.57,
+"carbs": 4.93,
+"sugars": 0.4,
+"calcium": 33.0,
+"protein": 8.14,
+"iron": 1.45,
+"sodium": 5493.0,
+"kcal": 53.0,
+"fibre": 0.8
+}
+},
+{
+"key": "vinegar",
+"name": "Vinegar",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": 172237,
+"usda_name": "Vinegar, distilled",
+"per_100g": {
+"fat": 0.0,
+"sugars": 0.04,
+"protein": 0.0,
+"iron": 0.03,
+"sodium": 2.0,
+"fibre": 0.0,
+"carbs": 0.04,
+"kcal": 18.0,
+"calcium": 6.0
+}
+},
+{
+"key": "kokum",
+"name": "Kokum petals",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pantry",
+"proxy": null,
+"fdc_id": null,
+"usda_name": null,
+"per_100g": null
+},
+{
+"key": "water",
+"name": "Water",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "-",
+"proxy": null,
+"fdc_id": null,
+"usda_name": null,
+"per_100g": null
+},
+{
+"key": "chapati",
+"name": "Chapati or roti",
+"allergens": [
+"gluten"
+],
+"diet_class": "vegan",
+"aisle": "Bakery",
+"proxy": null,
+"fdc_id": 171844,
+"usda_name": "Bread, chapati or roti, plain, commercially prepared",
+"per_100g": {
+"fat": 7.45,
+"carbs": 46.36,
+"kcal": 297.0,
+"sugars": 2.72,
+"calcium": 93.0,
+"protein": 11.25,
+"fibre": 4.9,
+"iron": 3.01,
+"sodium": 409.0
+}
+},
+{
+"key": "rice_cooked",
+"name": "Cooked rice",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Grains",
+"proxy": null,
+"fdc_id": 168935,
+"usda_name": "Rice, white, long-grain, regular, cooked, unenriched, with salt",
+"per_100g": {
+"sugars": 0.05,
+"fibre": 0.4,
+"iron": 0.2,
+"protein": 2.69,
+"sodium": 382.0,
+"fat": 0.28,
+"carbs": 28.17,
+"kcal": 130.0,
+"calcium": 10.0
+}
+},
+{
+"key": "lentils_cooked",
+"name": "Cooked lentils (dal)",
+"allergens": [],
+"diet_class": "vegan",
+"aisle": "Pulses",
+"proxy": null,
+"fdc_id": 172421,
+"usda_name": "Lentils, mature seeds, cooked, boiled, without salt",
+"per_100g": {
+"sugars": 1.8,
+"carbs": 20.13,
+"kcal": 116.0,
+"protein": 9.02,
+"fibre": 7.9,
+"iron": 3.33,
+"sodium": 2.0,
+"fat": 0.38,
+"calcium": 19.0
+}
+}
+]
+}

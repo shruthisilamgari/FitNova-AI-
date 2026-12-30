@@ -1,0 +1,8 @@
+.pgdata
+.venv
+.env
+node_modules
+var
+backend/tests
+frontend/tests
+docs

@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "fitnova", "runtimeExecutable": "python", "runtimeArgs": ["scripts/dev.py", "serve"], "port": 8010 }
+  ]
+}

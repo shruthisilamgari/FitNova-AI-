@@ -1,0 +1,15 @@
+[project]
+name = "fitnova-ai"
+version = "1.0.0"
+description = "FitNova AI: a wellness web app for movement, food and small daily habits"
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+packages = []
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.vercel]
+entrypoint = "server:app"

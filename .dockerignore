@@ -1,0 +1,11 @@
+.git
+.pgdata
+.venv
+.env
+node_modules
+var
+**/__pycache__
+**/.pytest_cache
+backend/tests
+frontend/tests
+docs

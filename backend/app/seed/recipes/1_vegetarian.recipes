@@ -1,0 +1,733 @@
+# @ slug | title | books | cuisine | categories | seasons | prep | cook | difficulty | servings | budget | art
+# > summary   * rest note   - amount | food:grams | label (optional)   1. step   ~ swap   ! serving note
+@ idli | Idli | veg,plant | South Indian | breakfast,tiffin | | 25 | 12 | medium | 4 | low | round:4:#FFFDF5:leaf
+> Soft steamed rice and urad cakes, light on oil and easy to digest.
+* Soak 5 hours, then ferment 8 to 12 hours
+- 2 cups | rice:380 | Idli rice (parboiled)
+- 1/2 cup | urad:100 | Whole white urad dal
+- 1/2 tsp | fenugreek:2
+- 1 1/2 tsp | salt:8
+- 1 tsp | oil:5 | Oil, for the moulds
+1. Wash the rice and dal separately. Soak the rice in one bowl, and the dal with fenugreek in another, for 5 hours.
+2. Grind the dal with cold water until pale, thick and fluffy. Grind the rice to a slightly grainy paste.
+3. Mix both batters with the salt using your hand, then cover loosely and leave somewhere warm for 8 to 12 hours until risen and bubbly.
+4. Grease the idli moulds and fill each hollow three-quarters full without stirring the batter flat.
+5. Steam for 10 to 12 minutes, until a wet knife comes out clean. Rest 2 minutes before scooping them out.
+~ Swap half the rice for foxtail millet for a nuttier idli.
+~ In cold weather, ferment in an oven with only the light on.
+! Serve with sambar and coconut chutney to add protein and vegetables.
+
+@ dosa | Plain Dosa | veg,plant | South Indian | breakfast,tiffin,dinner | | 20 | 20 | medium | 4 | low | fold:#E0A458:leaf
+> Crisp fermented crêpe made from rice and urad dal.
+* Soak 5 hours, then ferment 8 to 12 hours
+- 2 cups | rice:380 | Dosa rice (parboiled)
+- 1/2 cup | urad:100 | Urad dal
+- 2 tbsp | poha:20
+- 1/2 tsp | fenugreek:2
+- 1 1/2 tsp | salt:8
+- 2 tbsp | oil:28
+1. Soak rice, dal and fenugreek together for 5 hours. Add the poha for the last 30 minutes.
+2. Drain and grind to a smooth, pouring batter. Stir in salt, cover and ferment overnight.
+3. Heat a flat pan on medium. Sprinkle a few drops of water; when they sizzle away, wipe the pan with an oiled cloth.
+4. Pour a ladle of batter in the centre and spread it outward in thin circles.
+5. Drizzle a little oil around the edge. Cook until golden underneath, then fold and lift.
+~ Fill with spiced potato for masala dosa.
+~ Replace 1 cup of rice with ragi flour for ragi dosa.
+! Pair with sambar and a vegetable side.
+
+@ pesarattu | Pesarattu | veg,plant | South Indian | breakfast,tiffin,quick | | 15 | 15 | easy | 3 | low | fold:#9CB95A:onion,leaf
+> Andhra-style green gram dosa with ginger. No fermentation needed.
+* Soak 4 to 6 hours
+- 1 cup | moong:200 | Whole green moong
+- 2 tbsp | rice:25
+- 1 inch | ginger:8
+- 2 | chilli:10
+- 1/2 tsp | cumin:1
+- 1 small | onion:80 | Onion, finely chopped
+- 1 tsp | salt:5
+- 4 tsp | oil:18
+1. Soak the moong and rice together for 4 to 6 hours, then drain.
+2. Grind with ginger, chilli, cumin, salt and about 3/4 cup of water to a batter that coats a spoon.
+3. Spread a ladleful on a hot pan, scatter chopped onion over it and press gently.
+4. Drizzle with oil and cook on medium until crisp and golden. Flip for 30 seconds if you like it soft on both sides.
+~ Fold in a spoon of vegetable upma to make MLA pesarattu.
+! Traditionally eaten with ginger chutney.
+
+@ vegetable-upma | Vegetable Upma | veg | South Indian | breakfast,quick | | 10 | 15 | easy | 3 | low | bowl:#F2DFA7:pea,carrot,leaf
+> Savoury semolina cooked soft with vegetables, curry leaves and mustard.
+- 1 cup | rava:170
+- 1 | onion:110
+- 1 small | carrot:60
+- 1/4 cup | peas:40
+- 6 | beans:40
+- 1 inch | ginger:8
+- 1 | chilli:5
+- 1 tsp | mustard:3
+- 1 tbsp | urad:12
+- 10 | curry_leaves:2
+- 1 tbsp | ghee:13
+- 1 tsp | salt:5
+- 1 tbsp | lemon_juice:15
+1. Dry-roast the rava on low heat for 5 minutes until it smells nutty but stays pale. Tip it out.
+2. Warm the ghee. Splutter the mustard, then add urad dal and cook until golden. Add curry leaves, ginger, chilli and onion.
+3. Add the chopped vegetables and cook for 3 minutes. Pour in 2 1/2 cups of hot water with the salt and boil.
+4. Lower the heat and rain in the rava with one hand while stirring with the other.
+5. Cover for 3 minutes on low, then finish with lemon juice.
+~ Use oil instead of ghee to make it vegan.
+~ Use broken millet in place of rava if you avoid gluten.
+! A spoon of peanuts or a bowl of curd adds protein.
+
+@ poha | Kanda Poha | veg,plant | West Indian | breakfast,tiffin,quick | | 10 | 10 | easy | 3 | low | rice:#F5D76E:onion,leaf,lemon
+> Maharashtrian flattened rice with onion, peanuts and lemon.
+- 2 cups | poha:160 | Thick poha
+- 1 large | onion:150
+- 3 tbsp | peanuts:30
+- 1/4 cup | peas:40
+- 1 tsp | mustard:3
+- 1/2 tsp | turmeric:1
+- 2 | chilli:10
+- 10 | curry_leaves:2
+- 1 tbsp | oil:14
+- 1 tsp | salt:5
+- 1 tbsp | lemon_juice:15
+- 2 tbsp | coriander:8
+1. Rinse the poha in a sieve for a few seconds, drain well and leave for 5 minutes. The flakes should be soft but separate.
+2. Heat the oil and fry the peanuts until golden. Lift them out.
+3. Splutter the mustard in the same oil. Add curry leaves, chilli and onion, and cook until soft. Add the peas and turmeric.
+4. Fold in the poha and salt. Cover and steam on low for 2 minutes.
+5. Finish with lemon juice, coriander and the peanuts.
+~ Leave out the peanuts and use roasted chana for a peanut-free bowl.
+
+@ ragi-java | Ragi Java | veg,plant | South Indian | breakfast,drinks | summer | 5 | 10 | easy | 2 | low | glass:#B08968:none
+> A cooling finger-millet drink from Andhra and Telangana kitchens.
+- 4 tbsp | ragi:40
+- 3 cups | water:700
+- 1/2 tsp | salt:2
+- 1 small | onion:50 | Onion, finely chopped
+- 1/2 tsp | cumin:1 | Roasted cumin powder
+1. Whisk the ragi into 1 cup of cold water until there are no lumps.
+2. Bring the other 2 cups of water to a boil, then lower the heat and pour in the ragi while stirring.
+3. Simmer for 6 to 8 minutes, stirring often, until glossy and no longer raw-tasting.
+4. Cool. Thin with water and season with salt, cumin and onion.
+~ Stir in thin buttermilk once cool if you eat dairy.
+~ For a sweet version, use mashed banana and leave out the salt and onion.
+! Naturally gluten-free. No sugar is added.
+
+@ ragi-mudde | Ragi Mudde | veg,plant | South Indian | lunch,dinner | | 5 | 15 | medium | 2 | low | balls:#8A5A44:2
+> Karnataka's steamed finger-millet dumplings, made for dunking in hot saaru.
+- 1 cup | ragi:120
+- 1 1/2 cups | water:360
+- 1/2 tsp | salt:3
+- 1 tsp | oil:5
+1. Stir 1 tablespoon of the ragi into the cold water with salt and oil, then bring to a boil.
+2. Tip the remaining flour in the middle of the pan as a mound. Do not stir. Cover and cook on low for 4 minutes.
+3. Mix hard with a wooden stick or strong spoon until it forms a smooth, lump-free mass.
+4. Cover on the lowest heat for 2 minutes. With wet hands, shape into two balls while still warm.
+~ Use half ragi and half jowar flour for a milder taste.
+! Eat with a dal or vegetable saaru, which brings the protein.
+
+@ moong-dal-chilla | Moong Dal Chilla | veg,plant | North Indian | breakfast,tiffin,dinner | | 15 | 15 | easy | 3 | low | fold:#E6C04A:tomato,leaf
+> Savoury split-moong pancakes with vegetables in the batter.
+* Soak 3 hours
+- 1 cup | moong:200 | Split yellow moong dal
+- 1 small | onion:70
+- 1 small | carrot:50
+- 1/2 | capsicum:60
+- 1 inch | ginger:8
+- 1 | chilli:5
+- 1/4 tsp | turmeric:1
+- 1 tsp | salt:5
+- 4 tsp | oil:18
+1. Soak the dal for 3 hours. Drain and grind with ginger, chilli and about 1/2 cup of water until smooth.
+2. Stir in turmeric, salt and the finely chopped vegetables.
+3. Spread a ladleful on a medium-hot greased pan to about 4 mm thick.
+4. Cook 2 to 3 minutes until the edges lift. Flip and cook 2 minutes more.
+~ Crumble paneer or tofu inside before folding.
+
+@ besan-chilla | Besan Chilla | veg,plant | North Indian | breakfast,tiffin,quick | | 10 | 12 | easy | 2 | low | fold:#EDB83D:onion,tomato
+> Gram-flour pancakes ready in twenty minutes.
+- 1 cup | besan:110
+- 1 small | onion:70
+- 1 small | tomato:80
+- 1 | chilli:5
+- 2 tbsp | coriander:8
+- 1/4 tsp | turmeric:1
+- 1/2 tsp | cumin:1
+- 3/4 tsp | salt:4
+- 3 tsp | oil:14
+1. Whisk the besan with spices, salt and about 3/4 cup of water into a smooth pouring batter. Rest 5 minutes.
+2. Stir in the finely chopped onion, tomato, chilli and coriander.
+3. Pour a ladleful on a greased pan and spread gently.
+4. Cook on medium for 3 minutes on the first side and 2 on the second, until no wet spots remain.
+~ Add grated bottle gourd or spinach to the batter.
+! Serve with mint chutney or curd.
+
+@ millet-pancakes | Banana Millet Pancakes | veg | International | breakfast,desserts | | 10 | 15 | easy | 3 | medium | stack:#D9A066:banana,berry
+> Soft pancakes sweetened with ripe banana.
+- 1 cup | bajra:120 | Foxtail or little millet flour
+- 1 large | banana:130 | Very ripe banana
+- 3/4 cup | milk:180
+- 2 tbsp | yogurt:30
+- 1 tsp | baking_powder:4
+- 1/2 tsp | cinnamon:1
+- 2 tsp | ghee:9
+1. Mash the banana until smooth, then whisk in the milk and yogurt.
+2. Fold in the flour, baking powder and cinnamon. Rest the batter for 5 minutes.
+3. Drop small ladlefuls on a lightly greased pan over medium-low heat.
+4. Flip when bubbles form on top and the edges look set, about 2 minutes. Cook 1 to 2 minutes more.
+~ Use soy milk with a teaspoon of lemon juice in place of milk and yogurt.
+! No added sugar. The sweetness comes from the banana.
+
+@ vegetable-paratha | Mixed Vegetable Paratha | veg | North Indian | breakfast,lunch,tiffin | winter | 25 | 20 | medium | 4 | low | round:2:#D8A25E:leaf
+> Whole-wheat flatbread stuffed with spiced seasonal vegetables.
+- 2 cups | atta:240
+- 1 medium | potato:130 | Potato, boiled and mashed
+- 1 cup | cauliflower:100 | Cauliflower, grated
+- 1 small | carrot:60 | Carrot, grated
+- 1/2 tsp | cumin:1
+- 1/2 tsp | garam_masala:1
+- 1 tsp | salt:6
+- 2 tbsp | coriander:8
+- 2 tbsp | ghee:26
+1. Knead the atta with half the salt and about 3/4 cup of water into a soft dough. Rest 15 minutes.
+2. Salt the grated vegetables, wait 5 minutes and squeeze out the liquid. Mix with potato, spices and coriander.
+3. Divide the dough into 8. Roll each ball small, place filling in the middle, gather the edges and seal.
+4. Dust with flour and roll gently to about 15 cm.
+5. Cook on a hot tawa, brushing each side lightly with ghee, until brown spots appear.
+~ Use crumbled paneer or tofu for a higher-protein filling.
+! Serve with plain curd and a salad.
+
+@ palak-paneer | Palak Paneer | veg | North Indian | lunch,dinner | winter | 15 | 20 | medium | 4 | medium | bowl:#5E9C57:paneer
+> Paneer cubes in a smooth spinach gravy.
+- 400 g | spinach:400
+- 200 g | paneer:200
+- 1 large | onion:140
+- 1 | tomato:110
+- 5 cloves | garlic:15
+- 1 inch | ginger:8
+- 1 | chilli:5
+- 1 tsp | cumin:2
+- 1/2 tsp | garam_masala:1
+- 1 tbsp | oil:14
+- 1 tsp | salt:5
+1. Blanch the spinach in boiling water for 1 minute, then move it to cold water. Drain and blend smooth.
+2. Heat the oil, crackle the cumin, then brown the onion. Add garlic, ginger and chilli for 1 minute.
+3. Add the tomato and salt and cook until soft.
+4. Pour in the spinach and a splash of water. Simmer 4 minutes without a lid to keep it green.
+5. Fold in paneer and garam masala and warm through for 2 minutes.
+~ Use firm tofu in place of paneer for a vegan dish.
+
+@ paneer-bhurji | Paneer Bhurji | veg | North Indian | breakfast,dinner,quick | | 10 | 10 | easy | 3 | medium | bowl:#F0B65A:capsicum,tomato,leaf
+> Crumbled paneer scrambled with onion, tomato and capsicum.
+- 250 g | paneer:250
+- 1 | onion:110
+- 1 large | tomato:140
+- 1 small | capsicum:90
+- 1/2 tsp | cumin:1
+- 1/4 tsp | turmeric:1
+- 1/2 tsp | chilli_powder:1
+- 1 tbsp | oil:14
+- 3/4 tsp | salt:4
+- 2 tbsp | coriander:8
+1. Heat the oil and crackle the cumin. Cook the onion until translucent.
+2. Add tomato, spices and salt. Cook until the oil begins to separate.
+3. Add the capsicum for 2 minutes so it keeps some bite.
+4. Stir in the crumbled paneer and cook 2 minutes only, so it stays soft. Finish with coriander.
+~ Crumbled firm tofu works the same way.
+
+@ vegetable-pulao | Vegetable Pulao | veg,plant | North Indian | lunch,dinner | | 15 | 20 | easy | 4 | low | rice:#F6E7B4:pea,carrot,leaf
+> One-pot basmati with whole spices and four vegetables.
+- 1 1/2 cups | rice:280 | Basmati rice
+- 1 | onion:110
+- 1 | carrot:70
+- 1/2 cup | peas:75
+- 8 | beans:55
+- 1 cup | cauliflower:100
+- 1 inch | ginger:8
+- 1 tsp | cumin:2
+- 3 pods | cardamom:1
+- 1 1/2 tbsp | oil:20
+- 1 1/4 tsp | salt:7
+1. Rinse the rice until the water runs clear and soak for 20 minutes. Drain.
+2. Heat the oil with cumin and cardamom. Brown the onion lightly, then add the ginger.
+3. Stir in the vegetables and salt for 3 minutes.
+4. Add the rice and stir gently. Pour in 2 3/4 cups of hot water and bring to a boil.
+5. Cover and cook on the lowest heat for 12 minutes. Rest 5 minutes, then fluff with a fork.
+~ Use brown rice with 1 extra cup of water and 20 more minutes.
+! A bowl of raita or dal completes the meal.
+
+@ dal-tadka | Dal Tadka | veg | North Indian | lunch,dinner | | 10 | 25 | easy | 4 | low | bowl:#EDB13B:chilli,leaf
+> Everyday toor dal finished with a sizzling garlic and cumin tempering.
+- 1 cup | toor:200
+- 1 | tomato:110
+- 1 small | onion:80
+- 6 cloves | garlic:18
+- 1 tsp | cumin:2
+- 1/2 tsp | turmeric:1
+- 1/2 tsp | chilli_powder:1
+- 1 pinch | hing:0
+- 1 1/2 tbsp | ghee:20
+- 1 1/4 tsp | salt:7
+- 2 tbsp | coriander:8
+1. Rinse the dal well. Pressure-cook with turmeric and 3 cups of water for 4 whistles, or simmer until it collapses.
+2. Whisk until creamy, add salt and thin with hot water if you like.
+3. Heat half the ghee and soften the onion. Add the tomato and cook to a paste. Stir into the dal and simmer 5 minutes.
+4. Heat the remaining ghee. Add cumin, sliced garlic, hing and, off the heat, the chilli powder.
+5. Pour the tempering over the dal and cover for 1 minute. Add coriander.
+~ Use oil instead of ghee to make it vegan.
+~ Many brands of hing contain wheat. Choose a gluten-free one or leave it out if you need to.
+
+@ sambar | Vegetable Sambar | veg,plant | South Indian | breakfast,lunch,dinner | | 15 | 30 | medium | 5 | low | bowl:#C96F2E:carrot,leaf,drumstick
+> Tangy toor dal stew with drumstick and pumpkin.
+- 3/4 cup | toor:150
+- 1 | drumstick:80
+- 1 cup | pumpkin:120
+- 1 small | carrot:60
+- 8 | onion:100 | Small sambar onions
+- 1 | tomato:110
+- 1 tbsp | tamarind:15
+- 2 tbsp | sambar_powder:12
+- 1/2 tsp | turmeric:1
+- 1 tsp | mustard:3
+- 12 | curry_leaves:2
+- 1 tbsp | oil:14
+- 1 1/2 tsp | salt:8
+1. Pressure-cook the dal with turmeric until very soft, then mash.
+2. Soak the tamarind in 1/2 cup of hot water, squeeze and strain.
+3. Simmer the vegetables in 2 cups of water with salt until almost tender, about 10 minutes.
+4. Add tamarind water and sambar powder and boil for 5 minutes to cook out the raw taste.
+5. Stir in the dal and simmer 5 minutes. Finish with mustard and curry leaves tempered in the oil.
+~ Any firm vegetable works: brinjal, radish, okra or bottle gourd.
+
+@ tomato-rasam | Tomato Rasam | veg,plant | South Indian | soups,dinner,quick | monsoon,winter | 10 | 15 | easy | 3 | low | bowl:#D4552B:leaf,seed
+> Thin, peppery tomato broth that is lovely on a rainy evening.
+- 3 | tomato:330
+- 2 tbsp | toor:25 | Toor dal, cooked and mashed
+- 1 tsp | tamarind:6
+- 1 tsp | pepper:2
+- 1 tsp | cumin:2
+- 4 cloves | garlic:12
+- 1/2 tsp | mustard:2
+- 10 | curry_leaves:2
+- 2 tsp | oil:9
+- 1 tsp | salt:6
+- 2 tbsp | coriander:8
+1. Crush the pepper, cumin and garlic coarsely.
+2. Mash the tomatoes by hand with tamarind and 2 cups of water. Add salt and simmer 8 minutes.
+3. Add the crushed spices and mashed dal with 1/2 cup of water. Heat until it froths, then turn off the heat before a full boil.
+4. Temper mustard and curry leaves in the oil and pour over. Finish with coriander.
+~ Skip the tamarind if the tomatoes are sour.
+
+@ vegetable-biryani | Vegetable Dum Biryani | veg | South Indian | lunch,dinner | winter | 30 | 40 | hard | 5 | medium | rice:#F0C173:carrot,mint,onion
+> Layered basmati, spiced vegetables, mint and saffron-coloured rice.
+- 2 cups | rice:370 | Basmati rice
+- 1 cup | cauliflower:110
+- 1 | carrot:80
+- 1/2 cup | peas:75
+- 10 | beans:70
+- 1 | potato:130
+- 1 cup | yogurt:240
+- 2 | onion:240
+- 1 tbsp | ginger:12
+- 6 cloves | garlic:18
+- 1 cup | mint:25
+- 1 tsp | chilli_powder:2
+- 1 1/2 tsp | garam_masala:3
+- 2 tbsp | oil:28
+- 2 tsp | salt:12
+1. Soak the rice for 30 minutes. Slice the onions and cook in the oil on medium until deep golden. Set half aside.
+2. Add ginger, garlic and spices to the pan, then the vegetables, yogurt and half the salt. Cook 8 minutes.
+3. Boil the rice in plenty of salted water until 70 percent done, about 5 minutes, then drain.
+4. Spread the vegetables in a heavy pot. Layer rice, mint and the saved onions over them.
+5. Seal with a tight lid and cook on the lowest heat for 20 minutes. Rest 10 minutes before opening.
+~ Add paneer, tofu or soaked soya chunks for more protein.
+! Serve with raita.
+
+@ rajma-rice | Rajma Chawal | veg,plant | North Indian | lunch,dinner | | 15 | 45 | medium | 4 | low | rice:#FFFDF5:bean,leaf
+> Slow-simmered kidney beans over steamed rice.
+* Soak the beans 8 hours
+- 1 1/4 cups | rajma:230
+- 1 cup | rice:190
+- 1 large | onion:150
+- 3 | tomato:330
+- 1 tbsp | ginger:12
+- 5 cloves | garlic:15
+- 1 tsp | cumin:2
+- 1 tbsp | coriander_powder:5
+- 1 tsp | garam_masala:2
+- 1 1/2 tbsp | oil:20
+- 1 1/2 tsp | salt:9
+1. Soak the beans overnight. Discard the water, cover with fresh water and boil hard for 10 minutes. This step is needed to make kidney beans safe.
+2. Pressure-cook for about 6 whistles until completely soft.
+3. Brown the onion with cumin in the oil. Add ginger, garlic, tomatoes, spices and salt and cook to a thick paste.
+4. Add the beans with their liquid. Crush a few against the side and simmer 20 minutes.
+5. Cook the rice and serve the beans over it.
+~ Use canned beans, rinsed, and skip steps 1 and 2.
+! A squeeze of lemon and raw onion on the side freshens the plate.
+
+@ quinoa-bowl | Rainbow Quinoa Bowl | veg | International | lunch,salads | | 15 | 15 | easy | 2 | high | bowl:#F3E3B8:tomato,cucumber,corn,paneer
+> Fluffy quinoa with crisp vegetables, paneer and a lemon dressing.
+- 3/4 cup | quinoa:130
+- 80 g | paneer:80
+- 1 small | cucumber:120
+- 1 | tomato:110
+- 1/2 cup | corn:80
+- 1/2 | red_capsicum:70
+- 1 tbsp | olive_oil:14
+- 2 tbsp | lemon_juice:30
+- 1/2 tsp | cumin:1 | Roasted cumin powder
+- 3/4 tsp | salt:4
+1. Rinse the quinoa well to remove its bitter coating. Simmer in 1 1/2 cups of water for 12 minutes, then rest covered for 5.
+2. Steam the corn for 4 minutes. Toast the paneer cubes in a dry pan.
+3. Whisk oil, lemon, cumin and salt.
+4. Toss everything together while the quinoa is slightly warm.
+~ Use foxtail millet in place of quinoa. It costs less and cooks the same way.
+
+@ vegetable-soup | Garden Vegetable Soup | veg,plant | International | soups,dinner | winter,monsoon | 15 | 20 | easy | 4 | low | bowl:#E58B4A:carrot,pea,leaf
+> A clear, chunky soup for using up whatever is in the crisper.
+- 1 | carrot:80
+- 1 cup | cabbage:90
+- 8 | beans:55
+- 1/2 cup | corn:80
+- 1 | tomato:110
+- 1 small | onion:80
+- 4 cloves | garlic:12
+- 2 tsp | olive_oil:9
+- 1/2 tsp | pepper:1
+- 1 tsp | salt:6
+1. Soften the onion and garlic in the oil for 4 minutes.
+2. Add the diced hard vegetables and stir for 2 minutes. Add the tomato.
+3. Pour in 4 cups of water with the salt. Simmer for 12 minutes.
+4. Add the cabbage and corn for the last 4 minutes. Finish with pepper.
+~ Add a handful of cooked lentils or pasta to make it a full meal.
+
+@ paneer-veg-sandwich | Grilled Paneer Sandwich | veg | International | breakfast,tiffin,quick | | 10 | 8 | easy | 2 | medium | sandwich:#D9A25C:paneer,cucumber,tomato
+> Whole-wheat toastie with mint chutney, paneer and vegetables.
+- 4 slices | bread:140
+- 100 g | paneer:100
+- 1/2 | cucumber:80
+- 1 | tomato:100
+- 1/4 | onion:30
+- 1/2 cup | mint:15
+- 1 | chilli:5
+- 1 tbsp | lemon_juice:15
+- 1 tsp | ghee:5
+- 1/2 tsp | salt:3
+1. Blend mint, chilli, lemon, salt and 1 tablespoon of water into a chutney.
+2. Spread the chutney on the bread. Layer thin slices of paneer, cucumber, tomato and onion.
+3. Close, brush lightly with ghee and grill for 3 to 4 minutes each side until crisp.
+~ Use hummus and tofu for a dairy-free version.
+
+@ sprouts-salad | Moong Sprouts Salad | veg,plant | West Indian | salads,tiffin,quick | summer | 10 | 5 | easy | 2 | low | bowl:#D7E8A6:tomato,onion,seed,lemon
+> Crunchy sprouted moong with tomato, onion and lemon.
+- 2 cups | moong_sprouts:200
+- 1 | tomato:100
+- 1 small | onion:60
+- 1/2 | cucumber:90
+- 1 | chilli:5
+- 2 tbsp | lemon_juice:30
+- 2 tbsp | coriander:8
+- 1/2 tsp | cumin:1 | Roasted cumin powder
+- 1/2 tsp | salt:3
+1. Rinse the sprouts and steam for 4 to 5 minutes. Cooking sprouts through lowers the risk of food poisoning, especially for children, older adults and in the monsoon.
+2. Cool, then toss with the chopped vegetables.
+3. Dress with lemon, cumin, salt and coriander just before eating.
+~ Add pomegranate seeds or boiled peanuts.
+
+@ roasted-makhana | Roasted Makhana | veg | North Indian | tiffin,quick | monsoon,winter | 2 | 10 | easy | 3 | medium | scatter:#FAF1DD
+> Crisp fox nuts with a hint of pepper. A good swap for fried snacks.
+- 3 cups | makhana:60
+- 2 tsp | ghee:9
+- 1/2 tsp | pepper:1
+- 1/4 tsp | turmeric:0.5
+- 1/3 tsp | salt:2
+1. Warm the ghee on low heat in a wide pan.
+2. Add the makhana and stir for 8 to 10 minutes. They are ready when one snaps cleanly between your fingers.
+3. Turn off the heat and toss with the spices and salt.
+4. Cool completely before storing in an airtight jar.
+~ Use coconut oil to make it vegan.
+! Whole makhana can be a choking risk for very young children.
+
+@ fruit-chaat | Seasonal Fruit Chaat | veg,plant | North Indian | tiffin,desserts,salads,quick | | 10 | 0 | easy | 3 | medium | bowl:#FFE2B8:banana,berry,mango,mint
+> Cut fruit with lemon, roasted cumin and a pinch of black salt.
+- 1 | apple:150
+- 1 | banana:110
+- 1 cup | papaya:140
+- 1/2 cup | pomegranate:80
+- 1 | orange:130
+- 1 tbsp | lemon_juice:15
+- 1/2 tsp | cumin:1 | Roasted cumin powder
+- 1/4 tsp | salt:1 | Black salt
+1. Wash all the fruit. Cut into similar bite-sized pieces.
+2. Toss at once with lemon juice so the apple and banana do not brown.
+3. Sprinkle with cumin and black salt. Eat within an hour of cutting.
+~ Use whatever is in season: guava in winter, mango in summer.
+! No added sugar.
+
+@ ragi-muffins | Ragi Banana Muffins | veg | International | desserts,tiffin | | 15 | 22 | easy | 8 | medium | muffin:#7A4B34
+> Dark, tender muffins with ripe banana and walnuts.
+- 1 cup | ragi:120
+- 1/2 cup | atta:60
+- 2 large | banana:260 | Very ripe bananas
+- 1/3 cup | jaggery:65 | Jaggery, grated
+- 1/2 cup | yogurt:120
+- 1/4 cup | oil:50
+- 1 1/2 tsp | baking_powder:6
+- 1/2 tsp | baking_soda:2
+- 1/4 cup | walnuts:28
+1. Heat the oven to 180 °C and line 8 muffin cups.
+2. Mash the bananas. Whisk in the jaggery until it dissolves, then the yogurt and oil.
+3. Sift in the flours, baking powder and soda. Fold until just combined. Stir in the walnuts.
+4. Fill the cups three-quarters full. Bake 20 to 22 minutes, until a skewer comes out clean.
+~ Use sunflower seeds in place of walnuts for a nut-free tin.
+! Contains added sugar from jaggery, about 8 g per muffin. One muffin is a serving.
+
+@ millet-cookies | Millet Coconut Cookies | veg | International | desserts,tiffin | | 15 | 15 | easy | 8 | medium | round:6:#C98F56
+> Crisp cookies made with millet flour and coconut. Two make a serving.
+- 1 cup | bajra:120 | Jowar flour
+- 1/2 cup | oats:45 | Oats, powdered
+- 1/4 cup | dry_coconut:25
+- 1/3 cup | jaggery:65 | Jaggery, powdered
+- 1/3 cup | ghee:70
+- 3 tbsp | milk:45
+- 1/2 tsp | baking_powder:2
+- 1/2 tsp | cardamom:1
+1. Heat the oven to 170 °C. Line a tray.
+2. Beat the ghee with jaggery until creamy.
+3. Mix in the dry ingredients. Add milk a spoon at a time until the dough holds together.
+4. Shape 16 small balls and press flat.
+5. Bake 13 to 15 minutes until the edges colour. They crisp as they cool.
+~ Use coconut oil and plant milk for a vegan batch.
+! Contains added sugar from jaggery, about 8 g per serving.
+
+@ millet-cake | Orange Millet Cake | veg | International | desserts | winter | 20 | 35 | medium | 10 | medium | slice:#E8A54B
+> A simple tea cake with fresh orange juice and zest.
+- 1 cup | bajra:120 | Foxtail millet flour
+- 3/4 cup | atta:90
+- 1/2 cup | jaggery:100 | Jaggery, powdered
+- 3/4 cup | yogurt:180
+- 1/2 cup | orange_juice:120
+- 1/3 cup | oil:70
+- 1 1/2 tsp | baking_powder:6
+- 1/2 tsp | baking_soda:2
+- 1/4 cup | almonds:28 | Flaked almonds
+1. Heat the oven to 175 °C. Line a 20 cm tin.
+2. Whisk yogurt, jaggery, oil, orange juice and the zest of one orange until smooth.
+3. Sift in the flours, baking powder and soda. Fold gently.
+4. Scatter almonds over the top and bake 32 to 35 minutes, until a skewer comes out clean.
+5. Cool in the tin for 10 minutes before turning out.
+~ Leave out the almonds for a nut-free cake.
+! Contains added sugar from jaggery, about 10 g per slice.
+
+@ date-nut-balls | Date and Nut Balls | veg,plant | North Indian | desserts,tiffin,quick | winter | 15 | 5 | easy | 6 | high | balls:#6B4226:6
+> Chewy bites held together by dates alone.
+- 1 cup | dates:200 | Soft dates, pitted
+- 1/4 cup | almonds:35
+- 1/4 cup | cashews:35
+- 2 tbsp | pistachios:15
+- 1 tbsp | sesame:9
+- 1/2 tsp | cardamom:1
+1. Dry-roast the nuts and sesame on low heat for 4 minutes. Cool, then chop finely.
+2. Mash the dates in a warm pan for 1 minute, or pulse them briefly.
+3. Knead everything together with cardamom.
+4. Roll into 12 small balls. Keep in the fridge for up to two weeks.
+~ Use roasted pumpkin and sunflower seeds for a nut-free version.
+! No added sugar, but dates are naturally high in sugar. Two balls make a serving.
+
+@ mango-chia-pudding | Mango Chia Pudding | veg | International | desserts,breakfast | summer | 10 | 0 | easy | 2 | medium | jar:#FFF6E0,#FFB84D:mint
+> Layers of milky chia and fresh mango.
+* Chill 4 hours
+- 4 tbsp | chia:44
+- 1 1/4 cups | milk:300
+- 1 | mango:200
+- 1/4 tsp | cardamom:0.5
+1. Whisk the chia into the milk with cardamom. Wait 10 minutes and whisk again to break up clumps.
+2. Cover and chill for at least 4 hours until thick.
+3. Blend or dice the mango. Layer with the pudding in glasses.
+~ Use soy or coconut milk for a vegan pudding.
+! No added sugar. Always let chia swell fully before eating.
+
+@ fruit-yogurt-cups | Fruit and Yogurt Cups | veg | International | breakfast,desserts,tiffin,quick | summer | 10 | 0 | easy | 2 | medium | jar:#FFFDF8,#FFA9C5:berry,banana
+> Thick curd layered with fruit and seeds.
+- 1 1/4 cups | greek_yogurt:300
+- 1 cup | strawberry:150 | Strawberries or other fruit in season
+- 1 small | banana:90
+- 1 tbsp | pumpkin_seeds:10
+- 1 tbsp | sunflower_seeds:9
+1. Whisk the curd until smooth.
+2. Dice the fruit.
+3. Layer curd and fruit in two cups and top with the seeds just before serving.
+~ Any soft fruit works. Mango and pomegranate are good in India's seasons.
+! No added sugar when you use plain curd.
+
+@ baked-apple | Baked Cinnamon Apple | veg | International | desserts | winter | 10 | 25 | easy | 2 | medium | round:2:#D9534F:nut
+> A warm whole-fruit dessert with raisins and walnuts.
+- 2 | apple:360
+- 2 tbsp | raisins:20
+- 2 tbsp | walnuts:14
+- 1/2 tsp | cinnamon:1
+- 1 tsp | ghee:5
+1. Heat the oven to 180 °C. Core the apples, leaving the base whole.
+2. Mix raisins, chopped walnuts and cinnamon. Pack into the apples and top with ghee.
+3. Stand in a small dish with 3 tablespoons of water. Bake 25 minutes until tender.
+4. Spoon the juices over and cool slightly. The filling will be very hot.
+~ Use coconut oil instead of ghee, and seeds instead of nuts.
+! No added sugar.
+
+@ granola-bars | Homemade Granola Bars | veg | International | desserts,tiffin | | 15 | 22 | easy | 10 | medium | slice:#C98B47
+> Oat, peanut and seed bars bound with honey and dates.
+- 2 cups | oats:180
+- 1/2 cup | dates:100
+- 1/3 cup | peanut_butter:85
+- 3 tbsp | honey:60
+- 1/4 cup | pumpkin_seeds:32
+- 1/4 cup | sunflower_seeds:35
+- 1/2 tsp | cinnamon:1
+1. Heat the oven to 160 °C. Toast the oats and seeds on a tray for 8 minutes.
+2. Warm the chopped dates, honey and peanut butter with 2 tablespoons of water, mashing until sticky.
+3. Mix with the oats and cinnamon. Press very firmly into a lined 20 cm tin.
+4. Bake 14 minutes. Cool completely before cutting into 10 bars, or they will crumble.
+~ Use tahini instead of peanut butter, and date syrup instead of honey.
+! Contains added sugar from honey, about 5 g per bar.
+
+@ dhokla | Steamed Khaman Dhokla | veg | West Indian | breakfast,tiffin | | 10 | 18 | medium | 4 | low | slice:#F3CE4B:leaf,seed
+> Spongy gram-flour squares from Gujarat with a mustard tempering.
+- 1 1/2 cups | besan:165
+- 1/2 cup | yogurt:120
+- 2 tbsp | rava:22
+- 1 tbsp | lemon_juice:15
+- 3/4 tsp | baking_soda:3
+- 1 inch | ginger:8
+- 1 tsp | mustard:3
+- 10 | curry_leaves:2
+- 1 tbsp | oil:14
+- 1 tsp | salt:5
+1. Whisk besan, rava, yogurt, ginger, salt and about 3/4 cup of water into a smooth thick batter. Rest 10 minutes.
+2. Grease a 20 cm tin and bring the steamer to a full boil first.
+3. Stir lemon juice and baking soda into the batter. It will froth. Pour into the tin at once.
+4. Steam 15 to 18 minutes until springy. Cool 5 minutes and cut into squares.
+5. Heat the oil, splutter mustard and curry leaves with 2 tablespoons of water and pour over.
+~ Leave out the rava for a softer square.
+
+@ methi-thepla | Methi Thepla | veg | West Indian | breakfast,tiffin,lunch | winter | 20 | 20 | medium | 4 | low | round:3:#C9A24B:leaf
+> Soft fenugreek flatbreads that travel well.
+- 1 1/2 cups | atta:180
+- 1/2 cup | besan:55
+- 1 1/2 cups | fenugreek_leaves:60
+- 1/2 cup | yogurt:120
+- 1/2 tsp | turmeric:1
+- 1 tsp | chilli_powder:2
+- 1 tbsp | sesame:9
+- 1 tsp | salt:6
+- 2 tbsp | oil:28
+1. Mix the flours, spices, sesame, salt and chopped fenugreek leaves with 1 tablespoon of the oil.
+2. Knead into a soft dough with the yogurt, adding water only if needed. Rest 15 minutes.
+3. Divide into 10 balls and roll thin.
+4. Cook on a hot tawa, about 1 minute a side, brushing lightly with oil.
+~ Use spinach when fenugreek is out of season.
+! Good with curd and a mild pickle.
+
+@ litti-chokha | Baked Litti Chokha | veg | East Indian | lunch,dinner | winter | 30 | 35 | hard | 4 | low | balls:#B98148:4
+> Bihar's stuffed wheat balls with smoky brinjal mash. Baked instead of fried.
+- 2 cups | atta:240
+- 1 cup | besan:110 | Roasted gram flour (sattu)
+- 1 large | brinjal:350
+- 2 | tomato:220
+- 2 medium | potato:260 | Potatoes, boiled
+- 1 small | onion:70
+- 6 cloves | garlic:18
+- 1 inch | ginger:8
+- 2 tbsp | lemon_juice:30
+- 1 tbsp | mustard:9 | Mustard oil or crushed mustard seed
+- 1 1/2 tbsp | ghee:20
+- 2 tsp | salt:12
+1. Knead the atta with 1 tablespoon of ghee, half the salt and water into a firm dough. Rest 20 minutes.
+2. Mix sattu with ginger, half the garlic, lemon juice, mustard and a splash of water until crumbly.
+3. Fill balls of dough with the sattu mixture and seal well.
+4. Bake at 200 °C for 30 to 35 minutes, turning once, until cracked and golden. Brush with the remaining ghee.
+5. Meanwhile char the brinjal and tomatoes over a flame. Peel, then mash with potato, onion, the remaining garlic and salt.
+~ Brush with oil instead of ghee for a vegan plate.
+
+@ shukto | Bengali Shukto | veg | East Indian | lunch | summer | 20 | 25 | medium | 4 | medium | bowl:#EFE3BF:drumstick,carrot,leaf
+> A gentle, milky mixed-vegetable starter to a Bengali lunch.
+- 1 | sweet_potato:150
+- 1 small | brinjal:150
+- 1 | drumstick:80
+- 1 cup | bottle_gourd:130
+- 8 | beans:55
+- 1 tbsp | mustard:8 | Mustard paste
+- 1 inch | ginger:8
+- 3/4 cup | milk:180
+- 1 1/2 tbsp | oil:20
+- 1 tsp | salt:6
+1. Cut the vegetables into finger-length pieces.
+2. Lightly fry the brinjal in the oil and lift out. Add the other vegetables and stir for 4 minutes.
+3. Add ginger, salt and 1 1/2 cups of water. Cover and simmer until tender, about 12 minutes.
+4. Stir the mustard paste into the milk. Lower the heat, add it with the brinjal and warm for 3 minutes without boiling.
+~ Traditional shukto adds bitter gourd. Use a few thin slices if you enjoy it.
+
+@ minestrone | Bean and Vegetable Minestrone | veg | International | soups,dinner | winter | 15 | 30 | easy | 4 | medium | bowl:#D8593B:bean,carrot,leaf
+> Italian-style soup with beans and whole-wheat pasta.
+- 1 cup | black_beans:170 | Cooked beans
+- 3/4 cup | noodles:70 | Small whole-wheat pasta
+- 3 | tomato:330
+- 1 | carrot:80
+- 1 | onion:110
+- 1 cup | spinach:40
+- 4 cloves | garlic:12
+- 1 tsp | herbs:1
+- 1 tbsp | olive_oil:14
+- 30 g | cheese:30
+- 1 1/4 tsp | salt:7
+1. Soften the onion, carrot and garlic in the oil for 6 minutes.
+2. Add chopped tomatoes, herbs and salt. Cook for 5 minutes.
+3. Pour in 4 cups of water and boil. Add the pasta and beans and simmer until the pasta is just tender.
+4. Stir in the spinach for 1 minute. Serve with a little cheese.
+~ Leave out the cheese to make it vegan.
+
+@ lassi | Unsweetened Lassi | veg | North Indian | drinks,quick | summer | 5 | 0 | easy | 2 | low | glass:#FFFDF5:mint
+> Whisked curd thinned with cold water and scented with cardamom.
+- 1 1/4 cups | yogurt:300
+- 3/4 cup | water:180
+- 1/4 tsp | cardamom:0.5
+1. Whisk the curd until completely smooth.
+2. Add cold water and cardamom and whisk until frothy.
+3. Pour into glasses and serve straight away.
+~ Blend with half a ripe mango for a naturally sweet lassi.
+! No added sugar.
+
+@ buttermilk | Masala Buttermilk | veg | South Indian | drinks,quick | summer | 5 | 0 | easy | 3 | low | glass:#F7F9EC:mint
+> Thin, salted chaas with ginger, cumin and curry leaves.
+- 3/4 cup | yogurt:180
+- 2 1/4 cups | water:540
+- 1/2 inch | ginger:4
+- 6 | curry_leaves:1
+- 1/2 tsp | cumin:1 | Roasted cumin powder
+- 1/2 tsp | salt:2
+1. Crush the ginger and curry leaves together.
+2. Whisk the curd with cold water until thin and frothy.
+3. Stir in the crushed mixture, cumin and salt. Strain if you like it smooth.
+~ Add a sprig of mint or coriander.
+! Go lighter on the salt if you have been advised to limit it.
+
+@ mango-smoothie | Mango Curd Smoothie | veg | International | smoothies,drinks,quick | summer | 5 | 0 | easy | 2 | medium | glass:#FFB53E:mint
+> Ripe mango blended with curd.
+- 1 large | mango:250
+- 3/4 cup | yogurt:180
+- 1/2 cup | milk:120
+1. Peel and chop the mango.
+2. Blend with the curd and cold milk until smooth.
+3. Serve at once.
+~ Use coconut yogurt and soy milk for a vegan glass.
+! No added sugar.
+
+@ papaya-smoothie | Papaya Lime Smoothie | veg | International | smoothies,drinks,quick | | 5 | 0 | easy | 2 | low | glass:#FF8F5C:lemon
+> A soft, sunny smoothie with papaya and curd.
+- 2 cups | papaya:290
+- 1/2 cup | yogurt:120
+- 1 tbsp | lemon_juice:15
+- 1/2 cup | water:120
+1. Peel the papaya and remove the seeds.
+2. Blend with curd, lemon juice and cold water until silky.
+~ Use orange juice in place of curd to make it vegan.
+! No added sugar.

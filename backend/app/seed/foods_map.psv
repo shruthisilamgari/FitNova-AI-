@@ -1,0 +1,140 @@
+# key|display name|exact USDA SR Legacy description (or "-" when no record is used)|allergens|class: vegan,veg,egg,meat,fish|aisle|proxy note when the record is a stand-in
+rice|Rice|Rice, white, long-grain, regular, raw, unenriched||vegan|Grains|
+brown_rice|Brown rice|Rice, brown, long-grain, raw||vegan|Grains|
+poha|Flattened rice (poha)|Rice, white, long-grain, regular, raw, unenriched||vegan|Grains|raw white rice
+rice_flour|Rice flour|Rice flour, white, unenriched||vegan|Grains|
+urad|Urad dal|Mungo beans, mature seeds, raw||vegan|Pulses|
+toor|Toor dal|Pigeon peas (red gram), mature seeds, raw||vegan|Pulses|
+moong|Moong dal|Mung beans, mature seeds, raw||vegan|Pulses|
+moong_sprouts|Moong sprouts|Mung beans, mature seeds, sprouted, raw||vegan|Vegetables|
+masoor|Masoor dal|Lentils, pink or red, raw||vegan|Pulses|
+lentils|Brown lentils|Lentils, raw||vegan|Pulses|
+chana_dal|Chana dal|Chickpeas (garbanzo beans, bengal gram), mature seeds, raw||vegan|Pulses|
+chickpeas|Cooked chickpeas|Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt||vegan|Pulses|
+besan|Besan (gram flour)|Chickpea flour (besan)||vegan|Pulses|
+rajma|Rajma (kidney beans)|Beans, kidney, red, mature seeds, raw||vegan|Pulses|
+black_beans|Cooked black beans|Beans, black, mature seeds, cooked, boiled, without salt||vegan|Pulses|
+millet|Foxtail or little millet|Millet, raw||vegan|Grains|generic millet
+ragi|Ragi flour|Millet flour||vegan|Grains|generic millet flour
+bajra|Bajra or jowar flour|Millet flour||vegan|Grains|generic millet flour
+rava|Semolina (rava)|Semolina, unenriched|gluten|vegan|Grains|
+atta|Whole-wheat flour (atta)|Wheat flour, whole-grain|gluten|vegan|Grains|
+bread|Whole-wheat bread|Bread, whole-wheat, commercially prepared|gluten|vegan|Bakery|
+wrap|Whole-wheat wrap|Tortillas, ready-to-bake or -fry, whole wheat|gluten|vegan|Bakery|
+oats|Rolled oats|Cereals, oats, regular and quick, not fortified, dry|gluten|vegan|Grains|
+quinoa|Quinoa|Quinoa, uncooked||vegan|Grains|
+noodles|Whole-wheat pasta|Pasta, whole-wheat, dry|gluten|vegan|Grains|
+paneer|Paneer|Cheese, fresh, queso fresco|milk|veg|Dairy|queso fresco, a similar fresh cheese
+milk|Milk|Milk, whole, 3.25% milkfat, with added vitamin D|milk|veg|Dairy|
+yogurt|Plain yogurt (curd)|Yogurt, plain, whole milk|milk|veg|Dairy|
+greek_yogurt|Hung curd or Greek yogurt|Yogurt, Greek, plain, whole milk|milk|veg|Dairy|
+ghee|Ghee|Butter oil, anhydrous|milk|veg|Dairy|
+cheese|Cheese|Cheese, mozzarella, part skim milk|milk|veg|Dairy|
+tofu|Firm tofu|Tofu, raw, firm, prepared with calcium sulfate|soy|vegan|Chilled|
+soy_milk|Unsweetened soy milk|Soymilk, original and vanilla, unfortified|soy|vegan|Chilled|
+almond_milk|Unsweetened almond milk|Beverages, almond milk, unsweetened, shelf stable|nuts|vegan|Chilled|
+oil|Cooking oil|Oil, sunflower, linoleic, (approx. 65%)||vegan|Oils|
+coconut_oil|Coconut oil|Oil, coconut||vegan|Oils|
+olive_oil|Olive oil|Oil, olive, salad or cooking||vegan|Oils|
+sesame_oil|Sesame oil|Oil, sesame, salad or cooking|sesame|vegan|Oils|
+egg|Egg|Egg, whole, raw, fresh|egg|egg|Eggs|
+chicken_breast|Chicken breast|Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw||meat|Meat and fish|
+chicken_thigh|Chicken thigh|Chicken, broilers or fryers, dark meat, thigh, meat only, raw||meat|Meat and fish|
+rohu|Rohu or other river fish|Fish, carp, raw|fish|fish|Meat and fish|carp, the family rohu belongs to
+white_fish|White fish fillet|Fish, tilapia, raw|fish|fish|Meat and fish|
+salmon|Salmon fillet|Fish, salmon, Atlantic, farmed, raw|fish|fish|Meat and fish|
+onion|Onion|Onions, raw||vegan|Vegetables|
+spring_onion|Spring onion|Onions, spring or scallions (includes tops and bulb), raw||vegan|Vegetables|
+tomato|Tomato|Tomatoes, red, ripe, raw, year round average||vegan|Vegetables|
+potato|Potato|Potatoes, flesh and skin, raw||vegan|Vegetables|
+sweet_potato|Sweet potato|Sweet potato, raw, unprepared||vegan|Vegetables|
+carrot|Carrot|Carrots, raw||vegan|Vegetables|
+peas|Green peas|Peas, green, raw||vegan|Vegetables|
+beans|French beans|Beans, snap, green, raw||vegan|Vegetables|
+cauliflower|Cauliflower|Cauliflower, raw||vegan|Vegetables|
+cabbage|Cabbage|Cabbage, raw||vegan|Vegetables|
+spinach|Spinach|Spinach, raw||vegan|Vegetables|
+capsicum|Capsicum|Peppers, sweet, green, raw||vegan|Vegetables|
+red_capsicum|Red capsicum|Peppers, sweet, red, raw||vegan|Vegetables|
+cucumber|Cucumber|Cucumber, with peel, raw||vegan|Vegetables|
+lettuce|Lettuce|Lettuce, cos or romaine, raw||vegan|Vegetables|
+beetroot|Beetroot|Beets, raw||vegan|Vegetables|
+drumstick|Drumstick pods|Drumstick pods, raw||vegan|Vegetables|
+broccoli|Broccoli|Broccoli, raw||vegan|Vegetables|
+mushroom|Mushrooms|Mushrooms, white, raw||vegan|Vegetables|
+corn|Sweetcorn|Corn, sweet, yellow, raw||vegan|Vegetables|
+pumpkin|Pumpkin|Pumpkin, raw||vegan|Vegetables|
+brinjal|Brinjal|Eggplant, raw||vegan|Vegetables|
+bottle_gourd|Bottle gourd|Gourd, white-flowered (calabash), raw||vegan|Vegetables|
+celery|Celery|Celery, raw|celery|vegan|Vegetables|
+fenugreek_leaves|Fenugreek leaves (methi)|-||vegan|Vegetables|
+avocado|Avocado|Avocados, raw, all commercial varieties||vegan|Fruit|
+ginger|Ginger|Ginger root, raw||vegan|Vegetables|
+garlic|Garlic|Garlic, raw||vegan|Vegetables|
+chilli|Green chilli|Peppers, hot chili, green, raw||vegan|Vegetables|
+coriander|Coriander leaves|Coriander (cilantro) leaves, raw||vegan|Vegetables|
+mint|Mint leaves|Spearmint, fresh||vegan|Vegetables|
+lemon_juice|Lemon juice|Lemon juice, raw||vegan|Fruit|
+curry_leaves|Curry leaves|-||vegan|Vegetables|
+tamarind|Tamarind pulp|Tamarinds, raw||vegan|Pantry|
+coconut|Fresh coconut|Nuts, coconut meat, raw||vegan|Fruit|
+dry_coconut|Desiccated coconut|Nuts, coconut meat, dried (desiccated), not sweetened||vegan|Pantry|
+coconut_milk|Coconut milk|Nuts, coconut milk, raw (liquid expressed from grated meat and water)||vegan|Pantry|
+coconut_water|Coconut water|Nuts, coconut water (liquid from coconuts)||vegan|Fruit|
+banana|Banana|Bananas, raw||vegan|Fruit|
+mango|Mango|Mangos, raw||vegan|Fruit|
+papaya|Papaya|Papayas, raw||vegan|Fruit|
+watermelon|Watermelon|Watermelon, raw||vegan|Fruit|
+orange|Orange|Oranges, raw, all commercial varieties||vegan|Fruit|
+orange_juice|Fresh orange juice|Orange juice, raw||vegan|Fruit|
+apple|Apple|Apples, raw, with skin||vegan|Fruit|
+pomegranate|Pomegranate seeds|Pomegranates, raw||vegan|Fruit|
+grapes|Grapes|Grapes, red or green (European type, such as Thompson seedless), raw||vegan|Fruit|
+pineapple|Pineapple|Pineapple, raw, all varieties||vegan|Fruit|
+strawberry|Strawberries|Strawberries, raw||vegan|Fruit|
+guava|Guava|Guavas, common, raw||vegan|Fruit|
+amla|Amla|Gooseberries, raw||vegan|Fruit|European gooseberry
+dates|Dates|Dates, medjool||vegan|Dry fruit|
+raisins|Raisins|Raisins, dark, seedless||vegan|Dry fruit|
+figs|Dried figs|Figs, dried, uncooked||vegan|Dry fruit|
+almonds|Almonds|Nuts, almonds|nuts|vegan|Dry fruit|
+cashews|Cashews|Nuts, cashew nuts, raw|nuts|vegan|Dry fruit|
+walnuts|Walnuts|Nuts, walnuts, english|nuts|vegan|Dry fruit|
+pistachios|Pistachios|Nuts, pistachio nuts, raw|nuts|vegan|Dry fruit|
+peanuts|Peanuts|Peanuts, all types, raw|peanut|vegan|Dry fruit|
+peanut_butter|Unsweetened peanut butter|Peanut butter, smooth style, without salt|peanut|vegan|Pantry|
+sesame|Sesame seeds|Seeds, sesame seeds, whole, dried|sesame|vegan|Pantry|
+tahini|Tahini|Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)|sesame|vegan|Pantry|
+chia|Chia seeds|Seeds, chia seeds, dried||vegan|Pantry|
+flax|Ground flaxseed|Seeds, flaxseed||vegan|Pantry|
+pumpkin_seeds|Pumpkin seeds|Seeds, pumpkin and squash seed kernels, dried||vegan|Pantry|
+sunflower_seeds|Sunflower seeds|Seeds, sunflower seed kernels, dried||vegan|Pantry|
+makhana|Makhana (fox nuts)|Seeds, lotus seeds, dried||vegan|Pantry|dried lotus seeds
+jaggery|Jaggery|Sugars, brown||vegan|Pantry|brown sugar
+sugar|Sugar|Sugars, granulated||vegan|Pantry|
+honey|Honey|Honey||veg|Pantry|
+cocoa|Cocoa powder|Cocoa, dry powder, unsweetened||vegan|Pantry|
+baking_powder|Baking powder|Leavening agents, baking powder, double-acting, sodium aluminum sulfate||vegan|Pantry|
+baking_soda|Baking soda|Leavening agents, baking soda||vegan|Pantry|
+salt|Salt|Salt, table||vegan|Spices|
+cumin|Cumin seeds|Spices, cumin seed||vegan|Spices|
+mustard|Mustard seeds|Spices, mustard seed, ground|mustard|vegan|Spices|
+turmeric|Turmeric|Spices, turmeric, ground||vegan|Spices|
+chilli_powder|Red chilli powder|Spices, chili powder||vegan|Spices|
+coriander_powder|Coriander powder|Spices, coriander seed||vegan|Spices|
+pepper|Black pepper|Spices, pepper, black||vegan|Spices|
+cinnamon|Cinnamon|Spices, cinnamon, ground||vegan|Spices|
+cardamom|Cardamom|Spices, cardamom||vegan|Spices|
+fenugreek|Fenugreek seeds|Spices, fenugreek seed||vegan|Spices|
+garam_masala|Garam masala|-||vegan|Spices|
+sambar_powder|Sambar powder|-||vegan|Spices|
+hing|Asafoetida (hing)|-|gluten|vegan|Spices|
+herbs|Dried mixed herbs|Spices, oregano, dried||vegan|Spices|oregano
+vanilla|Vanilla extract|Vanilla extract||vegan|Pantry|
+soy_sauce|Soy sauce|Soy sauce made from soy and wheat (shoyu)|soy,gluten|vegan|Pantry|
+vinegar|Vinegar|Vinegar, distilled||vegan|Pantry|
+kokum|Kokum petals|-||vegan|Pantry|
+water|Water|-||vegan|-|
+chapati|Chapati or roti|Bread, chapati or roti, plain, commercially prepared|gluten|vegan|Bakery|
+rice_cooked|Cooked rice|Rice, white, long-grain, regular, cooked, unenriched, with salt||vegan|Grains|
+lentils_cooked|Cooked lentils (dal)|Lentils, mature seeds, cooked, boiled, without salt||vegan|Pulses|

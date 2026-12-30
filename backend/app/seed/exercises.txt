@@ -1,0 +1,1841 @@
+# @ slug | name | kind | places | equipment | muscles | pattern | level | min age | measure | dose | form rule
+# > summary   g: areas (the first one is its home and its video folder)   * benefit   s: start   1. step   in: inhale   ex: exhale   + cue   - mistake   e: easier   h: harder   ! safety
+@ march | March in Place | mobility | home,gym,outdoor | | hips,calves,heart | warmup | 1 | 10 | secs | 60 |
+> A gentle way to raise your heart rate before you move.
+g: cardio,stretching
+* Warms up the joints before harder work.
+* Is gentle on the joints.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand tall with feet hip-width apart and arms relaxed.
+1. Lift one knee to a comfortable height and swing the opposite arm forward.
+2. Lower the foot softly and change sides.
+3. Settle into a rhythm and slowly lift a little higher.
+in: Breathe in for two steps.
+ex: Breathe out for two steps.
++ Stay tall through the crown of your head.
++ Land softly on the whole foot.
+- Leaning back to lift the knee.
+- Looking down at your feet.
+e: Hold a wall or chair, or march while seated.
+h: Raise your arms overhead as you march.
+! Slow down if you feel dizzy or breathless.
+@ arm-circles | Arm Circles | mobility | home,gym,outdoor | | shoulders,upper back | warmup | 1 | 10 | reps | 10 |
+> Loosens the shoulders before pushing, pulling or reaching.
+g: shoulders,stretching
+* Warms up the joints before harder work.
+* Makes the shoulders stronger and steadier.
+s: Stand with feet hip-width apart and arms out to the sides at shoulder height.
+1. Draw small circles forward with your whole arm.
+2. Let the circles grow until they feel wide and easy.
+3. Change direction for the second half.
+in: Breathe in as the arms rise.
+ex: Breathe out as the arms lower.
++ Keep your ribs quiet and neck long.
++ Stay tall, with relaxed shoulders.
+- Shrugging the shoulders to the ears.
+- Rushing through the movement.
+e: Make smaller circles with bent elbows.
+h: Hold a light water bottle in each hand.
+! Stay inside a pain-free range.
+@ hip-circles | Standing Hip Circles | mobility | home,gym,outdoor | | hips,glutes | warmup | 1 | 10 | reps | 8 |
+> Wakes up the hips before squats, runs and sports.
+g: stretching
+* Helps the hips move more freely.
+* Warms up the joints before harder work.
+s: Stand beside a wall with one hand resting on it.
+1. Lift the outside knee to a comfortable height.
+2. Open the knee out to the side, then circle it down and back to the start.
+3. Finish one side, then turn around.
+in: Breathe in as the knee lifts.
+ex: Breathe out as it circles down.
++ Keep the standing leg softly bent.
++ Stay tall, with relaxed shoulders.
+- Twisting the whole body to make the circle bigger.
+- Rushing through the movement.
+e: Keep the toes on the floor and circle the knee only.
+h: Let go of the wall.
+! Keep the wall within reach if balance is hard for you.
+@ cat-cow | Cat and Cow | mobility | home,gym | mat | spine,core | stretch | 1 | 10 | reps | 8 |
+> A slow spinal wave linked to the breath.
+g: stretching,yoga
+* Eases stiffness in the back.
+* Keeps the spine bending and turning comfortably.
+s: On hands and knees, wrists under shoulders and knees under hips.
+1. Tip the pelvis forward, let the belly sink and lift the chest.
+2. Press the floor away, round your back and let your head hang.
+3. Move slowly between the two shapes.
+in: Inhale as the chest lifts into cow.
+ex: Exhale as the back rounds into cat.
++ Start each movement from the pelvis.
++ Spread the fingers wide.
+- Bending only at the neck.
+- Rushing ahead of the breath.
+e: Do it seated with hands on your knees.
+h: Pause for one full breath in each shape.
+! Pad sore knees with a folded towel. Keep the movement small if your back is painful.
+@ lunge-rotation | Lunge with Rotation | mobility | home,gym,outdoor | mat | hips,upper back | warmup | 2 | 12 | reps | 5 |
+> Opens the hips and turns the upper back in one move.
+g: stretching,legs
+* Helps the hips move more freely.
+* Keeps the spine bending and turning comfortably.
+* Warms up the joints before harder work.
+s: Step into a long lunge with both hands on the floor inside the front foot.
+1. Settle the hips and keep the back leg long.
+2. Lift the hand nearest your front leg toward the ceiling and follow it with your eyes.
+3. Return the hand to the floor, then change sides.
+in: Inhale as you open the chest upward.
+ex: Exhale as the hand comes down.
++ Turn from the ribs instead of the shoulder.
++ Keep your chest open and your back long.
+- Letting the front knee fall inward.
+- Rushing through the movement.
+e: Rest the back knee down and put your hands on blocks or books.
+h: Hold the open position for three breaths.
+! Skip the twist if you have a recent back injury.
+@ shoulder-rolls | Shoulder Rolls | mobility | home,gym,outdoor | | shoulders,neck | warmup | 1 | 10 | reps | 10 |
+> A desk-friendly release for tight shoulders.
+g: stretching,shoulders
+* Eases tension in the neck and shoulders.
+* Warms up the joints before harder work.
+s: Sit or stand tall with your arms hanging loose.
+1. Lift the shoulders toward the ears.
+2. Roll them back and down in a smooth circle.
+3. Reverse the circle halfway through.
+in: Breathe in as the shoulders lift.
+ex: Breathe out as they roll down.
++ Move slowly enough to feel each part of the circle.
++ Keep your face and jaw relaxed.
+- Pushing the head forward.
+- Rushing through the movement.
+e: Roll one shoulder at a time.
+h: Add a gentle chest lift at the back of each circle.
+! Stop if you feel tingling in the arms.
+@ squat | Bodyweight Squat | strength | home,gym,outdoor | | thighs,glutes,core | squat | 1 | 10 | reps | 10 | squat
+> The everyday sit-and-stand pattern that builds strong legs.
+g: legs,glutes
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Strengthens the glutes, which support the hips and lower back.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand with feet about shoulder-width apart and toes turned out slightly.
+1. Send the hips back and bend the knees as if sitting on a chair.
+2. Lower until your thighs are near parallel, or as far as feels steady.
+3. Press the whole foot into the floor and stand tall.
+in: Inhale on the way down.
+ex: Exhale as you stand.
++ Let the knees track over the toes.
++ Keep the chest open and the heels down.
+- Knees collapsing inward.
+- Heels lifting off the floor.
+- Rounding the lower back at the bottom.
+e: Sit to a chair and stand again.
+h: Pause for two seconds at the bottom.
+! Stop if you feel sharp knee pain. A smaller range is fine.
+@ chair-squat | Sit to Stand | strength | home | chair | thighs,glutes | squat | 1 | 10 | reps | 8 | squat
+> Practises standing up with control, using a sturdy chair.
+g: legs
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Is gentle on the joints.
+s: Sit near the front of a chair that will not slide, with feet flat and hip-width apart.
+1. Lean slightly forward from the hips.
+2. Press through your feet to stand up fully.
+3. Reach the hips back and sit down slowly without dropping.
+in: Inhale as you sit.
+ex: Exhale as you stand.
++ Keep both feet evenly weighted.
++ Keep your chest open and your back long.
+- Falling back into the seat.
+- Rushing through the movement.
+e: Push lightly on the armrests or place a cushion on the seat.
+h: Take four seconds to lower.
+! Put the chair against a wall so that it cannot move.
+@ reverse-lunge | Reverse Lunge | strength | home,gym,outdoor | | thighs,glutes,balance | lunge | 2 | 12 | reps | 8 | lunge
+> A knee-friendly lunge that trains each leg on its own.
+g: legs,glutes
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Improves balance and steadiness.
+* Works each side on its own, so both grow equally strong.
+s: Stand tall with feet hip-width apart.
+1. Step one foot back and land on the ball of that foot.
+2. Bend both knees to lower straight down.
+3. Push through the front foot to return, then change sides.
+in: Inhale as you step back and lower.
+ex: Exhale as you push up.
++ Keep the front heel down.
++ Stay tall, with hips facing forward.
+- Front knee drifting inward.
+- Taking so short a step that the front heel lifts.
+e: Hold a wall and lower only halfway.
+h: Hold a dumbbell in each hand.
+! Use a support nearby if balance is a challenge.
+@ glute-bridge | Glute Bridge | strength | home,gym | mat | glutes,hamstrings,core | hinge | 1 | 10 | reps | 12 |
+> Strengthens the back of the hips without loading the spine.
+g: glutes
+* Strengthens the glutes, which support the hips and lower back.
+* Trains the core to keep the spine steady.
+* Is gentle on the joints.
+s: Lie on your back with knees bent and feet flat, close to your hips.
+1. Press through your heels and lift the hips until shoulders, hips and knees make one line.
+2. Squeeze the glutes for a moment at the top.
+3. Lower slowly, one part of the back at a time.
+in: Inhale at the bottom.
+ex: Exhale as you lift.
++ Keep the ribs down so the lower back does not arch.
++ Keep your stomach gently firm.
+- Pushing up with the toes.
+- Letting the knees fall apart.
+e: Lift halfway.
+h: Hold one leg straight while the other works.
+! Lower down if you feel cramp in the hamstrings or pain in the back.
+@ wall-push-up | Wall Push-up | strength | home | | chest,shoulders,triceps | push | 1 | 10 | reps | 10 |
+> A gentle starting point for upper-body strength.
+g: chest
+* Builds pushing strength in the chest, shoulders and arms.
+* Is gentle on the joints.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand an arm's length from a wall with palms at chest height.
+1. Keep your body in one straight line and bend the elbows to bring your chest toward the wall.
+2. Pause close to the wall.
+3. Press the wall away until your arms are straight.
+in: Inhale as you move in.
+ex: Exhale as you press away.
++ Point the elbows back at about 45 degrees.
++ Keep your head in line with your spine.
+- Letting the hips sag forward.
+- Rushing through the movement.
+e: Stand closer to the wall.
+h: Use a sturdy table or kitchen counter instead.
+! Wear shoes that grip, or stand on a mat.
+@ push-up | Push-up | strength | home,gym,outdoor | mat | chest,shoulders,triceps,core | push | 2 | 12 | reps | 8 |
+> The classic press that trains the whole front of the body.
+g: chest,triceps
+* Builds pushing strength in the chest, shoulders and arms.
+* Trains the core to keep the spine steady.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Hands slightly wider than shoulders, legs long, body in one line.
+1. Brace your middle as if about to laugh.
+2. Bend the elbows and lower your chest toward the floor.
+3. Push the floor away until your arms are straight.
+in: Inhale as you lower.
+ex: Exhale as you push.
++ Move chest and hips together.
++ Keep the elbows about 45 degrees from your sides.
+- Sagging hips or a dropped head.
+- Flaring the elbows straight out.
+e: Drop to your knees or raise your hands on a bench.
+h: Lower for three seconds.
+! Stop if your shoulders or wrists hurt. Try fists or a raised surface.
+@ plank | Forearm Plank | strength | home,gym | mat | core,shoulders | core | 2 | 12 | secs | 25 | plank
+> A steady hold that teaches the trunk to stay firm.
+g: abs
+* Trains the core to keep the spine steady.
+* Makes the shoulders stronger and steadier.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Forearms on the floor with elbows under shoulders, legs long behind you.
+1. Tuck your toes and lift the body into one straight line.
+2. Squeeze the glutes and gently pull the elbows toward the toes.
+3. Hold while breathing, then lower the knees with control.
+in: Take slow breaths in through the nose.
+ex: Let each breath out be long and steady.
++ Look at the floor just ahead of your hands.
++ Keep your stomach gently firm.
+- Holding the breath.
+- Hips sagging or hiking high.
+e: Keep the knees on the floor.
+h: Lift one foot a few centimetres for five seconds, then change.
+! End the hold when your lower back starts to dip.
+@ side-plank | Side Plank | strength | home,gym | mat | obliques,shoulders | core | 3 | 14 | secs | 20 |
+> Strengthens the side of the body and the hips.
+g: abs
+* Trains the core to keep the spine steady.
+* Makes the shoulders stronger and steadier.
+* Works each side on its own, so both grow equally strong.
+s: Lie on your side with the elbow under the shoulder and feet stacked.
+1. Press the forearm down and lift the hips.
+2. Make a straight line from head to feet.
+3. Hold, lower with control and change sides.
+in: Breathe in steadily.
+ex: Breathe out without letting the hips drop.
++ Keep the top shoulder stacked over the lower one.
++ Keep your head in line with your spine.
+- Rolling the chest toward the floor.
+- Holding your breath.
+e: Bend the knees and lift from there.
+h: Raise the top leg.
+! Avoid this if the lower shoulder is painful.
+@ dead-bug | Dead Bug | strength | home,gym | mat | core | core | 1 | 10 | reps | 8 |
+> A slow core exercise that protects the lower back.
+g: abs
+* Trains the core to keep the spine steady.
+* Is gentle on the joints.
+s: Lie on your back with arms up and knees bent above the hips.
+1. Press your lower back gently into the mat.
+2. Lower one arm overhead and the opposite leg away from you.
+3. Return to the middle and change sides.
+in: Inhale at the start.
+ex: Exhale as the arm and leg lower.
++ Move only as far as your back stays down.
++ Keep your stomach gently firm.
+- Arching the back to reach further.
+- Holding your breath.
+e: Move only the legs, tapping the heel down.
+h: Straighten the moving leg fully.
+! Bend your knees and rest if your back starts to ache.
+@ bird-dog | Bird Dog | strength | home,gym | mat | core,back muscles,glutes | core | 1 | 10 | reps | 8 |
+> Trains balance between opposite sides of the body.
+g: abs,back
+* Trains the core to keep the spine steady.
+* Improves balance and steadiness.
+* Is gentle on the joints.
+s: On hands and knees with a flat back.
+1. Reach one arm forward and the opposite leg back.
+2. Pause when they are level with your body.
+3. Return with control and change sides.
+in: Inhale to prepare.
+ex: Exhale as you reach.
++ Keep your hips facing the floor.
++ Keep your head in line with your spine.
+- Lifting the leg so high that the back arches.
+- Rushing through the movement.
+e: Reach only the arm or only the leg.
+h: Draw a small square with the hand and foot.
+! Put a towel under sore knees.
+@ calf-raise | Calf Raise | strength | home,gym,outdoor | | calves,balance | squat | 1 | 10 | reps | 12 |
+> Builds ankle strength for walking, running and jumping.
+g: legs
+* Strengthens the calves and ankles.
+* Improves balance and steadiness.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand beside a wall with feet hip-width apart.
+1. Press through the balls of the feet to rise.
+2. Pause at the top.
+3. Lower slowly until the heels touch.
+in: Inhale as you lower.
+ex: Exhale as you rise.
++ Keep your weight over the big and second toes.
++ Stay tall, with relaxed shoulders.
+- Rolling out onto the little toes.
+- Rushing through the movement.
+e: Do it seated.
+h: Work one leg at a time.
+! Keep a hand on the wall if you feel unsteady.
+@ superman | Back Extension Lift | strength | home,gym | mat | back muscles,glutes | hinge | 2 | 12 | reps | 8 |
+> A small lift that strengthens the muscles along the spine.
+g: back,glutes
+* Helps you stand and sit tall.
+* Strengthens the glutes, which support the hips and lower back.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Lie face down with arms by your sides and forehead on the mat.
+1. Draw the shoulder blades back and lift the chest a little.
+2. Keep looking at the floor and pause for two seconds.
+3. Lower slowly.
+in: Inhale before you lift.
+ex: Exhale as the chest rises.
++ Think of getting longer instead of higher.
++ Keep your head in line with your spine.
+- Throwing the head back.
+- Holding your breath.
+e: Lift only the chest and keep the hands under your forehead.
+h: Reach the arms forward.
+! Avoid this in later pregnancy or if it causes back pain.
+@ step-up | Step-up | strength | home,gym,outdoor | step | thighs,glutes,balance | lunge | 1 | 10 | reps | 8 |
+> Climbing practice on a low, solid step.
+g: legs,glutes
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Improves balance and steadiness.
+* Works each side on its own, so both grow equally strong.
+s: Stand facing a step or stair no higher than your knee.
+1. Place one whole foot on the step.
+2. Press through that foot to stand up on it.
+3. Step down softly with the same leg leading. Change sides halfway.
+in: Inhale as you step down.
+ex: Exhale as you step up.
++ Lean slightly forward from the hips.
++ Stay tall, with relaxed shoulders.
+- Pushing off hard from the back foot.
+- Rushing through the movement.
+e: Use a lower step and a handrail.
+h: Hold dumbbells by your sides.
+! Check that the step cannot slide or tip.
+@ goblet-squat | Goblet Squat | strength | home,gym | dumbbells | thighs,glutes,core | squat | 2 | 14 | reps | 10 | squat
+> A squat with one weight held at the chest to help you stay upright.
+g: legs,glutes
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Trains the core to keep the spine steady.
+* Loads the muscles in a way that also helps keep bones strong.
+s: Hold one dumbbell upright against your chest, feet shoulder-width apart.
+1. Sit down between your hips.
+2. Let the elbows travel inside the knees.
+3. Drive the floor away to stand.
+in: Inhale as you lower and brace.
+ex: Exhale past the hardest part of the lift.
++ Keep the weight close to you.
++ Keep your knees in line with your toes.
+- Letting the weight pull your chest forward.
+- Choosing a weight that is too heavy to control.
+e: Use a lighter weight or no weight.
+h: Lower for four seconds.
+! Choose a weight you could lift for two or three more reps.
+@ dumbbell-row | Dumbbell Row | strength | home,gym | dumbbells | upper back,biceps | pull | 2 | 14 | reps | 10 |
+> A one-arm pull that balances all the pushing we do.
+g: back,biceps
+* Builds pulling strength for lifting and carrying.
+* Works each side on its own, so both grow equally strong.
+* Helps you stand and sit tall.
+s: Rest one hand on a bench or sturdy chair, back flat, dumbbell hanging from the other hand.
+1. Draw the elbow back toward your hip.
+2. Pause with the shoulder blade tucked in.
+3. Lower until the arm is long. Finish one side, then change.
+in: Inhale as the weight lowers.
+ex: Exhale as you pull.
++ Keep your chest facing the floor.
++ Keep your head in line with your spine.
+- Twisting the body to heave the weight.
+- Choosing a weight that is too heavy to control.
+e: Use a water bottle or a light band.
+h: Pause for two seconds at the top.
+! Keep your back flat. Stop if it rounds.
+@ shoulder-press | Dumbbell Shoulder Press | strength | home,gym | dumbbells | shoulders,triceps | push | 2 | 14 | reps | 8 | press
+> Pressing overhead with control.
+g: shoulders
+* Makes the shoulders stronger and steadier.
+* Builds pushing strength in the chest, shoulders and arms.
+* Loads the muscles in a way that also helps keep bones strong.
+s: Stand or sit tall with dumbbells at shoulder height, palms forward.
+1. Brace your middle and press the weights up.
+2. Finish with your arms by your ears.
+3. Lower slowly to the shoulders.
+in: Inhale as the weights lower.
+ex: Exhale as you press.
++ Keep your ribs down.
++ Keep your stomach gently firm.
+- Leaning back to push the weight.
+- Choosing a weight that is too heavy to control.
+e: Press one arm at a time while seated.
+h: Pause at the top for two seconds.
+! Skip overhead work if lifting your arm is painful.
+@ romanian-deadlift | Romanian Deadlift | strength | home,gym | dumbbells | hamstrings,glutes,back muscles | hinge | 2 | 15 | reps | 10 |
+> Teaches the hip hinge that protects your back when lifting.
+g: legs,glutes,back
+* Strengthens the glutes, which support the hips and lower back.
+* Lengthens the backs of the legs.
+* Loads the muscles in a way that also helps keep bones strong.
+s: Stand with feet hip-width apart, weights in front of your thighs, knees soft.
+1. Push the hips back and let the weights slide down your legs.
+2. Stop when you feel a stretch behind the thighs, with your back still flat.
+3. Drive the hips forward to stand.
+in: Inhale on the way down.
+ex: Exhale as you stand.
++ Keep the weights touching your legs.
++ Keep your chest open and your back long.
+- Rounding the back to go lower.
+- Turning it into a squat.
+- Choosing a weight that is too heavy to control.
+e: Practise with a broomstick along your back.
+h: Lower for four seconds.
+! Learn the movement without weight first.
+@ chest-press | Dumbbell Chest Press | strength | gym,home | dumbbells,bench | chest,shoulders,triceps | push | 2 | 15 | reps | 10 |
+> A steady pressing exercise lying on a bench or the floor.
+g: chest
+* Builds pushing strength in the chest, shoulders and arms.
+* Works each side on its own, so both grow equally strong.
+* Loads the muscles in a way that also helps keep bones strong.
+s: Lie on your back, feet flat, dumbbells above your elbows.
+1. Press the weights up until your arms are straight.
+2. Lower slowly until the elbows are just below the bench, or touch the floor.
+3. Pause and press again.
+in: Inhale as you lower.
+ex: Exhale as you press.
++ Keep the wrists stacked over the elbows.
++ Keep your stomach gently firm.
+- Bouncing the weights at the bottom.
+- Choosing a weight that is too heavy to control.
+e: Do push-ups with your hands on a bench.
+h: Press one arm at a time.
+! Use weights you can lift into position and put down safely.
+@ band-pull-apart | Band Pull-apart | strength | home,gym | resistance band | upper back,shoulders | pull | 1 | 10 | reps | 12 |
+> A light posture exercise for the upper back.
+g: shoulders,back
+* Helps you stand and sit tall.
+* Makes the shoulders stronger and steadier.
+* Is gentle on the joints.
+s: Stand tall holding a band in front of you at shoulder height.
+1. Pull your hands apart until the band meets your chest.
+2. Squeeze the shoulder blades together for a moment.
+3. Return slowly.
+in: Inhale as the band returns.
+ex: Exhale as you pull apart.
++ Keep the arms long and shoulders low.
++ Keep your chest open and your back long.
+- Letting the band snap back.
+- Rushing through the movement.
+e: Hold the band wider.
+h: Hold it narrower.
+! Check the band for small tears before every use.
+@ band-row | Seated Band Row | strength | home | resistance band,mat | upper back,biceps | pull | 1 | 10 | reps | 12 |
+> Pulling strength with nothing but a band.
+g: back
+* Builds pulling strength for lifting and carrying.
+* Helps you stand and sit tall.
+* Is gentle on the joints.
+s: Sit with legs long and the band looped around your feet.
+1. Sit tall and pull the elbows back past your ribs.
+2. Pause with your chest open.
+3. Reach forward slowly.
+in: Inhale as you reach.
+ex: Exhale as you pull.
++ Keep the back still while the arms move.
++ Keep your chest open and your back long.
+- Rocking back and forth.
+- Rushing through the movement.
+e: Bend the knees or use a lighter band.
+h: Double the band.
+! Make sure the band is secure around your shoes.
+@ farmer-carry | Farmer Carry | strength | home,gym,outdoor | dumbbells | forearms,core,shoulders | carry | 1 | 13 | secs | 30 |
+> Walking tall while carrying weight in both hands.
+g: full-body
+* Strengthens the grip and forearms.
+* Trains the core to keep the spine steady.
+* Works many muscles at the same time.
+s: Stand between two weights. Hinge and lift them to your sides.
+1. Stand tall with shoulders low.
+2. Walk with short, even steps.
+3. Turn slowly, walk back and set the weights down with a flat back.
+in: Breathe in for three steps.
+ex: Breathe out for three steps.
++ Imagine balancing a book on your head.
++ Stay tall, with relaxed shoulders.
+- Leaning to one side.
+- Choosing a weight that is too heavy to control.
+e: Carry light shopping bags.
+h: Carry one weight only, on one side at a time.
+! Clear the path before you start.
+@ leg-press | Leg Press | strength | gym | machines | thighs,glutes | squat | 1 | 16 | reps | 10 |
+> A supported leg exercise on a machine.
+g: legs
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Is easy to learn, because the machine guides the movement.
+s: Sit with your back against the pad and feet shoulder-width apart on the plate.
+1. Release the safety and lower the plate under control.
+2. Stop before your lower back lifts off the pad.
+3. Press through the whole foot without locking your knees.
+in: Inhale as the plate comes toward you.
+ex: Exhale as you press.
++ Keep the knees in line with the toes.
++ Set the seat so that your joints move comfortably.
+- Locking the knees hard at the top.
+- Choosing a weight that is too heavy to control.
+e: Use less weight and a smaller range.
+h: Lower for four seconds.
+! Ask a trainer to show you the safety catch the first time.
+@ lat-pulldown | Lat Pulldown | strength | gym | machines | upper back,biceps | pull | 1 | 15 | reps | 10 |
+> Builds the pulling strength needed for pull-ups.
+g: back,biceps
+* Builds pulling strength for lifting and carrying.
+* Helps you stand and sit tall.
+* Is easy to learn, because the machine guides the movement.
+s: Sit with your thighs under the pad and hands just wider than shoulders on the bar.
+1. Lift your chest and draw the elbows down toward your ribs.
+2. Bring the bar to the top of your chest.
+3. Let it rise slowly until your arms are long.
+in: Inhale as the bar rises.
+ex: Exhale as you pull down.
++ Lead with the elbows.
++ Keep your chest open and your back long.
+- Pulling the bar behind the neck.
+- Swinging the body to move the weight.
+e: Reduce the weight and pause at the bottom.
+h: Take three seconds on the way up.
+! Keep hold of the bar until the weights are resting.
+@ cable-row | Seated Cable Row | strength | gym | machines | upper back,biceps | pull | 1 | 15 | reps | 10 |
+> A smooth rowing movement on a cable machine.
+g: back
+* Builds pulling strength for lifting and carrying.
+* Helps you stand and sit tall.
+* Is easy to learn, because the machine guides the movement.
+s: Sit tall with feet on the plate, knees soft, holding the handle.
+1. Pull the handle to your lower ribs.
+2. Squeeze the shoulder blades together.
+3. Reach forward without rounding.
+in: Inhale as you reach.
+ex: Exhale as you row.
++ Keep the shoulders away from the ears.
++ Keep your chest open and your back long.
+- Swinging the body back.
+- Choosing a weight that is too heavy to control.
+e: Use a lighter weight.
+h: Pause for two seconds on each pull.
+! Bend your knees when you put the handle back.
+@ chest-press-machine | Machine Chest Press | strength | gym | machines | chest,shoulders,triceps | push | 1 | 16 | reps | 10 |
+> Guided pressing that suits beginners at the gym.
+g: chest
+* Builds pushing strength in the chest, shoulders and arms.
+* Is easy to learn, because the machine guides the movement.
+s: Set the seat so that the handles are level with mid-chest.
+1. Press the handles forward until your arms are nearly straight.
+2. Pause.
+3. Return slowly until the hands are close to your chest.
+in: Inhale as the handles return.
+ex: Exhale as you press.
++ Keep your back on the pad.
++ Set the seat so that your joints move comfortably.
+- Letting the weights crash down.
+- Choosing a weight that is too heavy to control.
+e: Use the lightest plate and learn the path.
+h: Lower for four seconds.
+! Do not force the range if your shoulders feel pinched.
+@ barbell-squat | Barbell Back Squat | strength | gym | barbell | thighs,glutes,core | squat | 3 | 16 | reps | 6 | squat
+> A loaded squat for experienced lifters.
+g: legs,glutes
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Works many muscles at the same time.
+* Loads the muscles in a way that also helps keep bones strong.
+s: Set the bar in a rack at chest height, with safety arms just below your lowest point.
+1. Step under, rest the bar on your upper back and stand up with it. Step back.
+2. Brace and sit down between the hips.
+3. Drive up through the whole foot.
+in: Take a full breath before each rep.
+ex: Breathe out as you pass the hardest point.
++ Keep the bar over the middle of the foot.
++ Keep your stomach gently firm.
+- Letting the hips shoot up before the chest.
+- Choosing a weight that is too heavy to control.
+e: Return to the goblet squat.
+h: Add weight only when every rep looks the same.
+! Use safety arms or a spotter every time.
+@ treadmill-walk | Incline Treadmill Walk | cardio | gym | machines | legs,heart | cardio | 1 | 14 | mins | 12 |
+> Steady, low-impact cardio.
+g: cardio
+* Raises your heart rate and builds stamina.
+* Is gentle on the joints.
+s: Stand on the side rails, clip on the safety key and start slowly.
+1. Step on and find an easy pace.
+2. Raise the incline a little at a time.
+3. Slow down for the last two minutes.
+in: Breathe in through the nose for three steps.
+ex: Breathe out for three steps.
++ Walk tall and swing the arms.
++ Stay tall, with relaxed shoulders.
+- Hanging on to the rails.
+- Looking down at your feet.
+e: Keep the belt flat.
+h: Add one-minute hills.
+! Never step off while the belt is moving fast.
+@ stationary-bike | Stationary Bike | cardio | gym,home | machines | thighs,heart | cardio | 1 | 12 | mins | 12 |
+> Joint-friendly cardio with adjustable effort.
+g: cardio
+* Raises your heart rate and builds stamina.
+* Is gentle on the joints.
+* Is easy to learn, because the machine guides the movement.
+s: Set the saddle so your knee is slightly bent at the bottom of the pedal stroke.
+1. Pedal lightly for two minutes.
+2. Add resistance until you can still talk in short sentences.
+3. Ease off for the last two minutes.
+in: Breathe in steadily.
+ex: Breathe out fully.
++ Relax your grip and shoulders.
++ Set the seat so that your joints move comfortably.
+- Rocking the hips, which means the saddle is too high.
+- Starting too fast and tiring early.
+e: Keep the resistance low.
+h: Alternate one minute hard and one minute easy.
+! Stop if you feel chest pain, and get medical help.
+@ rowing-machine | Rowing Machine | cardio | gym | machines | back muscles,legs,heart | cardio | 2 | 14 | mins | 8 |
+> Full-body cardio that uses legs, trunk and arms.
+g: cardio,full-body,back
+* Raises your heart rate and builds stamina.
+* Works many muscles at the same time.
+* Is gentle on the joints.
+s: Strap in your feet, sit tall and hold the handle with straight arms.
+1. Push with the legs first.
+2. Lean back slightly, then draw the handle to your ribs.
+3. Reverse the order: arms, body, legs.
+in: Inhale as you slide forward.
+ex: Exhale as you drive back.
++ Let the legs do most of the work.
++ Keep your chest open and your back long.
+- Pulling with the arms too early.
+- Starting too fast and tiring early.
+e: Row at half pressure.
+h: Try one minute strong, one minute easy.
+! Keep your back long to protect it.
+@ step-jacks | Step Jacks | cardio | home,gym,outdoor | | legs,shoulders,heart | cardio | 1 | 10 | secs | 40 |
+> Jumping jacks without the jump.
+g: cardio
+* Raises your heart rate and builds stamina.
+* Improves coordination and rhythm.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand tall with feet together.
+1. Step one foot out as both arms sweep overhead.
+2. Return to the middle.
+3. Change sides and find a rhythm.
+in: Breathe in as the arms rise.
+ex: Breathe out as they lower.
++ Keep your knees soft.
++ Land softly and quietly.
+- Holding your breath.
+- Starting too fast and tiring early.
+e: Raise the arms only to shoulder height.
+h: Jump both feet out and in.
+! Keep it low-impact if your joints are sore.
+@ high-knees | High Knees | cardio | home,gym,outdoor | | hips,calves,heart | cardio | 2 | 10 | secs | 30 |
+> Quick running on the spot.
+g: cardio
+* Raises your heart rate and builds stamina.
+* Improves coordination and rhythm.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand tall with elbows bent.
+1. Drive one knee up to hip height.
+2. Switch quickly and stay light on the balls of your feet.
+3. Pump the arms in time.
+in: Take quick, relaxed breaths in.
+ex: Breathe out through the mouth.
++ Keep your chest lifted.
++ Land softly and quietly.
+- Landing heavily on the heels.
+- Starting too fast and tiring early.
+e: March with high knees instead.
+h: Speed up for the last ten seconds.
+! Choose a surface that is not slippery.
+@ skipping-rope | Skipping Rope | cardio | home,gym,outdoor | skipping rope | calves,heart,coordination | cardio | 2 | 10 | secs | 40 |
+> Rhythm, coordination and cardio in a small space.
+g: cardio
+* Raises your heart rate and builds stamina.
+* Improves coordination and rhythm.
+* Strengthens the calves and ankles.
+s: Hold the handles at hip height with the rope behind your heels.
+1. Turn the rope from the wrists.
+2. Jump just high enough to clear it.
+3. Land softly with knees bent.
+in: Breathe in for three or four jumps.
+ex: Breathe out for three or four jumps.
++ Keep the elbows close to your sides.
++ Land softly and quietly.
+- Jumping too high.
+- Looking down at your feet.
+e: Jump without a rope.
+h: Alternate feet as if jogging.
+! Rest if your shins hurt.
+@ shadow-boxing | Shadow Boxing | cardio | home,gym,outdoor | | shoulders,core,heart | cardio | 1 | 10 | secs | 45 |
+> Light, playful punches at the air.
+g: cardio
+* Raises your heart rate and builds stamina.
+* Improves coordination and rhythm.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: One foot slightly forward, knees soft, fists near the chin.
+1. Punch straight ahead with one hand and bring it back.
+2. Turn the hips and punch with the other.
+3. Mix the rhythm and keep the feet moving.
+in: Breathe in between punches.
+ex: Give a short breath out with each punch.
++ Turn from the hips.
++ Stay tall, with relaxed shoulders.
+- Snapping the elbow straight.
+- Holding your breath.
+e: Do it seated.
+h: Add a small squat after every four punches.
+! Make sure nobody is within reach.
+@ mountain-climber | Mountain Climber | cardio | home,gym | mat | core,shoulders,heart | cardio | 3 | 13 | secs | 25 |
+> A moving plank that raises the heart rate.
+g: abs,cardio,full-body
+* Trains the core to keep the spine steady.
+* Raises your heart rate and builds stamina.
+* Gets a lot done in a short time.
+s: Start in a high plank with hands under shoulders.
+1. Draw one knee toward your chest.
+2. Switch legs with control.
+3. Speed up only while your hips stay level.
+in: Breathe in for two switches.
+ex: Breathe out for two switches.
++ Press the floor away.
++ Keep your head in line with your spine.
+- Bouncing the hips.
+- Starting too fast and tiring early.
+e: Put your hands on a bench and step slowly.
+h: Bring the knee toward the opposite elbow.
+! Stop if your wrists hurt.
+@ brisk-walk | Brisk Walk | cardio | outdoor | | legs,heart | cardio | 1 | 10 | mins | 15 |
+> One of the simplest habits for long-term health.
+g: cardio
+* Raises your heart rate and builds stamina.
+* Is gentle on the joints.
+* Lifts your mood and energy.
+s: Wear comfortable shoes and pick a safe, well-lit route.
+1. Start at an easy pace for three minutes.
+2. Speed up until you can talk but not sing.
+3. Slow down for the last three minutes.
+in: Breathe in through the nose.
+ex: Breathe out at an easy pace.
++ Look ahead and swing the arms.
++ Stay tall, with relaxed shoulders.
+- Taking very long steps.
+- Looking down at your feet.
+e: Split it into two short walks.
+h: Add a hill or some stairs.
+! In hot weather, go early or late and carry water. Check local air quality.
+@ walk-run | Walk and Run Intervals | cardio | outdoor,gym | | legs,heart | cardio | 2 | 10 | mins | 16 |
+> Builds running stamina in small, friendly pieces.
+g: cardio
+* Raises your heart rate and builds stamina.
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Lifts your mood and energy.
+s: Walk for four minutes to warm up.
+1. Jog gently for one minute.
+2. Walk for two minutes.
+3. Repeat four times, then walk to cool down.
+in: Breathe in for two or three steps.
+ex: Breathe out for two or three steps.
++ Run slowly enough to speak.
++ Land softly and quietly.
+- Starting too fast.
+- Looking down at your feet.
+e: Jog for 30 seconds at a time.
+h: Make the jog and the walk equal.
+! Leave a rest day between runs while you are starting out.
+@ cycling | Easy Cycling | cardio | outdoor | bicycle | thighs,heart | cardio | 1 | 10 | mins | 20 |
+> Fresh air and steady cardio on two wheels.
+g: cardio
+* Raises your heart rate and builds stamina.
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Is gentle on the joints.
+s: Check brakes, tyres and lights, and put on a helmet.
+1. Pedal lightly for five minutes.
+2. Settle into a steady effort.
+3. Finish with five easy minutes.
+in: Breathe in steadily.
+ex: Breathe out for a little longer.
++ Keep your elbows soft.
++ Stay tall, with relaxed shoulders.
+- Pushing a gear that is too heavy.
+- Starting too fast and tiring early.
+e: Stay on flat paths.
+h: Include two short climbs.
+! Follow traffic rules and wear bright colours.
+@ stair-climb | Stair Climb | cardio | home,outdoor | | glutes,thighs,heart | cardio | 2 | 10 | mins | 6 |
+> Short climbs that fit into a busy day.
+g: cardio,legs
+* Raises your heart rate and builds stamina.
+* Strengthens the glutes, which support the hips and lower back.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand at the bottom of a clear staircase with a handrail.
+1. Walk up at a steady pace with the whole foot on each step.
+2. Walk down slowly to recover.
+3. Repeat, resting whenever you need.
+in: Breathe in for two steps.
+ex: Breathe out for two steps.
++ Lean slightly forward from the hips.
++ Stay tall, with relaxed shoulders.
+- Rushing on the way down.
+- Starting too fast and tiring early.
+e: Climb one floor, then rest.
+h: Climb two steps at a time.
+! Hold the rail on the way down.
+@ free-dance | Free Dance | dance | home | | whole body,heart | cardio | 1 | 10 | mins | 8 |
+> Put on music you love and move however you like.
+g: cardio
+* Lifts your mood and energy.
+* Improves coordination and rhythm.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Clear a space and choose two or three songs.
+1. Sway and step side to side for the first song.
+2. Add arms, turns and bigger steps.
+3. Slow down with the last song.
+in: Breathe in freely.
+ex: Breathe out freely.
++ Keep your knees soft.
++ Land softly and quietly.
+- Dancing on a slippery floor in socks.
+- Looking down at your feet.
+e: Dance seated with your arms.
+h: Add small jumps.
+! Keep the volume at a safe level.
+@ bhangra-steps | Bhangra Basics | dance | home,outdoor | | legs,shoulders,heart | cardio | 2 | 10 | mins | 8 |
+> High-energy steps from Punjab.
+g: cardio
+* Lifts your mood and energy.
+* Raises your heart rate and builds stamina.
+* Improves coordination and rhythm.
+s: Stand tall with your arms raised and fingers loose.
+1. Bounce the shoulders twice to the beat.
+2. Hop lightly from foot to foot, lifting the free knee.
+3. Add the arms, opening them wide and pulling them in.
+in: Breathe in for four beats.
+ex: Breathe out for four beats.
++ Stay springy through the ankles.
++ Land softly and quietly.
+- Stamping hard on a stone floor.
+- Starting too fast and tiring early.
+e: Step instead of hopping.
+h: Add a turn every eight beats.
+! Take breaks and drink water.
+@ mountain-pose | Mountain Pose (Tadasana) | yoga | home,gym,outdoor | mat | posture,feet | balance | 1 | 10 | secs | 40 | mountain
+> The standing pose that every other standing pose begins from.
+g: yoga
+* Helps you stand and sit tall.
+* Improves balance and steadiness.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand with feet together or hip-width apart, arms by your sides.
+1. Spread your weight evenly over both feet.
+2. Lift gently through the thighs and lengthen the spine.
+3. Roll the shoulders back and reach the crown of the head up.
+in: Inhale and grow taller.
+ex: Exhale and soften the shoulders.
++ Stack ears, shoulders, hips and ankles.
++ Let the shoulders drop away from the ears.
+- Pushing the hips forward.
+- Locking the knees.
+e: Stand with your back against a wall.
+h: Close your eyes for three breaths.
+! Stand near a wall if you feel light-headed.
+@ tree-pose | Tree Pose (Vrikshasana) | yoga | home,gym,outdoor | mat | balance,hips,ankles | balance | 1 | 10 | secs | 25 | tree
+> A calm one-leg balance.
+g: yoga
+* Improves balance and steadiness.
+* Trains attention and focus.
+s: Stand tall and shift your weight onto one foot.
+1. Place the other foot on your ankle, calf or inner thigh. Never press it on the knee.
+2. Bring your palms together at the chest, or raise them overhead.
+3. Look at one still point. Lower with control and change sides.
+in: Inhale and lengthen.
+ex: Exhale and press the foot and leg together.
++ Keep both hips facing forward.
++ Let the shoulders drop away from the ears.
+- Resting the foot against the knee.
+- Leaning into the standing hip.
+e: Keep your toes on the floor like a kickstand.
+h: Raise your arms and look up.
+! Keep a wall within reach.
+@ warrior-2 | Warrior II (Virabhadrasana II) | yoga | home,gym,outdoor | mat | thighs,hips,shoulders | lunge | 1 | 10 | secs | 30 | warrior2
+> A strong, open standing pose.
+g: yoga
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Helps the hips move more freely.
+s: Step your feet wide apart. Turn one foot out and the other slightly in.
+1. Bend the front knee until it is over the ankle.
+2. Stretch your arms out at shoulder height.
+3. Look over the front hand. Straighten up and change sides.
+in: Inhale and reach through both hands.
+ex: Exhale and sink a little lower.
++ Track the front knee over the second toe.
++ Keep your shoulders above your hips.
+- Front knee falling inward.
+- Leaning toward the front leg.
+e: Take a shorter stance or rest the front thigh on a chair.
+h: Stay for eight breaths.
+! Come up if the front knee hurts.
+@ downward-dog | Downward Dog (Adho Mukha Svanasana) | yoga | home,gym | mat | hamstrings,shoulders,back muscles | stretch | 2 | 10 | secs | 30 |
+> An upside-down V that stretches the whole back of the body.
+g: yoga,stretching
+* Lengthens the backs of the legs.
+* Makes the shoulders stronger and steadier.
+* Works many muscles at the same time.
+s: Start on hands and knees with toes tucked.
+1. Press the floor away and lift your hips up and back.
+2. Bend the knees at first and lengthen your spine.
+3. Slowly reach the heels toward the floor.
+in: Inhale and press through the hands.
+ex: Exhale and lift the hips higher.
++ A long back matters more than straight legs.
++ Let the shoulders drop away from the ears.
+- Rounding the upper back.
+- Sinking into the wrists.
+e: Do it with your hands on a wall or chair.
+h: Lift one leg for three breaths.
+! Avoid head-down poses if you have uncontrolled high blood pressure, glaucoma or a recent eye problem.
+@ cobra | Cobra Pose (Bhujangasana) | yoga | home,gym | mat | back muscles,chest | stretch | 1 | 10 | secs | 15 |
+> A gentle backbend that opens the chest.
+g: yoga,stretching
+* Opens the chest after long hours of sitting.
+* Helps you stand and sit tall.
+s: Lie face down with your hands under your shoulders and legs long.
+1. Press the tops of the feet into the mat.
+2. Peel the chest up, using your back more than your arms.
+3. Lower one part at a time.
+in: Inhale as the chest rises.
+ex: Exhale as you lower.
++ Keep the elbows bent and close to your ribs.
++ Let the shoulders drop away from the ears.
+- Pushing up high and pinching the lower back.
+- Holding your breath.
+e: Rest on your forearms in sphinx pose.
+h: Hover your hands off the floor for one breath.
+! Avoid this in pregnancy, or after recent abdominal or back surgery.
+@ child-pose | Child's Pose (Balasana) | yoga | home,gym | mat | back muscles,hips | stretch | 1 | 10 | secs | 45 |
+> A resting pose you can return to at any time.
+g: yoga,stretching
+* Eases stiffness in the back.
+* Helps the body and mind settle.
+s: Kneel with your big toes touching.
+1. Sit back toward your heels.
+2. Fold forward and rest your forehead on the mat or a cushion.
+3. Stretch the arms forward or lay them by your sides.
+in: Inhale into the back of the ribs.
+ex: Exhale and let the hips grow heavy.
++ Widen the knees to make room for the belly.
++ Keep your face and jaw relaxed.
+- Forcing the hips to the heels.
+- Pushing into the stretch until it hurts.
+e: Put a cushion between hips and heels.
+h: Walk both hands to one side for a side stretch.
+! Skip it if kneeling hurts your knees.
+@ triangle-pose | Triangle Pose (Trikonasana) | yoga | home,gym | mat | hamstrings,hips,side body | stretch | 2 | 10 | secs | 25 |
+> A wide, straight-legged side stretch.
+g: yoga,stretching
+* Lengthens the backs of the legs.
+* Helps the hips move more freely.
+* Keeps the spine bending and turning comfortably.
+s: Step the feet wide. Turn the front foot out and stretch your arms to the sides.
+1. Reach the front hand forward, as far as you can.
+2. Tip from the hip and rest the hand on your shin or a block.
+3. Stretch the other arm up. Rise and change sides.
+in: Inhale to lengthen both sides.
+ex: Exhale as you tip.
++ Keep the chest open to the side.
++ Keep your chest open and your back long.
+- Resting your weight on the knee.
+- Pushing into the stretch until it hurts.
+e: Use a chair seat for the lower hand.
+h: Look up at the top hand.
+! Look down if your neck is sore.
+@ chair-pose | Chair Pose (Utkatasana) | yoga | home,gym,outdoor | mat | thighs,core,shoulders | squat | 2 | 10 | secs | 20 | squat
+> Sitting into an invisible chair.
+g: yoga,legs
+* Strengthens the legs for stairs, sport and everyday lifting.
+* Trains the core to keep the spine steady.
+s: Stand with your feet together or hip-width apart.
+1. Raise your arms and bend the knees.
+2. Sit the hips back and keep the weight in your heels.
+3. Hold, then stand up.
+in: Inhale as the arms lift.
+ex: Exhale as you sit deeper.
++ Keep your knees level with each other.
++ Let the shoulders drop away from the ears.
+- Letting the knees go far past the toes.
+- Holding your breath.
+e: Slide your back down a wall.
+h: Twist gently to each side.
+! Come up if your knees or lower back hurt.
+@ sun-salutation | Sun Salutation (Surya Namaskar) | yoga | home,gym,outdoor | mat | whole body | cardio | 2 | 10 | mins | 5 |
+> A flowing sequence of poses joined by the breath.
+g: yoga,full-body
+* Works many muscles at the same time.
+* Raises your heart rate and builds stamina.
+* Builds a slower, steadier breathing rhythm.
+s: Stand at the front of your mat with palms together.
+1. Raise the arms, then fold forward.
+2. Step one foot back into a lunge, then step into plank.
+3. Lower down, lift into cobra, then press back to downward dog.
+4. Step the same foot forward, fold, and rise with your arms overhead.
+in: Inhale on every movement that opens or lifts.
+ex: Exhale on every movement that folds or lowers.
++ Let the breath set the speed.
++ Keep your chest open and your back long.
+- Holding the breath through plank.
+- Rushing through the movement.
+e: Step instead of jumping, and lower your knees in plank.
+h: Do both sides without a pause.
+! Skip this sequence if you have been told to avoid bending forward or putting weight on your wrists.
+@ seated-twist | Seated Twist (Ardha Matsyendrasana) | yoga | home,gym | mat | spine,hips | stretch | 1 | 10 | secs | 25 |
+> A gentle turn for the upper back.
+g: yoga,stretching
+* Keeps the spine bending and turning comfortably.
+* Eases stiffness in the back.
+s: Sit tall with legs long. Bend one knee and place that foot outside the other leg.
+1. Place the hand on the bent-knee side behind you.
+2. Wrap the other arm around the knee.
+3. Turn from the belly upward. Unwind and change sides.
+in: Inhale and sit taller.
+ex: Exhale and turn a little more.
++ Turn the ribs before the neck.
++ Stay tall, with relaxed shoulders.
+- Slumping onto the back hand.
+- Pushing into the stretch until it hurts.
+e: Do it on a chair.
+h: Fold the bottom leg in.
+! Avoid deep twists in pregnancy or with a disc injury.
+@ legs-up-wall | Legs Up the Wall (Viparita Karani) | yoga | home | mat | legs,relaxation | mind | 1 | 10 | mins | 4 |
+> A restful pose at the end of a long day.
+g: yoga,calm
+* Rests tired legs.
+* Helps the body and mind settle.
+* Makes a restful end to the day.
+s: Sit sideways against a wall.
+1. Swing your legs up as you lie back.
+2. Rest your arms by your sides with palms up.
+3. Stay and breathe. Bend the knees and roll to one side to come out.
+in: Breathe in gently through the nose.
+ex: Make the breath out longer.
++ Let your thighs relax.
++ Keep your face and jaw relaxed.
+- Forcing your hips right up to the wall.
+- Trying to hurry or force the breath.
+e: Rest your calves on a chair.
+h: Slide a folded blanket under your hips.
+! Avoid it if you have glaucoma or uncontrolled high blood pressure.
+@ savasana | Resting Pose (Savasana) | yoga | home,gym | mat | relaxation | mind | 1 | 10 | mins | 4 |
+> Lying still and letting the practice settle.
+g: yoga,calm
+* Helps the body and mind settle.
+* Makes a restful end to the day.
+s: Lie on your back with legs apart and palms up.
+1. Close your eyes and let your feet fall open.
+2. Relax each part of the body from toes to forehead.
+3. Wiggle fingers and toes, roll to one side and sit up slowly.
+in: Let the breath come in by itself.
+ex: Let it leave by itself.
++ Support your head and knees if that is more comfortable.
++ Keep your face and jaw relaxed.
+- Jumping up straight away.
+- Being hard on yourself when the mind wanders.
+e: Lie on your side with a pillow.
+h: Stay for ten minutes.
+! Sit up slowly to avoid dizziness.
+@ hamstring-stretch | Seated Hamstring Stretch | flexibility | home,gym | mat | hamstrings,calves | stretch | 1 | 10 | secs | 30 |
+> Eases tight backs of the legs after walking or sitting.
+g: stretching
+* Lengthens the backs of the legs.
+* Is gentle on the joints.
+s: Sit with one leg long and the other foot against the inner thigh.
+1. Sit tall and hinge forward from the hips.
+2. Reach toward the shin or foot until you feel a mild pull.
+3. Hold, then change sides.
+in: Inhale and lengthen the spine.
+ex: Exhale and ease forward.
++ Keep the toes pointing up.
++ Keep your chest open and your back long.
+- Bouncing.
+- Rounding to touch the toes.
+e: Loop a towel around the foot.
+h: Hold for 45 seconds.
+! A stretch should feel mild, never sharp.
+@ quad-stretch | Standing Quad Stretch | flexibility | home,gym,outdoor | | thighs,hips | stretch | 1 | 10 | secs | 25 |
+> Loosens the front of the thighs.
+g: stretching
+* Lengthens the fronts of the thighs.
+* Improves balance and steadiness.
+s: Stand beside a wall with one hand on it.
+1. Bend one knee and hold the ankle behind you.
+2. Bring the knees close together and stand tall.
+3. Hold, then change sides.
+in: Breathe in and stand taller.
+ex: Breathe out and ease the hip forward.
++ Tuck the tailbone under slightly.
++ Stay tall, with relaxed shoulders.
+- Pulling the heel in hard.
+- Pushing into the stretch until it hurts.
+e: Loop a towel around the ankle.
+h: Let go of the wall.
+! Skip it if bending the knee is painful.
+@ chest-stretch | Doorway Chest Stretch | flexibility | home,gym | | chest,shoulders | stretch | 1 | 10 | secs | 30 |
+> Undoes hours of sitting and looking at screens.
+g: stretching
+* Opens the chest after long hours of sitting.
+* Makes the shoulders stronger and steadier.
+s: Stand in a doorway with forearms on the frame and elbows at shoulder height.
+1. Step one foot through the doorway.
+2. Lean gently until you feel the front of the chest open.
+3. Hold, then step back.
+in: Breathe into the chest.
+ex: Breathe out and let the shoulders drop.
++ Keep the lower back relaxed.
++ Let the shoulders drop away from the ears.
+- Leaning with your whole weight.
+- Pushing into the stretch until it hurts.
+e: Stretch one arm at a time.
+h: Try the elbows a little higher or lower.
+! Ease off if your fingers tingle.
+@ butterfly-stretch | Butterfly Stretch | flexibility | home,gym | mat | inner thighs,hips | stretch | 1 | 10 | secs | 40 |
+> A seated stretch for the inner thighs.
+g: stretching
+* Helps the hips move more freely.
+* Is gentle on the joints.
+s: Sit tall with the soles of your feet together.
+1. Hold your ankles and let the knees relax down.
+2. Hinge forward slightly.
+3. Breathe and stay.
+in: Inhale and sit taller.
+ex: Exhale and soften the knees.
++ Sit on a cushion if your back rounds.
++ Stay tall, with relaxed shoulders.
+- Pushing the knees down with your hands.
+- Pushing into the stretch until it hurts.
+e: Slide the feet further away.
+h: Lean further forward with a long back.
+! Do not bounce.
+@ neck-stretch | Gentle Neck Stretch | flexibility | home,gym,outdoor | | neck,shoulders | stretch | 1 | 10 | secs | 20 |
+> A small stretch for screen-tired necks.
+g: stretching
+* Eases tension in the neck and shoulders.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Sit tall with your shoulders relaxed.
+1. Tilt one ear toward the shoulder.
+2. Let the opposite hand grow heavy.
+3. Come back to the middle and change sides.
+in: Breathe in through the middle.
+ex: Breathe out as you tilt.
++ Move slowly.
++ Let the shoulders drop away from the ears.
+- Pulling the head with force.
+- Pushing into the stretch until it hurts.
+e: Make the tilt smaller.
+h: Turn your chin slightly down.
+! Do not roll the head all the way back.
+@ belly-breathing | Belly Breathing | breathing | home,gym,outdoor | | diaphragm,relaxation | mind | 1 | 10 | mins | 3 |
+> Slow breathing low in the body.
+g: calm
+* Builds a slower, steadier breathing rhythm.
+* Helps the body and mind settle.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Lie down or sit comfortably with one hand on the chest and one on the belly.
+1. Breathe in through your nose so the lower hand rises.
+2. Breathe out slowly and feel it fall.
+3. Keep the upper hand almost still.
+in: Inhale for about 4 seconds.
+ex: Exhale for about 6 seconds.
++ Keep the shoulders and jaw loose.
++ Keep your face and jaw relaxed.
+- Forcing a very big breath.
+- Trying to hurry or force the breath.
+e: Practise lying down with your knees bent.
+h: Practise while standing.
+! Return to normal breathing if you feel dizzy.
+@ box-breathing | Box Breathing | breathing | home,gym,outdoor | | relaxation,focus | mind | 1 | 10 | mins | 3 |
+> Four equal counts that steady the mind.
+g: calm
+* Builds a slower, steadier breathing rhythm.
+* Trains attention and focus.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Sit tall with your hands resting on your thighs.
+1. Breathe in for a count of four.
+2. Hold gently for four.
+3. Breathe out for four, then rest for four before starting again.
+in: Inhale through the nose for 4 counts.
+ex: Exhale for 4 counts.
++ Imagine tracing the sides of a square.
++ Keep your face and jaw relaxed.
+- Straining to hold.
+- Trying to hurry or force the breath.
+e: Use a count of three, or skip the holds.
+h: Lengthen each side to five.
+! Skip the holds if you are pregnant, or have heart, lung or blood-pressure problems.
+@ alternate-nostril | Alternate Nostril Breathing (Nadi Shodhana) | breathing | home | | relaxation,focus | mind | 1 | 10 | mins | 4 |
+> A traditional calming breath through one side at a time.
+g: calm
+* Builds a slower, steadier breathing rhythm.
+* Trains attention and focus.
+s: Sit tall. Rest your left hand on your lap and bring the right hand to your nose.
+1. Close the right nostril with your thumb and breathe in through the left.
+2. Close the left with your ring finger, release the right and breathe out.
+3. Breathe in through the right, close it, and breathe out through the left. That is one round.
+in: Inhale quietly for about 4 counts.
+ex: Exhale quietly for 4 to 6 counts.
++ Use a feather-light touch.
++ Stay tall, with relaxed shoulders.
+- Pressing the nose hard.
+- Trying to hurry or force the breath.
+e: Imagine the pattern without using your hand.
+h: Make the exhale longer than the inhale.
+! Leave it for another day if your nose is blocked.
+@ breath-meditation | Breath Meditation | meditation | home,outdoor | | focus,relaxation | mind | 1 | 10 | mins | 5 |
+> Sitting quietly with the breath as your anchor.
+g: calm
+* Trains attention and focus.
+* Helps the body and mind settle.
+s: Sit on a chair or cushion with a long back and relaxed hands.
+1. Close your eyes or look softly down.
+2. Notice the breath at your nose, chest or belly.
+3. When the mind wanders, notice it kindly and come back to the breath.
+4. Finish by noticing the sounds around you before opening your eyes.
+in: Notice the breath coming in.
+ex: Notice the breath going out.
++ Wandering is normal. Coming back is the practice.
++ Keep your face and jaw relaxed.
+- Trying to empty the mind.
+- Being hard on yourself when the mind wanders.
+e: Count each breath from one to ten.
+h: Sit for ten minutes.
+! Open your eyes and stop if you feel distressed. Talk to someone you trust.
+@ body-scan | Body Scan | meditation | home | mat | relaxation | mind | 1 | 10 | mins | 6 |
+> Moving attention slowly from toes to head.
+g: calm
+* Helps the body and mind settle.
+* Makes a restful end to the day.
+s: Lie down or sit with your body supported.
+1. Notice your feet: warmth, pressure or tingling.
+2. Move your attention up through legs, belly, chest, arms and face.
+3. Soften each area as you breathe out.
+in: Breathe in and notice an area.
+ex: Breathe out and let it soften.
++ There is nothing to fix. Only notice.
++ Keep your face and jaw relaxed.
+- Rushing through the list.
+- Being hard on yourself when the mind wanders.
+e: Scan just the hands and feet.
+h: Take ten minutes.
+! Skip any area that feels uncomfortable to focus on.
+@ walking-meditation | Walking Meditation | meditation | home,outdoor | | focus,balance | mind | 1 | 10 | mins | 6 |
+> For people who find it hard to sit still.
+g: calm
+* Trains attention and focus.
+* Improves balance and steadiness.
+* Lifts your mood and energy.
+s: Choose a clear path of ten to twenty steps.
+1. Walk slowly and feel each foot lift, move and land.
+2. Pause at the end, turn and walk back.
+3. Bring your attention back to your feet whenever it drifts.
+in: Breathe in as one foot lifts.
+ex: Breathe out as it lands.
++ Keep your gaze a few steps ahead.
++ Stay tall, with relaxed shoulders.
+- Walking so slowly that you wobble.
+- Being hard on yourself when the mind wanders.
+e: Walk at your normal pace.
+h: Match one full breath to four steps.
+! Choose somewhere away from traffic.
+@ arm-raise | Side Arm Raise | mobility | home,gym,outdoor | | shoulders,upper back | warmup | 1 | 10 | reps | 12 | armraise
+> Opens the shoulders through a wide, easy range.
+g: shoulders,stretching
+* Warms up the joints before harder work.
+* Makes the shoulders stronger and steadier.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand tall with feet hip-width apart and arms by your sides.
+1. Turn your palms forward and float both arms out to the sides.
+2. Keep lifting until your hands are above your head, or as high as feels easy.
+3. Lower slowly along the same path.
+in: Breathe in as the arms rise.
+ex: Breathe out as the arms lower.
++ Keep a soft bend in the elbows.
++ Let the shoulders slide down as the hands go up.
+- Arching the lower back to reach higher.
+- Lifting one arm faster than the other.
+e: Lift only to shoulder height, or do one arm at a time.
+h: Hold light weights and pause at the top.
+! Stay below any height that pinches the shoulder.
+@ side-bend | Standing Side Bend | flexibility | home,gym,outdoor | | side body,obliques,spine | stretch | 1 | 10 | reps | 10 | sidebend
+> A slow stretch from hip to fingertips.
+g: stretching
+* Keeps the spine bending and turning comfortably.
+* Eases stiffness in the back.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand with feet hip-width apart and arms by your sides.
+1. Reach one arm up and over your head.
+2. Lean gently to the other side, keeping both feet heavy.
+3. Come back to the middle with control and change sides.
+in: Breathe in as you reach up.
+ex: Breathe out as you lean.
++ Keep your chest facing forward.
++ Think of growing longer before you lean.
+- Pushing the hips far out to one side.
+- Dropping the head toward the shoulder.
+e: Keep the top hand on your hip.
+h: Hold each side for three slow breaths.
+! Keep the bend small if your back is sore, and stop if you feel a sharp pain.
+# ------------------------------------------------------------------ chest
+@ incline-push-up | Incline Push-up | strength | home,gym,outdoor | | chest,shoulders,triceps | push | 1 | 10 | reps | 8 |
+> A push-up with raised hands, halfway between the wall and the floor.
+g: chest,triceps
+* Builds pushing strength in the chest, shoulders and arms.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Place your hands on a firm bench, low wall or counter and walk your feet back until your body is straight.
+1. Bend your elbows and bring your chest toward the edge.
+2. Pause just above it.
+3. Push away until your arms are straight.
+in: Inhale as you lower.
+ex: Exhale as you press.
++ Move chest and hips together.
++ Keep the elbows about 45 degrees from your sides.
+- Letting the hips sag forward.
+- Placing the hands too far forward.
+e: Use a higher surface.
+h: Use a lower surface, or take three seconds to lower.
+! Check that the surface cannot slide or tip before you lean on it.
+@ bench-press | Barbell Bench Press | strength | gym | barbell,bench | chest,triceps,shoulders | push | 3 | 16 | reps | 6 |
+> The classic barbell lift for a stronger chest.
+g: chest,triceps
+* Builds pushing strength in the chest, shoulders and arms.
+* Loads the muscles in a way that also helps keep bones strong.
+s: Lie on the bench with your eyes under the bar, feet flat and hands a little wider than your shoulders.
+1. Lift the bar off the rack and hold it above your shoulders.
+2. Lower it slowly to the middle of your chest.
+3. Press it back up until your arms are straight.
+in: Inhale as you lower.
+ex: Exhale as you press.
++ Keep your shoulder blades pressed into the bench.
++ Keep the wrists stacked over the elbows.
+- Bouncing the bar off your chest.
+- Lifting the hips off the bench.
+e: Press dumbbells or use the chest press machine.
+h: Pause for two seconds with the bar at your chest.
+! Always use safety bars or have someone beside you who can take the bar.
+@ dumbbell-fly | Dumbbell Fly | strength | gym,home | dumbbells,bench | chest,shoulders | single | 2 | 16 | reps | 10 |
+> A wide, hugging movement that works the chest through a long range.
+g: chest
+* Opens the chest after long hours of sitting.
+* Trains the chest without tiring the triceps.
+s: Lie on your back with the dumbbells above your chest, palms facing each other.
+1. Open your arms in a wide curve with a soft bend in the elbows.
+2. Stop when your hands are level with your chest.
+3. Bring the weights together again as if you were hugging a tree.
+in: Inhale as you open.
+ex: Exhale as you close.
++ Keep the same bend in the elbows all the way.
++ Keep your stomach gently firm.
+- Lowering the weights too far, which strains the shoulders.
+- Choosing a weight that is too heavy to control.
+e: Lie on the floor, so that it stops your arms.
+h: Take four seconds to open.
+! Use lighter weights than you would for a press, and stop if the front of the shoulder hurts.
+@ machine-fly | Machine Chest Fly (Pec Deck) | strength | gym | machines | chest,shoulders | single | 1 | 16 | reps | 12 |
+> Brings your arms together against a machine, so the chest does most of the work.
+g: chest
+* Trains the chest without tiring the triceps.
+* Is easy to learn, because the machine guides the movement.
+* Opens the chest after long hours of sitting.
+s: Sit with your back on the pad and your feet flat and apart. Hold the handles level with your chest.
+1. Lift your chest, press your feet into the floor and make your stomach gently firm.
+2. Bring the handles together in front of your chest in a wide curve.
+3. Squeeze for a moment.
+4. Open slowly until your hands are in line with your shoulders.
+in: Inhale as you open.
+ex: Exhale as you close.
++ Keep your back on the pad.
++ Keep the same bend in the elbows all the way.
+- Rounding forward and leaning away from the pad.
+- Locking the elbows straight.
+- Sitting with the knees pressed together.
+e: Use the lightest plate and learn the path.
+h: Take four seconds to open.
+! Do not let the handles pull your arms far behind you, and stop if the front of the shoulder hurts.
+# ------------------------------------------------------------------ back
+@ pull-up | Pull-up | strength | gym,home,outdoor | pull-up bar | upper back,biceps,core | pull | 3 | 14 | reps | 4 |
+> Lifts your whole body and builds a strong back.
+g: back,biceps
+* Builds pulling strength for lifting and carrying.
+* Strengthens the grip and forearms.
+* Trains the core to keep the spine steady.
+s: Hang from the bar with your hands a little wider than your shoulders.
+1. Draw your shoulders down and squeeze your shoulder blades together.
+2. Pull until your chin is above the bar.
+3. Lower slowly until your arms are straight.
+in: Inhale as you lower.
+ex: Exhale as you pull.
++ Lead with the elbows.
++ Keep your ribs down and legs still.
+- Kicking the legs to get higher.
+- Dropping quickly from the top.
+e: Loop a band under your feet, or practise only the slow lowering.
+h: Pause for two seconds at the top.
+! Check that the bar is fixed firmly, and step down instead of jumping off.
+# ------------------------------------------------------------------ shoulders
+@ lateral-raise | Lateral Raise | strength | gym,home | dumbbells | shoulders | single | 2 | 14 | reps | 10 |
+> Lifts light weights out to the sides for stronger, rounder shoulders.
+g: shoulders
+* Makes the shoulders stronger and steadier.
+* Helps you stand and sit tall.
+s: Stand tall with a light dumbbell in each hand, palms facing your sides.
+1. Raise both arms out to the sides with softly bent elbows.
+2. Stop at shoulder height.
+3. Lower slowly.
+in: Inhale as you lower.
+ex: Exhale as you lift.
++ Lead with the elbows instead of the hands.
++ Let the shoulders drop away from the ears.
+- Lifting the shoulders toward the ears.
+- Swinging the body to move the weight.
+e: Lift one arm at a time.
+h: Hold for two seconds at the top.
+! Use light weights, and keep below shoulder height if your shoulder pinches.
+@ front-raise | Front Raise | strength | gym,home | dumbbells | shoulders,chest | single | 2 | 14 | reps | 10 |
+> Works the front of the shoulders with a slow, straight lift.
+g: shoulders
+* Makes the shoulders stronger and steadier.
+* Trains the core to keep the spine steady.
+s: Stand tall with the dumbbells resting in front of your thighs.
+1. Lift the weights straight ahead with long arms.
+2. Stop at shoulder height.
+3. Lower slowly to your thighs.
+in: Inhale as you lower.
+ex: Exhale as you lift.
++ Keep your stomach gently firm.
++ Keep a soft bend in the elbows.
+- Leaning back to lift the weight.
+- Swinging the body to move the weight.
+e: Lift one arm at a time.
+h: Take three seconds to lower.
+! Use light weights, and keep below shoulder height if your shoulder pinches.
+# ------------------------------------------------------------------ biceps
+@ dumbbell-curl | Dumbbell Biceps Curl | strength | gym,home | dumbbells | biceps,forearms | single | 1 | 14 | reps | 10 |
+> The simplest way to strengthen the front of the arms.
+g: biceps
+* Builds the front of the upper arms.
+* Strengthens the grip and forearms.
+s: Stand tall with a dumbbell in each hand, arms long and palms facing forward.
+1. Bend your elbows and bring the weights toward your shoulders.
+2. Squeeze for a moment at the top.
+3. Lower slowly until your arms are straight.
+in: Inhale as you lower.
+ex: Exhale as you curl.
++ Keep your elbows close to your sides.
++ Keep your chest open and your back long.
+- Swinging the body to move the weight.
+- Stopping before the arms are straight.
+e: Sit down, or curl one arm at a time.
+h: Take three seconds to lower.
+! Choose a weight you can lower slowly, and stop if your elbow or wrist hurts.
+@ hammer-curl | Hammer Curl | strength | gym,home | dumbbells | biceps,forearms | single | 1 | 14 | reps | 10 |
+> A curl with the palms facing in, which is kind to the wrists.
+g: biceps
+* Builds the front of the upper arms.
+* Strengthens the grip and forearms.
+s: Stand tall with a dumbbell in each hand and your palms facing your thighs.
+1. Bend your elbows and lift the weights with your thumbs on top.
+2. Stop when your forearms are almost upright.
+3. Lower slowly.
+in: Inhale as you lower.
+ex: Exhale as you curl.
++ Keep your elbows close to your sides.
++ Keep your wrists straight.
+- Swinging the body to move the weight.
+- Choosing a weight that is too heavy to control.
+e: Lift one arm at a time.
+h: Hold halfway for two seconds on the way down.
+! Choose a weight you can lower slowly, and stop if your elbow or wrist hurts.
+@ barbell-curl | Barbell Curl | strength | gym | barbell | biceps,forearms | single | 2 | 16 | reps | 8 |
+> Works both arms together with one bar.
+g: biceps
+* Builds the front of the upper arms.
+* Loads the muscles in a way that also helps keep bones strong.
+s: Stand tall and hold the bar at your thighs, palms facing forward and hands as wide as your shoulders.
+1. Curl the bar up in a smooth curve.
+2. Pause when it is close to your shoulders.
+3. Lower it slowly to your thighs.
+in: Inhale as you lower.
+ex: Exhale as you curl.
++ Keep your elbows close to your sides.
++ Keep your stomach gently firm.
+- Leaning back to lift the weight.
+- Bending the wrists back.
+e: Use an empty bar or dumbbells.
+h: Take four seconds to lower.
+! Start with the empty bar, and put it down if your back starts to arch.
+@ band-curl | Band Biceps Curl | strength | home,gym,outdoor | resistance band | biceps | single | 1 | 10 | reps | 12 |
+> A joint-friendly curl you can do almost anywhere.
+g: biceps
+* Builds the front of the upper arms.
+* Is gentle on the joints.
+s: Stand on the middle of the band and hold one end in each hand, palms facing forward.
+1. Curl your hands toward your shoulders.
+2. Squeeze at the top, where the band pulls hardest.
+3. Lower slowly and keep the band under control.
+in: Inhale as you lower.
+ex: Exhale as you curl.
++ Keep your elbows close to your sides.
++ Keep your wrists straight.
+- Letting the band snap back.
+- Rushing through the movement.
+e: Stand with your feet closer together, so the band is looser.
+h: Stand with your feet wider apart, so the band is tighter.
+! Check the band for small tears, and stand on it with your whole foot.
+@ concentration-curl | Concentration Curl | strength | gym,home | dumbbells | biceps | single | 2 | 14 | reps | 8 |
+> A seated curl with the elbow supported, so the biceps does all the work.
+g: biceps
+* Builds the front of the upper arms.
+* Works each side on its own, so both grow equally strong.
+s: Sit on a bench or firm chair with your feet wide, and rest the back of one upper arm against your inner thigh.
+1. Curl the weight toward your shoulder.
+2. Squeeze for a moment at the top.
+3. Lower slowly until your arm is straight, then repeat on the other side.
+in: Inhale as you lower.
+ex: Exhale as you curl.
++ Keep your upper arm still against your thigh.
++ Keep your chest open and your back long.
+- Lifting the elbow off the thigh.
+- Rushing through the movement.
+e: Use a lighter weight and fewer repetitions.
+h: Take four seconds to lower.
+! Keep both feet flat on the floor, and stop if your elbow or wrist hurts.
+# ------------------------------------------------------------------ triceps
+@ triceps-pushdown | Cable Triceps Pushdown | strength | gym | machines | triceps | single | 1 | 15 | reps | 10 |
+> Straightens the elbows against a cable to work the back of the arms.
+g: triceps
+* Builds the back of the upper arms.
+* Is easy to learn, because the machine guides the movement.
+s: Stand facing the cable with your elbows at your sides and your hands on the bar.
+1. Push the bar down until your arms are straight.
+2. Squeeze for a moment at the bottom.
+3. Let the bar rise slowly to chest height.
+in: Inhale as the bar rises.
+ex: Exhale as you push down.
++ Keep your elbows close to your sides.
++ Keep your chest open and your back long.
+- Letting the elbows drift forward.
+- Leaning over the bar to push it down.
+e: Use a lighter weight and stand a little closer.
+h: Take three seconds on the way up.
+! Keep hold of the bar until the weights are resting.
+@ overhead-extension | Overhead Triceps Extension | strength | gym,home | dumbbells | triceps,shoulders,core | single | 2 | 15 | reps | 10 |
+> Lengthens and strengthens the back of the arms.
+g: triceps
+* Builds the back of the upper arms.
+* Trains the core to keep the spine steady.
+s: Stand or sit tall and hold one dumbbell overhead with both hands.
+1. Bend your elbows and lower the weight behind your head.
+2. Pause when your forearms are just below level.
+3. Straighten your arms to lift it again.
+in: Inhale as you lower.
+ex: Exhale as you press.
++ Point your elbows forward.
++ Keep your ribs down.
+- Arching the lower back.
+- Letting the elbows open wide.
+e: Sit on a chair with a back and use a lighter weight.
+h: Use one arm at a time.
+! Hold the weight firmly with both hands, and choose another exercise if your shoulders are sore overhead.
+@ bench-dip | Bench Dip | strength | gym,home | bench | triceps,shoulders,chest | single | 2 | 14 | reps | 8 |
+> Uses your own weight to strengthen the back of the arms.
+g: triceps
+* Builds the back of the upper arms.
+* Builds pushing strength in the chest, shoulders and arms.
+s: Sit on the edge of a bench, place your hands beside your hips and slide forward off the edge with bent knees.
+1. Bend your elbows straight back and lower your hips.
+2. Stop when your elbows are bent at about 90 degrees.
+3. Push through your palms to rise.
+in: Inhale as you lower.
+ex: Exhale as you press.
++ Keep your back close to the bench.
++ Let the shoulders drop away from the ears.
+- Lifting the shoulders toward the ears.
+- Going so low that the shoulders roll forward.
+e: Keep your feet close to the bench and lower only a little.
+h: Straighten your legs.
+! Use a bench that cannot slide, and skip this one if the front of your shoulder hurts.
+@ triceps-kickback | Triceps Kickback | strength | gym,home | dumbbells | triceps,shoulders | single | 1 | 14 | reps | 10 |
+> A light, precise movement for the back of the arms.
+g: triceps
+* Builds the back of the upper arms.
+* Helps you stand and sit tall.
+s: Lean forward from the hips with a flat back, elbows bent and close to your ribs.
+1. Straighten your arms behind you.
+2. Squeeze for a moment when they are straight.
+3. Bend slowly until your forearms point down.
+in: Inhale as you bend.
+ex: Exhale as you straighten.
++ Keep your upper arms still.
++ Keep your head in line with your spine.
+- Swinging the whole arm.
+- Choosing a weight that is too heavy to control.
+e: Work one arm at a time and rest the other hand on a bench.
+h: Hold for three seconds with straight arms.
+! Keep your back flat, and stand up between sets if it gets tired.
+@ close-grip-push-up | Close-grip Push-up | strength | home,gym,outdoor | mat | triceps,chest,core | push | 2 | 12 | reps | 6 |
+> A push-up with narrow hands, which gives the triceps more to do.
+g: triceps,chest
+* Builds the back of the upper arms.
+* Trains the core to keep the spine steady.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Start in a high plank with your hands just inside your shoulders.
+1. Lower your chest with your elbows brushing your ribs.
+2. Pause just above the floor.
+3. Push up until your arms are straight.
+in: Inhale as you lower.
+ex: Exhale as you press.
++ Move chest and hips together.
++ Keep the elbows close to your sides.
+- Flaring the elbows straight out.
+- Sagging hips or a dropped head.
+e: Lower your knees, or put your hands on a bench.
+h: Take three seconds to lower.
+! Move your hands a little wider if your wrists or elbows hurt.
+# ------------------------------------------------------------------ glutes
+@ hip-thrust | Hip Thrust | strength | gym,home | bench | glutes,hamstrings,core | hinge | 2 | 14 | reps | 10 |
+> A bridge with your shoulders on a bench, for stronger hips.
+g: glutes
+* Strengthens the glutes, which support the hips and lower back.
+* Strengthens the legs for stairs, sport and everyday lifting.
+s: Sit on the floor with your upper back against a bench, knees bent and feet flat.
+1. Press through your heels and lift your hips.
+2. Stop when your body is level from shoulders to knees.
+3. Lower slowly until your hips are just above the floor.
+in: Inhale as you lower.
+ex: Exhale as you lift.
++ Keep your chin slightly tucked.
++ Keep the ribs down so the lower back does not arch.
+- Arching the lower back at the top.
+- Pushing up with the toes.
+e: Do a glute bridge on the floor.
+h: Rest a dumbbell across your hips, or lift one foot.
+! Use a bench that cannot slide.
+@ donkey-kick | Donkey Kick | strength | home,gym | mat | glutes,core | single | 1 | 10 | reps | 10 |
+> Lifts one bent leg at a time to wake up the glutes.
+g: glutes
+* Strengthens the glutes, which support the hips and lower back.
+* Works each side on its own, so both grow equally strong.
+* Is gentle on the joints.
+s: Kneel on all fours with your hands under your shoulders and knees under your hips.
+1. Keep one knee bent and lift the heel toward the ceiling.
+2. Stop when your thigh is level with your back.
+3. Lower slowly, finish your repetitions and change sides.
+in: Inhale as you lower.
+ex: Exhale as you lift.
++ Keep your hips facing the floor.
++ Keep your stomach gently firm.
+- Lifting the leg so high that the back arches.
+- Swinging the body to move the weight.
+e: Lift the leg only halfway.
+h: Hold for three seconds at the top.
+! Put a folded towel under your knees if the floor feels hard.
+@ sumo-squat | Sumo Squat | strength | home,gym,outdoor | | glutes,inner thighs,thighs | squat | 1 | 12 | reps | 10 |
+> A wide squat for the glutes and inner thighs.
+g: glutes,legs
+* Strengthens the glutes, which support the hips and lower back.
+* Works the inner thighs, which many exercises miss.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand with your feet wider than your shoulders and your toes turned out a little.
+1. Bend your knees and lower your hips straight down.
+2. Stop when your thighs are almost level, or sooner.
+3. Press through your heels to stand.
+in: Inhale as you lower.
+ex: Exhale as you stand.
++ Keep your knees in line with your toes.
++ Keep your chest open and your back long.
+- Knees collapsing inward.
+- Leaning forward from the waist.
+e: Lower only halfway, or hold the back of a chair.
+h: Hold a dumbbell in front of you with both hands.
+! Turn your toes out only as far as your knees can follow.
+# ------------------------------------------------------------------ abs and core
+@ bicycle-crunch | Bicycle Crunch | strength | home,gym | mat | core,obliques,hips | core | 2 | 12 | reps | 10 |
+> A slow, turning crunch for the front and sides of the waist.
+g: abs
+* Trains the core to keep the spine steady.
+* Improves coordination and rhythm.
+s: Lie on your back with your knees above your hips and your fingertips beside your ears.
+1. Lift your shoulders and turn one side toward the opposite knee.
+2. Stretch the other leg out long.
+3. Change sides in one smooth movement.
+in: Inhale as you pass through the middle.
+ex: Exhale as you turn.
++ Turn the ribs before the neck.
++ Keep your lower back on the mat.
+- Pulling the head with your hands.
+- Rushing through the movement.
+e: Keep your feet on the floor and only turn the upper body.
+h: Pause for two seconds on each side.
+! Rest your head between repetitions if your neck gets tired.
+@ leg-raise | Lying Leg Raise | strength | home,gym | mat | core,hips | core | 2 | 12 | reps | 8 |
+> Lowers long legs slowly to challenge the lower part of the stomach.
+g: abs
+* Trains the core to keep the spine steady.
+* Helps the hips move more freely.
+s: Lie on your back with your legs long and your hands under your hips.
+1. Lift both legs until they point to the ceiling.
+2. Lower them slowly.
+3. Stop before your lower back lifts, then raise them again.
+in: Inhale as you lower.
+ex: Exhale as you lift.
++ Keep your lower back on the mat.
++ Let the shoulders drop away from the ears.
+- Dropping the legs quickly.
+- Arching the lower back.
+e: Bend your knees, or lower one leg at a time.
+h: Stop just above the floor for two seconds.
+! Bend your knees straight away if you feel this in your lower back.
+@ russian-twist | Russian Twist | strength | home,gym | mat | obliques,core | core | 2 | 12 | reps | 10 |
+> A seated turn that works the sides of the waist.
+g: abs
+* Trains the core to keep the spine steady.
+* Keeps the spine bending and turning comfortably.
+s: Sit with your knees bent, heels on the floor, and lean back a little with a long spine.
+1. Hold your hands together in front of your chest.
+2. Turn your ribs to one side.
+3. Come back through the middle and turn to the other side.
+in: Inhale in the middle.
+ex: Exhale as you turn.
++ Turn from the ribs instead of the arms.
++ Keep your chest open and your back long.
+- Rounding the back.
+- Rushing through the movement.
+e: Sit more upright and turn less.
+h: Hold a light weight, or lift your heels.
+! Keep the turn small if your lower back feels uncomfortable.
+@ standing-core-circuit | Standing Dumbbell Core Circuit | strength | home,gym | dumbbells | core,obliques,hips | core | 2 | 14 | mins | 5 |
+> Five standing moves in a row with one light dumbbell, for the whole middle of the body.
+g: abs
+* Trains the core to keep the spine steady.
+* Improves balance and steadiness.
+* Gets a lot done in a short time.
+s: Stand with your feet hip-width apart and hold one light dumbbell by its ends in front of your chest.
+1. Twisting knee raise: lift one knee and turn your ribs towards it. Change sides each time.
+2. Side bend: hold the dumbbell in one hand, bend to that side and come back up. Change hands halfway.
+3. Standing twist: step wider, hold the dumbbell in front of your waist and turn from side to side.
+4. Around the body: pass the dumbbell from hand to hand around your waist. Change direction halfway.
+5. Knee raise with a push: push the dumbbell forward, then pull it in as you lift one knee. Change sides each time.
+6. Do each move for 30 seconds. Two rounds take five minutes.
+in: Inhale as you come back to the middle.
+ex: Exhale as you lift, bend or turn.
++ Turn from the ribs instead of the arms.
++ Keep your stomach gently firm.
+- Swinging the body to move the weight.
+- Rushing through the movement.
+- Choosing a weight that is too heavy to control.
+e: Leave the dumbbell out and lift your foot only a little.
+h: Use a slightly heavier dumbbell, or add a third round.
+! Keep the bends and twists small if your lower back feels uncomfortable.
+# ------------------------------------------------------------------ full body
+@ burpee | Burpee | cardio | home,gym,outdoor | | whole body,heart,core | cardio | 3 | 13 | secs | 25 |
+> A squat, a plank and a jump in one quick movement.
+g: full-body,cardio
+* Works many muscles at the same time.
+* Raises your heart rate and builds stamina.
+* Gets a lot done in a short time.
+s: Stand with your feet hip-width apart and some space behind you.
+1. Squat down and place your hands on the floor.
+2. Step or jump your feet back into a plank.
+3. Step or jump your feet forward again.
+4. Stand up and finish with a small jump.
+in: Inhale as you go down.
+ex: Exhale as you jump.
++ Land softly and quietly.
++ Keep your body in one straight line in the plank.
+- Letting the hips sag in the plank.
+- Starting too fast and tiring early.
+e: Step back and forward, and leave out the jump.
+h: Add a push-up in the plank.
+! Leave out the jump if your knees, ankles or pelvic floor are sensitive.
+@ dumbbell-thruster | Dumbbell Thruster | strength | gym,home | dumbbells | thighs,glutes,shoulders,triceps | squat | 3 | 16 | reps | 8 |
+> A squat that flows into an overhead press.
+g: full-body
+* Works many muscles at the same time.
+* Raises your heart rate and builds stamina.
+* Gets a lot done in a short time.
+s: Stand with your feet shoulder-width apart and a dumbbell at each shoulder.
+1. Squat down with your chest lifted.
+2. Stand up strongly.
+3. Use that push to press the weights overhead, then lower them to your shoulders.
+in: Inhale on the way down.
+ex: Exhale as you stand and press.
++ Keep your knees in line with your toes.
++ Keep your ribs down.
+- Pressing before you have finished standing.
+- Choosing a weight that is too heavy to control.
+e: Stand still for a moment between the squat and the press.
+h: Take three seconds to lower into the squat.
+! Stop the set when your back starts to arch or your knees fall inward.
+@ inchworm | Inchworm | strength | home,gym,outdoor | mat | core,shoulders,hamstrings | core | 2 | 10 | reps | 6 |
+> Walks your hands out to a plank and back, for strength and flexibility together.
+g: full-body,stretching
+* Works many muscles at the same time.
+* Lengthens the backs of the legs.
+* Needs no weights or machines, so you can do it almost anywhere.
+s: Stand tall at the back of your mat.
+1. Fold forward and place your hands on the floor.
+2. Walk your hands out until you are in a plank.
+3. Walk your hands back and stand up slowly.
+in: Inhale as you walk out.
+ex: Exhale as you walk back.
++ Bend your knees as much as you need.
++ Keep your stomach gently firm.
+- Letting the hips sag in the plank.
+- Rushing through the movement.
+e: Walk out only halfway.
+h: Add a push-up in the plank.
+! Stand up slowly if bending forward makes you dizzy.
