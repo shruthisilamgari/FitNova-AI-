@@ -47,7 +47,7 @@ python -m app.worker        # second process: reminders while the app is closed
 `server.py`, `pyproject.toml` and `vercel.json` are ready, and the same entry point has been run in production mode on a computer, but no Vercel deployment has been tried yet.
 
 1. Create a PostgreSQL database in the Vercel Marketplace (for example Neon) and use its **pooled** address as `DATABASE_URL`, starting with `postgresql+psycopg://`.
-2. Prepare that database once from your computer, and again after each change to the tables or the library:
+2. Nothing to run for the tables: each new Vercel instance applies any missing migrations through `server.py` and loads the library when it is empty or the tables changed. To reload a changed library without a table change, or to prepare the database ahead of time, run from your computer:
 
    ```powershell
    $env:DATABASE_URL = "postgresql+psycopg://..."; python scripts/dev.py setup
